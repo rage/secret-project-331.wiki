@@ -1,3 +1,18 @@
+This page describes how course authors can add references to the bottom of material pages. With this feature, each material page will show a list of all references that are referred to in the current page.
+
+![image](https://user-images.githubusercontent.com/1922896/184093417-2f658736-89dc-4b3d-9f20-382bf6db47a8.png)
+
+
+## Summary
+
+* The references are added from the manage course interface using the `BibTeX`-format.
+* You can copy the reference BibTex directly from `Google Scholar` or `Scopus` or `Web of Science`.
+* To refer to the reference in the text write the following to a parahgraph: `\cite{bibtexidentifier}`.
+* You can learn more about BibTex here: https://www.bibtex.com/g/bibtex-format/
+
+## Example
+
+This is an example on how to add a reference to the material using Google Scholar.
 
 1. You will need you reference in the BibTeX format. Open a browser tab. Open Google Scholar: https://scholar.google.com/
 2. Paste your reference information in the Google Scholar search.
