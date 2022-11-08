@@ -19,5 +19,17 @@ On the platform front page, select your organization. The organization page list
 
 ![course_box_edits](https://user-images.githubusercontent.com/46688963/200526267-adcf767d-6311-4e03-a957-18476c670bf4.png)
 
+## Course structure and content pages
+
+In the admin view, click select the pages tab (see image below).
+
+![pages_tab](https://user-images.githubusercontent.com/46688963/200540431-b4b48516-dc06-4b67-92ad-69b31ba332dc.png)
+
+Course areas on platform are organized into these elements:
+
+* **Course front page**: The landing page for your course. Give just enough information to help students decide whether your course is suitable / interesting to them.
+* **Top level pages**: 
+
+
 
 
