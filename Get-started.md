@@ -6,7 +6,7 @@ This page helps you get started with editing your course area on the courses.moo
 2. [Log in to the course platform](https://courses.mooc.fi/)
 3. Send a message to your contact person on MOOC Center team. 
 
-## Student view & Admin view
+## Student view & admin view
 
 You can view your course area in either 
 * student view (as a student will see the material) or 
