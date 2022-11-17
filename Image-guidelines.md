@@ -1,0 +1,10 @@
+This page gives you a rough guide for creating images for the platform.
+
+## Size guide for image elements
+
+**Landing page hero image**: Depends on the art direction, but if you want to use the full width of the screen: **width 1920px** and **height 602px**
+**Chapter card image**: width - 528px and height - 370px
+•	For body text image: the image maximum width should be 768px - the height is not defined - any height is fine as far it doesn’t break the aspect ratio of the image
+•	Hero-image on chapter page & Hero-image on lesson pages can’t be given now because those component are still WIP
+
+Hope that’s enough to get your designer started!
