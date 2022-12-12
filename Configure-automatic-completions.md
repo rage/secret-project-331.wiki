@@ -25,3 +25,14 @@ You set completion requirements for each module separately. Each module consist 
 * **Override completion registration link**: Check this selection if you want to manually configure where student is directed from the registration link on the congratulations block that they see when they pass the course. For example, you can direct students to a subpage with further enrollment instructions. If your course is a University of Helsinki course where students enroll through the Open University, you can leave this unchecked.
 * **Completion registration link**: Paste the link (where students who have passed the course should be directed to if they want to register their completion) here. 
 
+Remember to confirm the changes you have made with check mark in the bottom right corner of the module settings (see image below)
+
+![2022-12-12_enable_automatic_completion_confirm](https://user-images.githubusercontent.com/46688963/207048165-22ad9ac0-2ee7-4d2f-be63-3f08e7fd8496.png)
+
+Finally, save the changes you have made to modules in the separate dialog.
+
+![2022-12-12_modules_save_changes](https://user-images.githubusercontent.com/46688963/207048417-835bd301-644b-4677-8b0c-a5988089c644.png)
+
+
+
+
