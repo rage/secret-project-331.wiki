@@ -35,9 +35,9 @@ This page helps you create exams and configure their settings.
 
 ![2022-12-12_manage_exam](https://user-images.githubusercontent.com/46688963/207062364-11ac77ce-5cb0-43b9-b958-e82765bb92f0.png)
 
-**Manage page**: Click this link to edit your exam content. You can edit your exam page like any other content page in the system. This page includes the actual exercises/assignments of your exam.
-**Manage permissions**: Give access to exam admin staff.
-**Edit exam instructions**: This instruction page is displayed to students before they begin working on the actual exam. Here it is good tell the students: What kind of exercises are in the exam. How much time the students have to complete the exam once they start.
-**Export points as CSV**: Download exam points done in .csv format (after there are exam submissions).
-**Export submissions as CSV**: Download student answers to exercises in .csv format ((after there are exam submissions).
+* **Manage page**: Click this link to edit your exam content. You can edit your exam page like any other content page in the system. This page includes the actual exercises/assignments of your exam.
+* **Manage permissions**: Give access to exam admin staff.
+* **Edit exam instructions**: This instruction page is displayed to students before they begin working on the actual exam. Here it is good tell the students: What kind of exercises are in the exam. How much time the students have to complete the exam once they start.
+* **Export points as CSV**: Download exam points done in .csv format (after there are exam submissions).
+* **Export submissions as CSV**: Download student answers to exercises in .csv format ((after there are exam submissions).
 
