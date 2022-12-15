@@ -21,6 +21,7 @@ This page is guide for opening CSV files downloaded from courses.mooc.fi so that
 ![2022-12-12_text_import_wizard_step-2](https://user-images.githubusercontent.com/46688963/207825060-7436301b-83ac-4983-81b2-21f41c90c02c.png)
 
 8. On the  last page of the _Text Import Wizard_, click _Finish_
+9. On the _Import data_ dialog that opens, click _OK_.
 
 Your data should now be in an easily editable format. Remember to save your new file!
 
