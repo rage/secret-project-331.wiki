@@ -30,7 +30,7 @@ This page explains the different exercise types available.
 ![2023-01-11_matrix_exercise](https://user-images.githubusercontent.com/46688963/211808409-09f93c05-d8a3-41fe-9e0b-c1427108dd72.png)
 
 * **What**: Student submits their answer to a question in the form a matrix: an arrangement of numbers into rows and columns.
-* **When yo use**: This exercise type is best suited for math courses dealing with matrices.
+* **When to use**: This exercise type is best suited for math courses dealing with matrices.
 
 ***
 
@@ -40,5 +40,19 @@ This page explains the different exercise types available.
 * **What**: Student selects one or multiple answer options from a list provided by the course staff.
 * **When to use**: This exercise type is popular on MOOC courses as the assessment of submissions can be done automatically by the system. A simple way of checking whether the student has understood what was they have read.
 * **Tip**: 
-   * You can define whether the only one or several answer options are correct. 
-   * 
+   * You can define whether only one or several answer options are correct. 
+   * You can adjust grading: For example, you can give points only for submissions where the student has selected every correct answer option. Or you can reduce points for each wrong answer option selected.
+   * You can create questions where all answer combinations are considered correct - this allows you to create questions that the student answers based on their own experience. 
+   * You can create success and failure message specific to each answer option. This way you can give students immediate feedback based on their answer. 
+
+*** 
+
+## Multiple choice with dropdown
+![2023-01-11_multiple_choice_dropdown_exercise](https://user-images.githubusercontent.com/46688963/211818001-36cbf1c0-7a34-4377-8612-3795441b03d4.png)
+
+* **What**: Similar to multiple choice, but student selects their answer through a dropdown menu. 
+* **When to use**: This exercise type is not as versatile as the other multiple-choice exercise. It can be useful in exercises where the list of answers is long and would take up a lot of space, and the answer options are short. Only allows the student to select one answer option. 
+
+***
+
+## 
