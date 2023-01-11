@@ -1,4 +1,4 @@
-This page explains the different exercise types available.
+This page explains the different exercise types available. More exercise types will be added over time.
 
 ## Checkbox
 ![2023-01-11_checkbox_exercise](https://user-images.githubusercontent.com/46688963/211735767-37d4e301-9788-4841-8588-919d3f06ff72.png)
@@ -64,4 +64,16 @@ This page explains the different exercise types available.
 
 ***
 
+## Select n
+![2022-01-11_select_n_exercise](https://user-images.githubusercontent.com/46688963/211822130-13c6d5b6-8372-42ee-b934-96836f47436e.png)
 
+* **What**: Another version of the multiple-choice exercise. 
+* **When to use**: We recommend using the default multiple-choice exercise type.
+
+***
+
+## Timeline
+![2023-01-11_timeline_exercise](https://user-images.githubusercontent.com/46688963/211822794-3fdcf727-e44d-49d3-a768-1b37015c4083.png)
+
+* **What**: Student matches each year on the timeline with an event associated with the year.
+* **When to use**: This exercise type is helpful in visualizing and making students actively think of the order of events presented in your material.
