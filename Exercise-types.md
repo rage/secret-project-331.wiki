@@ -18,6 +18,7 @@ This page explains the different exercise types available.
 ***
 
 ## Essay
+![2023-01-11_essay_exercise](https://user-images.githubusercontent.com/46688963/211805673-4c2339f8-cb92-4a22-a396-5717f36083f8.png)
 
 * **What**: Student writes a text of a certain length. You can set the minimum and maximum length of the answer while creating the exercise.
 * **When to use**: This exercise type works well for questions where students are meant to reflect or give opinions on a certain topic. 
