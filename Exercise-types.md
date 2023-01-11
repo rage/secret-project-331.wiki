@@ -23,3 +23,22 @@ This page explains the different exercise types available.
 * **What**: Student writes a text of a certain length. You can set the minimum and maximum length of the answer while creating the exercise.
 * **When to use**: This exercise type works well for questions where students are meant to reflect or give opinions on a certain topic. 
 * **Tip**: You can make students evaluate each other's answers through the peer-review feature. For example, you can provide statements ('Was the answer well argumented') and make students select a value on a scale from 1 to 5 (Full disagree - fully agree). The feature is enabled and configured in the exercise settings when you create an exercise.
+
+***
+
+## Matrix
+![2023-01-11_matrix_exercise](https://user-images.githubusercontent.com/46688963/211808409-09f93c05-d8a3-41fe-9e0b-c1427108dd72.png)
+
+* **What**: Student submits their answer to a question in the form a matrix: an arrangement of numbers into rows and columns.
+* **When yo use**: This exercise type is best suited for math courses dealing with matrices.
+
+***
+
+## Multiple choice
+![2023-01-11_multiple-choice_exercise](https://user-images.githubusercontent.com/46688963/211811696-0270412a-eb72-41d9-a347-a45782ec35d2.png)
+
+* **What**: Student selects one or multiple answer options from a list provided by the course staff.
+* **When to use**: This exercise type is popular on MOOC courses as the assessment of submissions can be done automatically by the system. A simple way of checking whether the student has understood what was they have read.
+* **Tip**: 
+   * You can define whether the only one or several answer options are correct. 
+   * 
