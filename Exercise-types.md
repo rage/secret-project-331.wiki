@@ -55,4 +55,13 @@ This page explains the different exercise types available.
 
 ***
 
-## 
+## Scale
+![2023-01-11_scale_exercise](https://user-images.githubusercontent.com/46688963/211820441-11cfa20f-fe14-436f-aeac-f342123a9dc0.png)
+
+* **What**: Students select an answer on a numeric scale. 
+* **When to use**: This exercise type is useful in collecting student opinions in quantifiable format. There are no correct or incorrect answers.
+* **Tip**: Values from 1 to 5 are commonly used in surveys. Be sure to clarify each value of the scale to students.
+
+***
+
+
