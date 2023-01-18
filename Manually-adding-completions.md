@@ -1,4 +1,4 @@
-# Manually adding completion
+# Manually adding completions
 
 1. Go to the manage course interface.
 2. Select the course instances tab.
