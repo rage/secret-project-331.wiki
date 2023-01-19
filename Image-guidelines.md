@@ -10,3 +10,9 @@ Recommended format for images: **.svg**
 - **Body text image**: Maximum width 768px; the height is not defined - any height is fine as far it doesn’t break the aspect ratio of the image.
 - **Hero-image on chapter page**: not specified at the moment. Component is work-in-progress.
 - **Hero-image on (lesson) pages**: not specified at the moment. Component is work-in-progress.
+
+## Hero images
+
+* Image format: .svg (Scalable Vector Graphics)
+* Smaller is better: Make hero images as small possible in file size.
+* Only use images up to 1 MB (1000 KB). 
