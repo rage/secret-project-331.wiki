@@ -1,5 +1,3 @@
-# Creating a language version of a course
-
 1. Make sure the first language version of the course is ready before starting the second language version. This is because the system creates new language versions by copying the original course, and during copying the system saves which pages and which exercises are the same content but in different languages.
 2. Go to manage the original course
 3. Select the "Language versions" tab
