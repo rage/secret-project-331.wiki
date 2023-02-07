@@ -23,3 +23,10 @@ You need a MOOC.fi user account and permissions to edit the course material. See
 
 ![2023-02-07_create_chapter](https://user-images.githubusercontent.com/46688963/217204755-e3ec117d-fc3a-4a0b-8aef-c24aaed6ccd8.png)
 
+## 4. Add lesson pages
+* Click the _New page_ button.
+* Enter chapter title. You can also customize the URL path of the page here if you want to make it shorter for example.
+* Click _Create_
+
+![2023-02-07_create_lesson_page_highlight](https://user-images.githubusercontent.com/46688963/217206388-7b670b20-cfd1-4974-a1a2-2c11e7cb313b.png)
+
