@@ -3,7 +3,7 @@ This page explains the general flow of creating / editing content on lesson page
 Before you can edit lesson pages, you need to create them: See instructions on the [Add chapter and lesson pages](https://github.com/rage/secret-project-331/wiki/Add-chapters-and-lesson-pages).
 
 ## General
-* Lesson pages consist of content blocks, such as headings, text, images and exercises. 
+* Lesson pages consist of content **blocks**, such as headings, text, images and exercises. 
 
 ![2023-02-07_blocks_demo_edit2](https://user-images.githubusercontent.com/46688963/217238027-4eb2784c-9bf5-4122-a5ac-46e2095ea939.png)
 
@@ -12,6 +12,15 @@ Before you can edit lesson pages, you need to create them: See instructions on t
 * To see a list of all available blocks: In the bottom right corner of the screen, in the _Toggle view_ menu, select _Add block / All available blocks_.  
 
 ![2023-02-07_all_available_blocks](https://user-images.githubusercontent.com/46688963/217230881-398cb59b-b8ac-4ee3-8c4a-e7dce990229b.png)
+
+## Frequently used blocks
+The following blocks are often used to create course materials:
+* **Heading**: Add headings to your page. Use [heading sizes](https://www.w3schools.com/tags/tag_hn.asp) consistently: Start with the largest and use smaller ones for subheadings hierarchically.
+* **Paragraph**: Add paragraphs of text to your page. You can change the style of the text (italic, bold) or insert hyperlinks through the tool ribbon.
+* **Image**: Add images to your page. See [Image guidelines wiki page](https://github.com/rage/secret-project-331/wiki/Image-guidelines) for guidelines.
+* **Exercise**: Add exercises to your page. See [Exercise types wiki page](https://github.com/rage/secret-project-331/wiki/Exercise-types) for a list of different exercise types.
+* **Youtube** or **Vimeo** block: Embed videos to your page.
+* **Learning Objective Section**: Add a list of learning objectives for each content page.
 
 ## Adding blocks
 There a few different ways to add blocks:
