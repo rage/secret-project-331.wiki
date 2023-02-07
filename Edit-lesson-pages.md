@@ -4,19 +4,24 @@ Before you can edit lesson pages, you need to create them: See instructions on t
 
 ## General
 * Lesson pages consist of content blocks, such as headings, text, images and exercises. 
+
+![2023-02-07_blocks_demo_edit2](https://user-images.githubusercontent.com/46688963/217238027-4eb2784c-9bf5-4122-a5ac-46e2095ea939.png)
+
+***
+
 * To see a list of all available blocks: In the bottom right corner of the screen, in the _Toggle view_ menu, select _Add block / All available blocks_.  
 
 ![2023-02-07_all_available_blocks](https://user-images.githubusercontent.com/46688963/217230881-398cb59b-b8ac-4ee3-8c4a-e7dce990229b.png)
 
 ## Adding blocks
 There a few different ways to add blocks:
-* Add block button. 
+### Add block button. 
 
 ![2023-02-07_add_block_button](https://user-images.githubusercontent.com/46688963/217232813-bc5d834f-ebfc-45ab-b54a-a71f25027439.png)
 
 ***
 
-* Through an existing block
+### Through an existing block
 1. Highlight an existing block by clicking it
 2. Click on the "..." icon and select _Insert before_ or _Insert after_
 
@@ -34,5 +39,5 @@ There a few different ways to add blocks:
 1. Click a block to highlight it.
 2. Click on the "..." icon and select _Remove_
 
-![2023-02-07_remove_block](https://user-images.githubusercontent.com/46688963/217236882-01aaac2b-20e5-408f-b3a4-22fd75fe2f6b.png)
+![2023-02-07_remove_block_edit](https://user-images.githubusercontent.com/46688963/217237034-63da83c3-e03b-4987-9657-cec3fcc019bd.png)
 
