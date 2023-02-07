@@ -44,3 +44,5 @@ There a few different ways to add blocks:
 ## Save or discard changes
 * To save changes you have made to a page: Click on the _Save_ button in the bottom right corner.
 * To discard changes you have made after the previous save: Click the _Reset_ button in the bottom right corner.
+
+![2023-02-07_save_or_discard_changes](https://user-images.githubusercontent.com/46688963/217239134-403d1344-211e-4d0d-81c8-7136f7db9bf6.png)
