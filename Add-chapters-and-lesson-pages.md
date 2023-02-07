@@ -11,3 +11,8 @@ This page explains the general flow of creating / editing content on lesson page
 
 ## 1. Enter admin mode
 You need a MOOC.fi user account and permissions to edit the course material. See the [Get Started wiki page](https://github.com/rage/secret-project-331/wiki/Get-started) for more instructions. 
+
+## 2. Select Pages tab
+
+![2023-02-07_pages_tab](https://user-images.githubusercontent.com/46688963/217203817-f941b1ce-a0b2-48cb-8c6f-c83f4795bd0b.png)
+
