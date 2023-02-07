@@ -41,3 +41,6 @@ There a few different ways to add blocks:
 
 ![2023-02-07_remove_block_edit](https://user-images.githubusercontent.com/46688963/217237034-63da83c3-e03b-4987-9657-cec3fcc019bd.png)
 
+## Save or discard changes
+* To save changes you have made to a page: Click on the _Save_ button in the bottom right corner.
+* To discard changes you have made after the previous save: Click the _Reset_ button in the bottom right corner.
