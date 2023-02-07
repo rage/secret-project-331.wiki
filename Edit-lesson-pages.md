@@ -1,0 +1,1 @@
+This page explains the general flow of creating / editing content on lesson pages.
