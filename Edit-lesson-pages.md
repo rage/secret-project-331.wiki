@@ -2,7 +2,7 @@ This page explains the general flow of creating / editing content on lesson page
 
 Before you can edit lesson pages, you need to create them: See instructions on the [Add chapter and lesson pages](https://github.com/rage/secret-project-331/wiki/Add-chapters-and-lesson-pages).
 
-## Blocks
+## General
 * Lesson pages consist of content blocks, such as headings, text, images and exercises. 
 * To see a list of all available blocks: In the bottom right corner of the screen, in the _Toggle view_ menu, select _Add block / All available blocks_.  
 
@@ -21,4 +21,18 @@ There a few different ways to add blocks:
 2. Click on the "..." icon and select _Insert before_ or _Insert after_
 
 ![2023-02-07_insert_block](https://user-images.githubusercontent.com/46688963/217233964-ec87344f-2f5f-4796-a2b3-dac325e3a8b8.png)
+
+## Rearranging blocks
+1. Click a block to highlight it. 
+2. In the tool ribbon, 
+* use the up and down arrows to move a block one step up or down, OR
+* use the dotted icon to drag and drop the block.
+
+![2023-02-07_move_block](https://user-images.githubusercontent.com/46688963/217235515-fe47e096-5b47-4b5c-9510-480899a8599b.png)
+
+## Deleting blocks
+1. Click a block to highlight it.
+2. Click on the "..." icon and select _Remove_
+
+![2023-02-07_remove_block](https://user-images.githubusercontent.com/46688963/217236882-01aaac2b-20e5-408f-b3a4-22fd75fe2f6b.png)
 
