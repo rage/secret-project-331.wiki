@@ -14,12 +14,10 @@ There a few different ways to add blocks:
 
 ![2023-02-07_add_block_button](https://user-images.githubusercontent.com/46688963/217232813-bc5d834f-ebfc-45ab-b54a-a71f25027439.png)
 
+***
 
 * Through an existing block
 1. Highlight an existing block by clicking it
- 
-![2023-02-07_highlight_block](https://user-images.githubusercontent.com/46688963/217233473-262bbe59-5d3a-4b92-9104-73903efc7505.png)
-
 2. Click on the "..." icon and select _Insert before_ or _Insert after_
 
 ![2023-02-07_insert_block](https://user-images.githubusercontent.com/46688963/217233964-ec87344f-2f5f-4796-a2b3-dac325e3a8b8.png)
