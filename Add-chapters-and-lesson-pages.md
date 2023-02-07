@@ -16,3 +16,10 @@ You need a MOOC.fi user account and permissions to edit the course material. See
 
 ![2023-02-07_pages_tab](https://user-images.githubusercontent.com/46688963/217203817-f941b1ce-a0b2-48cb-8c6f-c83f4795bd0b.png)
 
+## 3. Create a new chapter
+* Click the _New chapter_ button at the bottom of the page.
+* Enter the chapter title.
+* Click the _Create_ button. 
+
+![2023-02-07_create_chapter](https://user-images.githubusercontent.com/46688963/217204755-e3ec117d-fc3a-4a0b-8aef-c24aaed6ccd8.png)
+
