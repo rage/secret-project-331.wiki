@@ -1,4 +1,4 @@
-This page explains the general flow of creating / editing content on lesson pages.
+This page explains how chapters and lesson pages are added.
 
 ## Steps
 1. Enter admin mode (cog icon).
@@ -6,8 +6,6 @@ This page explains the general flow of creating / editing content on lesson page
 3. Create a new chapter (_New chapter_ button).
 4. Add lesson pages (_New page_ button).
 5. Edit lesson pages (_Edit page_ button).
-6. Add / edit lesson page content. 
-7. Save changes.
 
 ## 1. Enter admin mode
 You need a MOOC.fi user account and permissions to edit the course material. See the [Get Started wiki page](https://github.com/rage/secret-project-331/wiki/Get-started) for more instructions. 
@@ -30,3 +28,6 @@ You need a MOOC.fi user account and permissions to edit the course material. See
 
 ![2023-02-07_create_lesson_page_highlight](https://user-images.githubusercontent.com/46688963/217206388-7b670b20-cfd1-4974-a1a2-2c11e7cb313b.png)
 
+## 5. Edit lesson pages
+* Click the _Edit page_ button for the page you want to edit. 
+* See the [Edit lesson pages wiki page](https://github.com/rage/secret-project-331/wiki/Edit-lesson-pages) to learn how to edit the contents of a lesson page.
