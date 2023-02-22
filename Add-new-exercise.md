@@ -33,6 +33,14 @@ Use the __Add task__ button to add a new task.
 * Click the edit task button (shaped like a pencil)
 ![2023-02-22_edit_task](https://user-images.githubusercontent.com/46688963/220573202-2bea2e8d-d4fd-4fb5-9e46-a38148d20fc3.png)
 
+***
+
 * Write the assignment instructions that are displayed to students.
 * Select 'Quizzes' to show different exercise types.
 ![2023-02-22_assignment_select_type](https://user-images.githubusercontent.com/46688963/220574473-4cd27197-12b6-4ecb-9cad-3f9914870352.png)
+
+***
+* Select task type. Different types are explained on [this wiki page](https://github.com/rage/secret-project-331/wiki/Exercise-types).
+
+![2023-02-22_add_quiz_item](https://user-images.githubusercontent.com/46688963/220575032-b6d4c49d-eaed-44ac-89f9-e54f506563a0.png)
+
