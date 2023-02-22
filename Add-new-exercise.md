@@ -4,17 +4,21 @@ This page explains how you add new exercises.
 ![2023-02-22_exercise_hierarchy](https://user-images.githubusercontent.com/46688963/220567718-f6822e87-d5de-4809-aca5-753276223758.png)
 
 * **Exercise**:  Top level element. One exercise can have multiple slides and tasks. 
-* **Slide**: If an exercise has multiple slides, each student randomly sees one one of the slides and completes the tasks related to it. For example:
+* **Slide**: Each student only completes tasks on one slide. If an exercise has multiple slides, each student randomly sees one one of the slides and completes the tasks related to it. For example:
    * an exercise has slides 1 and 2. 
    * Student A completes tasks on slide 2. 
    * Student B completes tasks on slide 1. 
    * Student C completes tasks on slide 1. 
-* **Task**: Task contains the actual question that students answer. Tasks take different forms, for example: multiple choice, essay, scale.
-
+* **Task**: Task contains the actual question / assignment that students answer. Tasks take different forms, for example: multiple choice, essay, scale. 
 
 ## Adding a new exercise
 
 ### 1. Add a new exercise block
 How to add blocks: See[Edit lesson pages](https://github.com/rage/secret-project-331/wiki/Edit-lesson-pages)
 
-## 
+### 2. Configure exercise
+![2023-02-22_exercise_config](https://user-images.githubusercontent.com/46688963/220571235-c2bed915-1a7f-478c-8148-85b5217b1629.png)
+
+* **Exercise name**: Give your exercise a descriptive name. For example, _Definitions of sustainable development_
+* **Max points: Total number of points. If your exercise has two tasks and you set max points to 2, each task is worth 1 point. It is recommended that you award even number of points and avoid half points or fractions. 
+* **Limit number of tries** and **Max tries per slide**: Set a limit to how many times a student can attempt a slide. If you do not set a limit, students can attempt the tasks as many times as they like.
