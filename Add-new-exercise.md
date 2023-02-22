@@ -35,7 +35,7 @@ Use the __Add task__ button to add a new task.
 
 ***
 
-* Write the assignment instructions that are displayed to students.
+* Write the assignment instructions that are displayed to students. These are general instructions for all questions.
 * Select 'Quizzes' to show different exercise types.
 ![2023-02-22_assignment_select_type](https://user-images.githubusercontent.com/46688963/220574473-4cd27197-12b6-4ecb-9cad-3f9914870352.png)
 
@@ -44,3 +44,5 @@ Use the __Add task__ button to add a new task.
 
 ![2023-02-22_add_quiz_item](https://user-images.githubusercontent.com/46688963/220575032-b6d4c49d-eaed-44ac-89f9-e54f506563a0.png)
 
+***
+* Remember to save the changes you have made after you have successfully set up the exercise!
