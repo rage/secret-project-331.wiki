@@ -20,5 +20,19 @@ How to add blocks: See[Edit lesson pages](https://github.com/rage/secret-project
 ![2023-02-22_exercise_config](https://user-images.githubusercontent.com/46688963/220571235-c2bed915-1a7f-478c-8148-85b5217b1629.png)
 
 * **Exercise name**: Give your exercise a descriptive name. For example, _Definitions of sustainable development_
-* **Max points: Total number of points. If your exercise has two tasks and you set max points to 2, each task is worth 1 point. It is recommended that you award even number of points and avoid half points or fractions. 
+* **Max points**: Total number of points. If your exercise has two tasks and you set max points to 2, each task is worth 1 point. It is recommended that you award even number of points and avoid half points or fractions. 
 * **Limit number of tries** and **Max tries per slide**: Set a limit to how many times a student can attempt a slide. If you do not set a limit, students can attempt the tasks as many times as they like.
+
+## 3. Add slide
+Use the __Add slide__ button to add a new slide.
+
+## 4. Add task
+Use the __Add task__ button to add a new task. 
+
+## 5. Edit task
+* Click the edit task button (shaped like a pencil)
+![2023-02-22_edit_task](https://user-images.githubusercontent.com/46688963/220573202-2bea2e8d-d4fd-4fb5-9e46-a38148d20fc3.png)
+
+* Write the assignment instructions that are displayed to students.
+* Select 'Quizzes' to show different exercise types.
+![2023-02-22_assignment_select_type](https://user-images.githubusercontent.com/46688963/220574473-4cd27197-12b6-4ecb-9cad-3f9914870352.png)
