@@ -1,7 +1,7 @@
 This page describes how course authors can page hero sections: 
 * Edit background color
-* Add an image
 * Change font color
+* Add an image
 * Edit or remove default label text (_Chapter 1_, for example)
 
 ## How to start editing
@@ -21,6 +21,12 @@ Click the _Font color_ element and select a color. For easy readability, we reco
 
 ![2023-03-10_hero_font_color](https://user-images.githubusercontent.com/46688963/224265626-1b874c2e-c68a-4795-b70a-8a5d69608d04.png)
 
+## Add an image
+1. Click on the _Upload_ button in _Background image_ element. 
+2. Upload an image in the **.svg (Scalable Vector Graphics)** format.
+3. Make changes to image placement or opacity:
+* **Repeat background horizontally**: If you have a background image that you want to repeat in a pattern-like manner, check this option.
+* **Align center**: If checked, image will be displayed centered, under the text. If not checked, image will be displayed to the left of the text.
+* **Make background image partially transparant**: If checked, the opacity of your image will be slightly reduced. This makes the text on top of the image easier to read in many cases. If not checked, the image will be displayed in full color.
 
-
-
+![2023-03-10_hero_add_image](https://user-images.githubusercontent.com/46688963/224267159-0d2a7726-125c-4474-846f-2cf42d13fa73.png)
