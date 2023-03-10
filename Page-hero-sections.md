@@ -16,4 +16,11 @@ Click _Background color_ element and select a color. You can use the color picke
 
 ![2023-03-10_hero_bg_color](https://user-images.githubusercontent.com/46688963/224264560-cbca30c2-f404-4cb1-a949-b8873451ef42.png)
 
+## Change font color
+Click the _Font color_ element and select a color. For easy readability, we recommend using **black** (for light backgrounds) or **white** (for dark backgrounds). 
+
+![2023-03-10_hero_font_color](https://user-images.githubusercontent.com/46688963/224265626-1b874c2e-c68a-4795-b70a-8a5d69608d04.png)
+
+
+
 
