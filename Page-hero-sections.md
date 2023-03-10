@@ -1,0 +1,19 @@
+This page describes how course authors can page hero sections: 
+* Edit background color
+* Add an image
+* Change font color
+* Edit or remove default label text (_Chapter 1_, for example)
+
+## How to start editing
+1. Start editing any content page (excluding the front page) through the pages tab in the admin view. See instructions for [adding and editing pages](https://github.com/rage/secret-project-331/wiki/Add-chapters-and-lesson-pages). 
+2. Click the hero element to highlight it.
+3. Click to expand the _Background_ title on the right side.
+
+![2023-03-10_edit_hero](https://user-images.githubusercontent.com/46688963/224264043-2a303f96-1928-420e-83ff-57cd8f42d057.png)
+
+## Edit background color
+Click _Background color_ element and select a color. You can use the color picker to freely pick a color or enter the color value if you want a specific color.
+
+![2023-03-10_hero_bg_color](https://user-images.githubusercontent.com/46688963/224264560-cbca30c2-f404-4cb1-a949-b8873451ef42.png)
+
+
