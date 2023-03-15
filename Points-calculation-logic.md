@@ -13,6 +13,11 @@ If your task has multiple correct answer options, you can select how the answers
 ### Examples of multiple options grading policies
 
 #### Case 1
+* Policy: **all correct, none incorrect**
+* Max points: 2
+* Answer options: 5 total (2 correct, 3 incorrect). 
+* Points per correct answer option: Every correct option has to be selected to get the maximum 2 points. Impossible to receive 1 point.
+
 Policy is set to **all correct, none incorrect**. Student has select both correct options (A, B) but also an incorrect option (C) and does not receive any points for the exercise.
 
 ![2023-03-15_all_correct_none_incorrect_1](https://user-images.githubusercontent.com/46688963/225258527-14639261-1056-41b0-bcc9-7bf8e3826427.png)
@@ -22,15 +27,20 @@ Student has to select both correct options (A, B) to receive max points from the
 ![2023-03-15_all_correct_none_incorrect_points_awarded](https://user-images.githubusercontent.com/46688963/225259391-2fa713ba-5b4d-41ba-a472-dd3b641b05e8.png)
 
 #### Case 2
+* Policy: **Reduce points from incorrect options**
+* Max points: 3
+* Answer options: 5 total (3 correct, 2 incorrect). 
+* Points per correct answer option: 3 points / 3 correct answer options = 1 point.
+
 Policy **Reduce points from incorrect options** is selected. Student receives one point per correct option selected (max points: 2 / number of correct options: 2 = 1 point). Each wrong option selected cancels out one correct answer option selected. Here the student has selected both correct options, but one incorrect: 1 point (correct option A) + 1 point (correct option B) - 1 point (incorrect option C) = 1 point. (Note: Even if the student had selected the every option (2 correct, 3 incorrect), the total score would have been 0 as negative points are not awarded.
 
 ![2023_03_15_reduce_points_from_incorrect_some_points](https://user-images.githubusercontent.com/46688963/225267049-e5f27409-6a3e-4242-af2b-7b2f5cbdb2cc.png)
 
 #### Case 3
-Policy: **Reduce points from incorrect options**
-Max points: 2
-Answer options: 5 total (4 correct, 1 incorrect). 
-Points per correct answer option: 2 points / 4 correct answer options = 0.5 points.
+* Policy: **Reduce points from incorrect options**
+* Max points: 2
+* Answer options: 5 total (4 correct, 1 incorrect). 
+* Points per correct answer option: 2 points / 4 correct answer options = 0.5 points.
 
 Student has selected all correct options (A-D) but also the incorrect option (E). Points for one correct option is cancelled out: 0.5 + 0.5. + 0.5 + 0.5 - 0.5 = 1.5 / 2 points.
 
