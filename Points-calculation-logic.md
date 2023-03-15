@@ -26,6 +26,15 @@ Policy **Reduce points from incorrect options** is selected. Student receives on
 
 ![2023_03_15_reduce_points_from_incorrect_some_points](https://user-images.githubusercontent.com/46688963/225267049-e5f27409-6a3e-4242-af2b-7b2f5cbdb2cc.png)
 
+#### Case 3
+Policy: **Reduce points from incorrect options**
+Max points: 2
+Answer options: 5 total (4 correct, 1 incorrect). 
+Points per correct answer option: 2 points / 4 correct answer options = 0.5 points.
+
+Student has selected all correct options (A-D) but also the incorrect option (E). Points for one correct option is cancelled out: 0.5 + 0.5. + 0.5 + 0.5 - 0.5 = 1.5 / 2 points.
+
+![2023-03-15_reduce_points_from_incorrect_everything_selected](https://user-images.githubusercontent.com/46688963/225268862-ef619fc9-7384-4d3f-b47f-8c064de19f73.png)
 
 
 The total points is divided equally amongst the slides. The points of the slides are then divided equally amongst the tasks. Each task then gives points equal to percentage of the answer being correct?
