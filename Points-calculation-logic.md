@@ -7,8 +7,8 @@ This explains how exercise points are calculated.
 ## Multiple options grading policy
 If your task has multiple correct answer options, you can select how the answers are graded:
 * **All correct, none incorrect**: Student has to select every correct option to receive points. None of the incorrect options may be selected.
-* **Reduce points from incorrect options**: Each correct option awards students points. Each incorrect option selected reduces points. Points for a task are divided equally between correct answer options. Each wrong options cancels out one correct option. 
-* **Reduce points from incorrect and unselected options**: Wrong options and unselected correct options will reduce the points
+* **Reduce points from incorrect options**: Each correct option awards students points. Each **incorrect** option selected reduces points. Points for a task are divided equally between correct answer options. Each wrong options cancels out one correct option. 
+* **Reduce points from incorrect and unselected options**: Each correct option awards students points. Each **incorrect and unselected correct** option selected reduces points. Each wrong and unselected correct option cancels out one correct option. 
 
 ### Examples of multiple options grading policies
 
