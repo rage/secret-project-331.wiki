@@ -4,6 +4,29 @@ This explains how exercise points are calculated.
 * Total points set for an exercise are divided equally between tasks. 
 * Zero points is the minimum number of points awarded. Student cannot receive negative points from an exercise. 
 
+## How points are divided between tasks and quiz items
+* Exercise total points are divided equally between tasks. Task points are divided equally between quiz items. Quiz item points are divided equally between correct answer options (if the student can select more than one answer option). 
+* Formula: Exercise total points (total points available) / number of tasks / number of quiz items (/ number of answer options). 
+
+### Example
+* Exercise total points = 8
+* Number of tasks = 2
+* Quiz items in task one = 1
+* Quiz items in task two = 2
+
+1. **Exercise total points** (8 points) is divided between 2 tasks = 4 points per task
+2. Points per **task** (4 points) are divided between quiz items:
+* **Task 1**: 4 task total points / 1 (number of quiz items) = 4 points
+* **Task 2**: 4 task total points / 2 (number of quiz items) = 2 points per quiz item
+* Task 2, **Quiz item 1**: Only one answer option can be selected, correct answer is worth 2 points. 
+* Task 2, **Quiz item 2**: Multiple answer options can be selected, every wrong answer option selected cancels out a correct option selected: 2 correct answer options, each worth 1 point.
+
+![2023-03-17_multiple_tasks_02_first_task_correct_edit](https://user-images.githubusercontent.com/46688963/225897381-5be281b5-e681-4b90-8a22-d8fc131d4f87.png)
+
+![2023-03-17_multiple_tasks_04_third_task_partially_correct_edit](https://user-images.githubusercontent.com/46688963/225897411-8d012946-2b6c-45c8-9165-d2d86e2d87b6.png)
+
+
+
 ## Multiple options grading policy
 If your task has multiple correct answer options, you can select how the answers are graded:
 * **All correct, none incorrect**: Student has to select every correct option to receive points. None of the incorrect options may be selected.
