@@ -1,0 +1,26 @@
+# Embedding content
+
+## Recommend way: The embed block
+
+To use the embed block, create a blank line in the editor, type `/embed` and select the embed block from the list. Next, paste a link to the content you want to embed.
+
+Examples:
+
+* **YouTube**: copy the link from the browser address bar. Example link: https://www.youtube.com/watch?v=rU232NPDVtQ.
+* **Vimeo**: copy the link from the browser address bar.
+* **Thinglink**: Go to edit your ThingLink, press the share button, and select `Get direct link`. Example link: https://www.thinglink.com/card/1205257932048957445
+* **Mentimeter**. In the editor press the share button, and copy one of the links in the dialog.
+* **Spotify**. Got to spotify on your web brower. Copy the link from your browser address bar. Example link: https://open.spotify.com/track/2zRJYdFxMkIVivVdtE7qVu
+* **Twitter**: copy the link from the browser address bar. Example link: https://twitter.com/helsinkiuni/status/1640956958583959553?cxt=HHwWgsDRgZzq7MUtAAAA
+
+## Alternative way for other services
+
+If you want to embed a website that is not supported by the embed block, you can try to use the `Iframe` block. How to use:
+1. Create a new Iframe block
+2. Paste either either the url of the website you want to embed or the html code that the website provides for embedding.
+3. Save the page and preview the Iframe on the course material
+4. If needed, change the iframe height from the sidebar
+
+Note that even if you provide the HTML for the embed, we will only take the url from it, and put it into a sandboxed Iframe. If the html you provide contains for example script tags, we won't load them security reasons. If you need better integration than what the Iframe block provides we'll need to add support to your website to the embed block.
+
+Please also make sure that the terms and conditions of the webpage you're trying to embed allows you to embed that page.
