@@ -53,3 +53,21 @@ In _manage exam_ view, you can click on multiple links to edit your exam
 
 4. Click the _Add course_ button.
 
+## Add a link to the exam in your course material
+
+1. Go to the list of all exams. 
+2. Click the name of the exam you just created.
+
+![2023-04-25_exam_link](https://user-images.githubusercontent.com/46688963/234250804-be4ec4e3-50f5-4e4a-ba94-416df98a2cc1.png)
+
+3. Copy the exam URL from your browsers address bar.
+
+![2023-04-25_exam_url](https://user-images.githubusercontent.com/46688963/234251330-0b0c18c3-b21e-4a34-b0c6-e23489367229.png)
+
+4. Embed / paste the exam link in your course material so that students can access the exam.
+
+![2023-04-25_exam-linked](https://user-images.githubusercontent.com/46688963/234252039-ef41bfe7-f8e8-40c6-a4c3-5caebe7dac99.png)
+
+
+
+
