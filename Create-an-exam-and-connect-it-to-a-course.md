@@ -18,6 +18,8 @@ In the dialog that opens when you click the _Create_ button, enter details of th
 * **Starts at**: Enter the date and time when the exam opens to students. Pay attention to setting the time correctly to AM or PM. 
 * **Ends at**: Enter the date and time when the exam closes to students. Pay attention to setting the time correctly to AM or PM.
 * **Time in minutes**: Set the time the students have to complete the exam once the start their exam attempt. In minutes. 
-* **Related courses can be completed automatically**: Select this option 
+* **Related courses can be completed automatically**: Select this option if the course exercises are automatically assessed (multiple choice) and you want students to be able to complete the course by getting enough points from the exam.
+* **Minimum points to pass**: If you enable automatic completions based on the exam, here you set the minimum number of points the student must receive from the exam to pass the course. 
+* **Duplicate**: Check this option if you want to use a previous exam as the base of your new exam. The exercises and instructions of the old exam will be copied to the new exam. Use the dropdown below this option to select which exam to use as the base for copying.
  
 
