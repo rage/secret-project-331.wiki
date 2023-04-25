@@ -30,3 +30,17 @@ In the dialog that opens when you click the _Create_ button, enter details of th
 2. Click the _manage_ link
 
 ![2023-04-25_manage_link](https://user-images.githubusercontent.com/46688963/234237794-e87b259f-fee4-4e6d-8bbc-7dcf0f12fbc4.png)
+
+## Connect exam to a course (for automatic completions)
+
+1. Go to the admin view of your **course**.
+2. Copy the course ID from the address bar of your browser. 
+
+![2023-04-25_course_id](https://user-images.githubusercontent.com/46688963/234246704-36940c9b-cce5-4588-8665-e60bd1478c2b.png)
+
+3. In the **manage exam** view, paste the course ID to the _Add course_ field
+
+![2023-connect-exam-to-course](https://user-images.githubusercontent.com/46688963/234247150-5ad0d9cc-d5af-41e9-9ebc-4b1b19c4ddb3.png)
+
+4. Click the _Add course_ button.
+
