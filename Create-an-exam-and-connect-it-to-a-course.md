@@ -24,4 +24,9 @@ In the dialog that opens when you click the _Create_ button, enter details of th
 * **Minimum points to pass**: If you enable automatic completions based on the exam, here you set the minimum number of points the student must receive from the exam to pass the course. 
 * **Duplicate**: Check this option if you want to use a previous exam as the base of your new exam. The exercises and instructions of the old exam will be copied to the new exam. Use the dropdown below this option to select which exam to use as the base for copying.
  
+## Set up the exam
 
+1. Find the exam you just created in the list of exam. 
+2. Click the _manage_ link
+
+![2023-04-25_manage_link](https://user-images.githubusercontent.com/46688963/234237794-e87b259f-fee4-4e6d-8bbc-7dcf0f12fbc4.png)
