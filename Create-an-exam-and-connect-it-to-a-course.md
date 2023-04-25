@@ -13,6 +13,8 @@ This page explains how you can create and exam and connect it to your course.
 
 ## Fill in exam details
 
+![2023-04-25_new_exam_dialog](https://user-images.githubusercontent.com/46688963/234226005-760da384-09c6-4f00-919b-7ae688402955.png)
+
 In the dialog that opens when you click the _Create_ button, enter details of the exam.
 * **Name**: Enter a descriptive name for your exam. Include the name of the course and a reference to the time frame of the exam. 
 * **Starts at**: Enter the date and time when the exam opens to students. Pay attention to setting the time correctly to AM or PM. 
