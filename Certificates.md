@@ -18,6 +18,9 @@ Fonts: TBA
 
 ![2023-06-07_course_instances_manage_certificates](https://github.com/rage/secret-project-331/assets/46688963/2f16a3a2-5a09-4955-a27d-33e6d9abf754)
 
+Check related configurations:
+- Make sure **automatic completions** are on. 
+- Make sure **Congratulations block** has been added to front page of the course material.
 
 
 
