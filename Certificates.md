@@ -7,9 +7,9 @@ In the context of MOOC courses, certificates are often used to verify that a stu
 - link to the certificate (for sharing the certificate). 
 
 ## Certificate guidelines
-Format: SVG image (.svg)
-Size: TBA
-Fonts: TBA
+- Format: SVG image (.svg)
+- Size: TBA
+- Fonts: TBA
 
 ## How to configure
 
@@ -17,6 +17,18 @@ Fonts: TBA
 2. In the course instances tab, select **manage certificates** link.
 
 ![2023-06-07_course_instances_manage_certificates](https://github.com/rage/secret-project-331/assets/46688963/2f16a3a2-5a09-4955-a27d-33e6d9abf754)
+
+3. Edit certificate settings: Click the **Edit** button at the bottom of the page to access certificate settings. 
+
+![2023-06-08_edit_certificate_config_edit_highlighted](https://github.com/rage/secret-project-331/assets/46688963/76eb0f6e-3770-442a-8db7-5bab567c72b1)
+
+Settings:
+- **Certificate owner name**: These settings are related to where and how the name of the student who has completed the course is displayed on the certificate. You can adjust position, size and font color. 
+- **Certificate validation URL**: These settings are related to where and how the link public link printed on the certificate for sharing and verification purposes is displayed. You can adjust position, size and font color. 
+- **Date**: These setting are related to where and how the certificate generation date is displayed. You can adjust position, size and font color.
+- The settings at the bottom let you set the paper orientation.
+- **Background SVG**: Upload your SVG certificate template here. 
+- **Overlay SVG**: This optional SVG is displayed on top of the background SVG. You can for example use overlay SVGs to create slight variations to certificates of different modules.
 
 Check related configurations:
 - Make sure **automatic completions** are on. 
