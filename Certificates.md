@@ -13,12 +13,15 @@ In the context of MOOC courses, certificates are often used to verify that a stu
 
 ## How to configure
 
-1. In the admin view (check [Get Started wiki page](https://github.com/rage/secret-project-331/wiki/Get-started) if you don't know where to access the admin view) select the **Course instances tab**. 
-2. In the course instances tab, select **manage certificates** link.
+### 1. **Go to certificate management**: 
+
+In the admin view (check [Get Started wiki page](https://github.com/rage/secret-project-331/wiki/Get-started) if you don't know where to access the admin view) select the **Course instances tab**. In the course instances tab, select **manage certificates** link. 
 
 ![2023-06-07_course_instances_manage_certificates](https://github.com/rage/secret-project-331/assets/46688963/2f16a3a2-5a09-4955-a27d-33e6d9abf754)
 
-3. Edit certificate settings: Click the **Edit** button at the bottom of the page to access certificate settings. 
+### 2. **Edit certificate settings**: 
+
+Click the **Edit** button at the bottom of the page to access certificate settings. 
 
 ![2023-06-08_edit_certificate_config_edit_highlighted](https://github.com/rage/secret-project-331/assets/46688963/76eb0f6e-3770-442a-8db7-5bab567c72b1)
 
@@ -30,10 +33,10 @@ Settings:
 - **Background SVG**: Upload your SVG certificate template here. 
 - **Overlay SVG**: This optional SVG is displayed on top of the background SVG. You can for example use overlay SVGs to create slight variations to certificates of different modules.
 
-Check related configurations:
-- Make sure **automatic completions** are on. 
-- Make sure **Congratulations block** has been added to front page of the course material.
+### 3. Check related configurations:
+3.1. Make sure **automatic completions** are on. See [Configure automatic completions](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions) wiki page.
+3.2. Make sure **Congratulations block** has been added to front page of the course material.
 
+Finally, once a student has passed the course, they should be able to generate their certificate through the **Generate certificate for completion** button. 
 
-
-
+![2023-06-08_generate_certificate_button](https://github.com/rage/secret-project-331/assets/46688963/c64e0c37-ef51-4cd3-8f84-85718a8fe566)
