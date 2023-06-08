@@ -39,6 +39,10 @@ Finally, save all changes you have made to modules in the separate dialog.
 
 ![2022-12-12_modules_save_changes](https://user-images.githubusercontent.com/46688963/207048417-835bd301-644b-4677-8b0c-a5988089c644.png)
 
+#### 4. Remember to add Congratulations block to the course front page. 
+
+Otherwise students will not know whether they have passed the course or not.
+
 
 
 
