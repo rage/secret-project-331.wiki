@@ -15,5 +15,6 @@ Recommended format for images: **.svg**
 
 * Image format: .svg (Scalable Vector Graphics)
 * Smaller is better: Make hero images as small possible in file size.
+* Do NOT include a background color. Background color will be added in the course platform.
 * Only use images up to 1 MB (1000 KB). 
 * Make images repeatable, pattern-like. This we can seamlessly repeat the same image on wider screens. OR Make image edges (left and right) end in the image background color. This way the image blends to the background on larger screens. 
