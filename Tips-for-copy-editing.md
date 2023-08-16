@@ -15,3 +15,6 @@ This pages gives you tips for editing the content.
 
 ## Model answers
 - In model answers, consider outlining (e.g. with bullet points) the characteristics of a good answer instead of (or in addition to) writing a sample answer. The assessment should remain open to the possibility of several good answers (possibly even leading to opposite conclusions) in the open questions.
+
+## Accessibility
+- Do not set links to open in a new tab. Moving to a new tab makes it difficult for screen reader users to find their way back to the course material from the external link.
