@@ -18,3 +18,5 @@ Recommended format for images: **.svg**
 * Do NOT include a background color. Background color will be added in the course platform.
 * Only use images up to 1 MB (1000 KB). 
 * Make images repeatable, pattern-like. This we can seamlessly repeat the same image on wider screens. OR Make image edges (left and right) end in the image background color. This way the image blends to the background on larger screens. 
+
+Send images to the MOOC Center team to see that they work within the course platform. Alternatively add the images to the course platform yourself and notify the MOOC team, so they can check that the images meet the requirements of the platform. 
