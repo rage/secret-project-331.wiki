@@ -1,5 +1,19 @@
 This page explains the different exercise types available. More exercise types will be added over time.
 
+## Multiple choice
+
+### Multiple choice
+![2023-01-11_multiple-choice_exercise](https://user-images.githubusercontent.com/46688963/211811696-0270412a-eb72-41d9-a347-a45782ec35d2.png)
+
+* **What**: Student selects one or multiple answer options from a list provided by the course staff.
+* **When to use**: This exercise type is popular on MOOC courses as the assessment of submissions can be done automatically by the system. A simple way of checking whether the student has understood what was they have read.
+* **Tip**: 
+   * You can define whether only one or several answer options are correct. 
+   * You can adjust grading: For example, you can give points only for submissions where the student has selected every correct answer option. Or you can reduce points for each wrong answer option selected.
+   * You can create questions where all answer combinations are considered correct - this allows you to create questions that the student answers based on their own experience. 
+   * You can create success and failure message specific to each answer option. This way you can give students immediate feedback based on their answer. 
+
+
 ## Checkbox
 ![2023-01-11_checkbox_exercise](https://user-images.githubusercontent.com/46688963/211735767-37d4e301-9788-4841-8588-919d3f06ff72.png)
 
