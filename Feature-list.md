@@ -42,7 +42,7 @@ You can view various statistics related to your course:
 * Number of exercise answer submissions per weekday and hour. 
 * Visitors by country
 * Most visited pages
-* Devices (Device type, Operating System, Browser
+* Devices (Device type, Operating System, Browser)
 
 ## Language versions
 You can create multiple language versions for a course. Students can easily change the language version they want to complete in the course material. 
