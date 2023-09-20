@@ -35,8 +35,17 @@ You can create list for abbreviations and other terms you'd like to explain. Onc
 
 ![2023-09-20_glossary_example](https://github.com/rage/secret-project-331/assets/46688963/3b1c1fe2-cca7-47ab-967d-2d9dae4e967f)
 
+## Statistics
+You can view various statistics related to your course:
+* How many users have attempted each exercise.
+* Heat maps related to how many active users your course has each day.
+* Number of exercise answer submissions per weekday and hour. 
+* Visitors by country
+* Most visited pages
+* Devices (Device type, Operating System, Browser
+
 ## Language versions
 You can create multiple language versions for a course. Students can easily change the language version they want to complete in the course material. 
 
 ## Course instances
-
+You can set up separate points list for students from different universities for example. 
