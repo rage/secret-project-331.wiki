@@ -60,5 +60,9 @@ Custom blocks are related to how the course material is structured (chapters, pa
 * Authors
 
 ## Exercises
-
+The platform includes various exercise types that you can embed to your course material pages. You can find the complete list of exercise types on the [Exercise Types page](https://github.com/rage/secret-project-331/wiki/Exercise-types). In general, exercises allow you to test students' learning. You can configure 
+* instructions, 
+* feedback messages (what the student sees when they submit correct / incorrect answers), 
+* number of tries
+* number of points available for each exercise. 
 
