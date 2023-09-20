@@ -13,6 +13,13 @@ This page explains the different exercise types available. More exercise types w
    * You can create questions where all answer combinations are considered correct - this allows you to create questions that the student answers based on their own experience. 
    * You can create success and failure message specific to each answer option. This way you can give students immediate feedback based on their answer. 
 
+*** 
+
+### Multiple choice with dropdown
+![2023-01-11_multiple_choice_dropdown_exercise](https://user-images.githubusercontent.com/46688963/211818001-36cbf1c0-7a34-4377-8612-3795441b03d4.png)
+
+* **What**: Similar to multiple choice, but student selects their answer through a dropdown menu. 
+* **When to use**: This exercise type is not as versatile as the other multiple-choice exercise. It can be useful in exercises where the list of answers is long and would take up a lot of space, and the answer options are short. Only allows the student to select one answer option.
 
 ## Checkbox
 ![2023-01-11_checkbox_exercise](https://user-images.githubusercontent.com/46688963/211735767-37d4e301-9788-4841-8588-919d3f06ff72.png)
@@ -59,13 +66,7 @@ This page explains the different exercise types available. More exercise types w
    * You can create questions where all answer combinations are considered correct - this allows you to create questions that the student answers based on their own experience. 
    * You can create success and failure message specific to each answer option. This way you can give students immediate feedback based on their answer. 
 
-*** 
-
-## Multiple choice with dropdown
-![2023-01-11_multiple_choice_dropdown_exercise](https://user-images.githubusercontent.com/46688963/211818001-36cbf1c0-7a34-4377-8612-3795441b03d4.png)
-
-* **What**: Similar to multiple choice, but student selects their answer through a dropdown menu. 
-* **When to use**: This exercise type is not as versatile as the other multiple-choice exercise. It can be useful in exercises where the list of answers is long and would take up a lot of space, and the answer options are short. Only allows the student to select one answer option. 
+ 
 
 ***
 
