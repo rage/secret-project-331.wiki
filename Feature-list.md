@@ -20,7 +20,7 @@ Teachers can set up automatic completions to reduce manual grading work. Automat
 Instructions: [How to configure automatic completions](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions)
 
 ## Feedback and suggestions for changes
-The platform allows students to leave feedback or edit suggestions to specific parts of the course material. Students simply highlight individual words or entire paragraphs in the text and write a suggestion for improved wording or fix a typo. Teacher can easily view the suggested text next to the original text and change the course material with the click of a button - no need to navigate to a particular page and find the typo pointed out. 
+The platform allows students to leave feedback or suggestions to specific parts of the course material. Students simply highlight individual words or entire paragraphs in the text and write a suggestion for improved wording or typo fix. A teacher can easily view the suggested text next to the original and change the course material with the click of a button - no need to navigate to a particular page and find the typo.
 
 ## Reference management
 The platform has a reference management system that helps you create clean materials where long references do not interfere with readability. The reference format is based on BibTex. 
