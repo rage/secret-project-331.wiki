@@ -23,31 +23,15 @@ This page explains the different exercise types available. More exercise types w
 
 ***
 
-## Select n
+### Select n
 ![2022-01-11_select_n_exercise](https://user-images.githubusercontent.com/46688963/211822130-13c6d5b6-8372-42ee-b934-96836f47436e.png)
 
 * **What**: Students need to select a preset number of answer options. Students cannot submit their answer before they have selected the required number of answer options. 
 * **When to use**: This exercise type is useful in the specific case where you want the students to always select a predefined number of answer options. 
 
+## Input
 
-## Checkbox
-![2023-01-11_checkbox_exercise](https://user-images.githubusercontent.com/46688963/211735767-37d4e301-9788-4841-8588-919d3f06ff72.png)
-
-* **What**: Student can check the box next to the statement (set by the course material creators) depending on whether the statement applies to them or not. Points are awarded for both unchecked and checked submissions.
-* **When to use**: Checkboxes are not useful for assessing learning, but are useful for asking a student to confirm that they agree to a code of conduct, for example.
-
-***
-
-## Close-ended question
-![2023-01-11_close-ended_exercise](https://user-images.githubusercontent.com/46688963/211778751-0fcc046e-a014-477c-b8d9-f8cf7fa767dc.png)
-
-* **What**: Student writes an answer that is a specific, predefined string of characters. The format of the answer is validated with regex (regular expression). Student cannot submit answers that do not meet the correct format. For example, if the regex demands numeral, the student cannot submit an answer consisting of non-numeral characters.
-* **When to use**: When you want the student to submit a short written answer. For example a single word or number.
-* **Tip**: Try out [regex101](https://regex101.com/) to formulate and test your regex rules.
-
-***
-
-## Essay
+### Essay
 ![2023-01-11_essay_exercise](https://user-images.githubusercontent.com/46688963/211805673-4c2339f8-cb92-4a22-a396-5717f36083f8.png)
 
 * **What**: Student writes a text of a certain length. You can set the minimum and maximum length of the answer while creating the exercise.
@@ -56,7 +40,31 @@ This page explains the different exercise types available. More exercise types w
 
 ***
 
-## Matrix
+### Close-ended question
+![2023-01-11_close-ended_exercise](https://user-images.githubusercontent.com/46688963/211778751-0fcc046e-a014-477c-b8d9-f8cf7fa767dc.png)
+
+* **What**: Student writes an answer that is a specific, predefined string of characters. The format of the answer is validated with regex (regular expression). Student cannot submit answers that do not meet the correct format. For example, if the regex demands numeral, the student cannot submit an answer consisting of non-numeral characters.
+* **When to use**: When you want the student to submit a short written answer. For example a single word or number.
+* **Tip**: Try out [regex101](https://regex101.com/) to formulate and test your regex rules.
+
+## Specialized
+
+### Scale
+![2023-01-11_scale_exercise](https://user-images.githubusercontent.com/46688963/211820441-11cfa20f-fe14-436f-aeac-f342123a9dc0.png)
+
+* **What**: Students select an answer on a numeric scale. 
+* **When to use**: This exercise type is useful in collecting student opinions in quantifiable format. There are no correct or incorrect answers.
+* **Tip**: Values from 1 to 5 are commonly used in surveys. Be sure to clarify each value of the scale to students.
+
+### Checkbox
+![2023-01-11_checkbox_exercise](https://user-images.githubusercontent.com/46688963/211735767-37d4e301-9788-4841-8588-919d3f06ff72.png)
+
+* **What**: Student can check the box next to the statement (set by the course material creators) depending on whether the statement applies to them or not. Points are awarded for both unchecked and checked submissions.
+* **When to use**: Checkboxes are not useful for assessing learning, but are useful for asking a student to confirm that they agree to a code of conduct, for example.
+
+***
+
+### Matrix
 ![2023-01-11_matrix_exercise](https://user-images.githubusercontent.com/46688963/211808409-09f93c05-d8a3-41fe-9e0b-c1427108dd72.png)
 
 * **What**: Student submits their answer to a question in the form a matrix: an arrangement of numbers into rows and columns.
@@ -64,17 +72,7 @@ This page explains the different exercise types available. More exercise types w
 
 ***
 
-## Scale
-![2023-01-11_scale_exercise](https://user-images.githubusercontent.com/46688963/211820441-11cfa20f-fe14-436f-aeac-f342123a9dc0.png)
-
-* **What**: Students select an answer on a numeric scale. 
-* **When to use**: This exercise type is useful in collecting student opinions in quantifiable format. There are no correct or incorrect answers.
-* **Tip**: Values from 1 to 5 are commonly used in surveys. Be sure to clarify each value of the scale to students.
-
-
-***
-
-## Timeline
+### Timeline
 ![2023-01-11_timeline_exercise](https://user-images.githubusercontent.com/46688963/211822794-3fdcf727-e44d-49d3-a768-1b37015c4083.png)
 
 * **What**: Student matches each year on the timeline with an event associated with the year.
