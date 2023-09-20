@@ -21,6 +21,15 @@ This page explains the different exercise types available. More exercise types w
 * **What**: Similar to multiple choice, but student selects their answer through a dropdown menu. 
 * **When to use**: This exercise type is not as versatile as the other multiple-choice exercise. It can be useful in exercises where the list of answers is long and would take up a lot of space, and the answer options are short. Only allows the student to select one answer option.
 
+***
+
+## Select n
+![2022-01-11_select_n_exercise](https://user-images.githubusercontent.com/46688963/211822130-13c6d5b6-8372-42ee-b934-96836f47436e.png)
+
+* **What**: Students need to select a preset number of answer options. Students cannot submit their answer before they have selected the required number of answer options. 
+* **When to use**: This exercise type is useful in the specific case where you want the students to always select a predefined number of answer options. 
+
+
 ## Checkbox
 ![2023-01-11_checkbox_exercise](https://user-images.githubusercontent.com/46688963/211735767-37d4e301-9788-4841-8588-919d3f06ff72.png)
 
@@ -55,21 +64,6 @@ This page explains the different exercise types available. More exercise types w
 
 ***
 
-## Multiple choice
-![2023-01-11_multiple-choice_exercise](https://user-images.githubusercontent.com/46688963/211811696-0270412a-eb72-41d9-a347-a45782ec35d2.png)
-
-* **What**: Student selects one or multiple answer options from a list provided by the course staff.
-* **When to use**: This exercise type is popular on MOOC courses as the assessment of submissions can be done automatically by the system. A simple way of checking whether the student has understood what was they have read.
-* **Tip**: 
-   * You can define whether only one or several answer options are correct. 
-   * You can adjust grading: For example, you can give points only for submissions where the student has selected every correct answer option. Or you can reduce points for each wrong answer option selected.
-   * You can create questions where all answer combinations are considered correct - this allows you to create questions that the student answers based on their own experience. 
-   * You can create success and failure message specific to each answer option. This way you can give students immediate feedback based on their answer. 
-
- 
-
-***
-
 ## Scale
 ![2023-01-11_scale_exercise](https://user-images.githubusercontent.com/46688963/211820441-11cfa20f-fe14-436f-aeac-f342123a9dc0.png)
 
@@ -77,13 +71,6 @@ This page explains the different exercise types available. More exercise types w
 * **When to use**: This exercise type is useful in collecting student opinions in quantifiable format. There are no correct or incorrect answers.
 * **Tip**: Values from 1 to 5 are commonly used in surveys. Be sure to clarify each value of the scale to students.
 
-***
-
-## Select n
-![2022-01-11_select_n_exercise](https://user-images.githubusercontent.com/46688963/211822130-13c6d5b6-8372-42ee-b934-96836f47436e.png)
-
-* **What**: Another version of the multiple-choice exercise. 
-* **When to use**: We recommend using the default multiple-choice exercise type.
 
 ***
 
