@@ -22,3 +22,8 @@ Each correct option will give you a point, and each incorrect option, or unselec
 
 __Example__: There's four options a, b, c and d. From these a and b are correct. If you choose only a and don't choose b, you will get a point from a but you will
 also be reduced a point since you didn't pick b resulting you in zero points. If you chose a, b and c you will get one point because you would get two points for choosing a and b, but a point is reduced from you, because you chose incorrect option c.
+
+## Some correct, none incorrect
+Student should receive full points for any combination of correct answers selected and none of the incorrect answers are selected.
+
+__Example__: There's three options a, b and c. Correct options are a and b. If you choose a and/or b, you will get full points from the exercise. If you choose c, you will get zero points from the exercise, even if the correct answers are also selected.
