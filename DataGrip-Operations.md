@@ -1,0 +1,76 @@
+This page contains operations which require working with the database in DataGrip. 
+**NOTE**: These operations can only be performed by the MOOC Center personnel, so please get in touch if you need assistance. 
+
+## Hide page
+
+In DataGrip:
+1. In the navigation on the left: `courses_moocfi_production` > `public` > `tables` > `pages` (double click)
+2. WHERE id='7f048004-c718-48d2-968d-415d1xxxxxx' (fill in page id. How to find it? Go to edit the page in [courses.mooc.fi](http://courses.mooc.fi/) and from the URL, copy the id).
+3. Scroll to field `hidded `> right click > Edit > True
+4. Click on the green up arrow in the toolbar ('Submit')
+
+## How to see which students have generated a certificate for a course instance
+
+In DataGrip:
+1. In the navigation on the left, select table: `courses_moocfi_production` > `public` > `tables` > `course_module_completion_certificates` (double click)
+2. WHERE course_id '<ID HERE>' (fill in page id. How to find it? Go to edit the page in [courses.mooc.fi](http://courses.mooc.fi/) and from the URL, copy the id).
+3. Scroll to `name_on_certificate`
+
+How to view a generated certificate:
+
+1. Copy field `verification_url`
+2. Paste it as the last part of this URL: https://courses.mooc.fi/certificates/validate/<VERIFICATION URL>
+
+## Search for a user
+
+user_details table
+WHERE user_id = '<USER ID>'
+
+## Search for courses with default image alt texts that need to be changed
+
+1. Navigation on the left (Database Explorer) → click second mouse button on 'public' -> New -> Query console
+2. Paste in the console:
+
+select COUNT(content),
+  p.title as ct, p.url_path
+from pages p
+  JOIN courses c ON p.course_id = [c.id](http://c.id/)
+WHERE content::text LIKE '%Add alt%'
+AND course_id='419adc58-e995-4042-a7e9-7affd6bfb59c'
+GROUP BY p.title, p.url_path
+
+3. Replace `course_id` with the id that corresponds to the course you want to check.
+4. Click the green arrow ('Execute')
+
+## Number of users who have started a course in a date range
+
+1. Navigation on the left (Database Explorer) → click second mouse button on `public` -> New -> Query console
+2. Paste in the console:
+
+SELECT COUNT(DISTINCT user_id)
+FROM course_instance_enrollments
+WHERE deleted_at IS NULL
+  AND course_id = 'eaa6d8af-5cf8-4bac-a5d0-bc255axxxxxx'
+  AND created_at > '2022-10-01'
+  AND created_at < ('2022-12-31'::timestamptz + interval '1 day');
+
+3. Replace `course_id` with the id that corresponds to the course you want to check. 
+4. Replace dates. Both start and end date are included in the results.
+5. Click the green arrow ('Execute')
+
+## Regrade exercise submissions
+
+1. Navigation on the left (Database Explorer) → click second mouse button -> New -> Query console
+2. Paste in the console:
+
+SELECT id
+from exercise_task_submissions
+WHERE exercise_slide_id in
+      (SELECT id FROM exercise_slides WHERE exercise_id = '91fdaef8-9519-5a02-8f5f-53ba98xxxxx' AND deleted_at is null)
+  AND deleted_at is null
+
+3. Replace `exercise_id` with the one that corresponds to the exercise whose submissions you want to regrade. How to find the exercise_id? Open the course material in admin view → go to Exercises tab → click the name of the exercise → copy the string between exercises/ and /submissions.
+4. Click the green arrow ('Execute')
+5. In the output window: Export Data → Set extractor to CSV (if not by default) → copy to clipboard
+6. Go to https://courses.mooc.fi/manage/regradings/ and paste copied content
+7. Start regrading and wait until regrading finishes. 
