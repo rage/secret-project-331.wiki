@@ -79,4 +79,4 @@ WHERE exercise_slide_id in
 ![2023-05-10_datagrip_export_data](https://github.com/rage/secret-project-331/assets/46688963/da9a444c-979b-4776-9548-2a55a8f7424c)
 
 6. Go to https://courses.mooc.fi/manage/regradings/ -> click button New regrading -> paste copied content
-7. Start regrading and wait until regrading finishes. 
+7. Set the _user points regrading policy_ (default _Can add points but cannot remove points_ is usually good). Click Create button wait until regrading finishes. 
