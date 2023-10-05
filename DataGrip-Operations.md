@@ -71,6 +71,12 @@ WHERE exercise_slide_id in
 
 3. Replace `exercise_id` with the one that corresponds to the exercise whose submissions you want to regrade. How to find the exercise_id? Open the course material in admin view → go to Exercises tab → click the name of the exercise → copy the string between exercises/ and /submissions.
 4. Click the green arrow ('Execute')
+![2023-10-05_datagrip_execute](https://github.com/rage/secret-project-331/assets/46688963/81982583-622e-462a-b1fd-4959a7d8da32)
+
 5. In the output window: Export Data → Set extractor to CSV (if not by default) → copy to clipboard
-6. Go to https://courses.mooc.fi/manage/regradings/ and paste copied content
+![2023-10-05_datagrip_export_data](https://github.com/rage/secret-project-331/assets/46688963/f56ee791-756a-4684-bae6-d22f70d035ab)
+
+![2023-05-10_datagrip_export_data](https://github.com/rage/secret-project-331/assets/46688963/da9a444c-979b-4776-9548-2a55a8f7424c)
+
+6. Go to https://courses.mooc.fi/manage/regradings/ -> click button New regrading -> paste copied content
 7. Start regrading and wait until regrading finishes. 
