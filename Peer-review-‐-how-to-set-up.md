@@ -41,7 +41,6 @@ See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki
 * **Peer review question**: This text is shown to students when they peer review other students answers. Should include the criteria for grading the answer. 
 * **Answer required**: Determines whether an answer must be given or not.
 
-
 ## Peer review flow - from a student point of view
 1. Student A submits an answer to an exercise. The answer is usually a text of a certain length. 
 2. Student A starts the peer review process, they are randomly assigned another students submission to peer review. For example, students B and X.
@@ -49,6 +48,11 @@ See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki
 4. Student A reviews student X's answer. 
 5. Student A waits until they have enough peer reviews from other students. 
 6. Student A receives points for the exercise based on the `Peer review accepting strategy`.
+
+## Special cases
+**Not enough peer reviews received**: If the student does not receive enough peer reviews for their answer: The answer will be automatically moved answers requiring attention category (in other words, to be graded by the teacher) after **21 days (3 weeks)**.
+**Teacher does not grade in time**: If the teacher does not grade an answer in the answers requiring attention category within **90 days (3 months)**, student will automatically receive full points for the answer.
+
 
 
 
