@@ -4,8 +4,10 @@ This page describes how peer reviews can be set up for exercises. Peer review is
 In the peer review process, students grade other students answers to the same question they have answered themselves. The grading is based on peer review questions defined by the teacher. Peer review is a useful alternative grading method to automatic or teacher grading. 
 
 ## How to set up a peer review exercise
-1. Add a new exercise. See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) for detailed instructions
-2. Configure peer review 
+### 1. Add a new exercise. 
+See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) for detailed instructions
+
+### 2. Configure peer review 
 
 ![2023-10-12_peer-review_setup](https://github.com/rage/secret-project-331/assets/46688963/6a818247-548e-42b4-9075-6166164ea6f1)
 
@@ -23,7 +25,16 @@ In the peer review process, students grade other students answers to the same qu
       * PASS:  If the average score of the likert scale questions that the student receives is above the peer review accepting threshold: student receives full points for the exercise. 
       * FAIL: The answer will be moved to the answer requiring attention section, where the course staff grades the answer. Student does NOT receive points automatically. 
    * C **Manual review everything**: All answers are moved to the answer requiring attention section after they have received enough peer reviews.
-* **Peer review accepting threshold**: Students either pass or fail the exercise based on the average of grades they receive from the Likert scale type peer review questions. If the average is above the threshold, the student completes the exercise successfully and get points (if grading policy is A or B). If the average is below the threshold: student does not receive points (accepting strategy A) or the answer will be moved to the answer requiring attention section, where the course staff grades the answer (accepting strategy B). NOTE: This setting does not apply to accepting strategy C. 
+* **Peer review accepting threshold**: Students either pass or fail the exercise based on the average of grades they receive from the Likert scale type peer review questions. If the average is above the threshold, the student completes the exercise successfully and get points (if accepting strategy is A or B). If the average is below the threshold: student does not receive points (accepting strategy A) or the answer will be moved to the answer requiring attention section, where the course staff grades the answer (accepting strategy B). NOTE: This setting does not apply to accepting strategy C. 
+
+### 3. Add peer review questions
+![2023-10-12_configure_peerreview_questions](https://github.com/rage/secret-project-331/assets/46688963/45c92a62-84e0-4fe8-afb1-38164c0ae360)
+
+* **Add peer review question** button: Adds a new peer review question
+* **Peer review question type** dropdown: Select question type (likert scale, essay). Likert scale questions are required if you want to use automatic scoring for the exercise task.
+* **Peer review question**: This text is shown to students when they peer review other students answers. Should include the criteria for grading the answer. 
+* **Answer required**: Determines whether an answer must be given or not.
+
 
 ## Peer review flow - from a student point of view
 1. Student A submits an answer to an exercise. The answer is usually a text of a certain length. 
