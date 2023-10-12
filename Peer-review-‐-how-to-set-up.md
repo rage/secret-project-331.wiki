@@ -16,10 +16,14 @@ In the peer review process, students grade other students answers to the same qu
 * **Peer reviews to receive**: This number determines how many peer reviews the student needs to receive for their answer before they can receive points for the exercise task. 
 * **Peer reviews to give**: This number determines how many submissions by other students the student needs to grade before they can receive points from the exercise task. (This number needs to be higher than the _peer reviews to receive_ to make sure that every students receives enough peer reviews, taking into account that some students may drop out of the course and not submit peer reviews).
 * **Peer review accepting strategy**:
-   * **Automatically accept or reject by average**: 
-   * **Automatically accept or manual review by average**: 
-   * **Manual review everything**: 
-* **Peer review accepting threshold**: 
+   * A **Automatically accept or reject by average**: 
+      * PASS: If the average score of the likert scale questions that the student receives is above the peer review accepting threshold: student receives full points for the exercise. 
+      * FAIL: If the average score is below the threshold: student automatically receives 0 points.
+   * B **Automatically accept or manual review by average**:
+      * PASS:  If the average score of the likert scale questions that the student receives is above the peer review accepting threshold: student receives full points for the exercise. 
+      * FAIL: The answer will be moved to the answer requiring attention section, where the course staff grades the answer. Student does NOT receive points automatically. 
+   * C **Manual review everything**: All answers are moved to the answer requiring attention section after they have received enough peer reviews.
+* **Peer review accepting threshold**: Students either pass or fail the exercise based on the average of grades they receive from the Likert scale type peer review questions. If the average is above the threshold, the student completes the exercise successfully and get points (if grading policy is A or B). If the average is below the threshold: student does not receive points (accepting strategy A) or the answer will be moved to the answer requiring attention section, where the course staff grades the answer (accepting strategy B). NOTE: This setting does not apply to accepting strategy C. 
 
 ## Peer review flow - from a student point of view
 1. Student A submits an answer to an exercise. The answer is usually a text of a certain length. 
