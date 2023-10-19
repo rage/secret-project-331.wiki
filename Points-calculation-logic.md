@@ -32,6 +32,7 @@ If your task has multiple correct answer options, you can select how the answers
 * **All correct, none incorrect**: Student has to select every correct option to receive points. None of the incorrect options may be selected.
 * **Reduce points from incorrect options**: Each correct option awards students points. Each **incorrect** option selected reduces points. Points for a task are divided equally between correct answer options. Each wrong options cancels out one correct option. 
 * **Reduce points from incorrect and unselected options**: Each correct option awards students points. Each **incorrect and unselected correct** option selected reduces points. Each wrong and unselected correct option cancels out one correct option. 
+* **Some correct, none incorrect**: You get full points for any combination of correct answers and if none of the incorrect answers are selected.
 
 ### Examples of multiple options grading policies
 
@@ -80,5 +81,5 @@ Student has selected two correct options (A, B), but has left a correct option u
 ![2023-03-15_reduce_points_incorrect_unselected_zero](https://user-images.githubusercontent.com/46688963/225288466-592aea04-448f-4a3f-a9ea-d2529f57cd15.png)
 
 
-The total points is divided equally amongst the slides. The points of the slides are then divided equally amongst the tasks. Each task then gives points equal to percentage of the answer being correct?
+The total points is divided equally amongst the slides. The points of the slides are then divided equally amongst the tasks. Each task then gives points equal to percentage of the answer being correct.
 
