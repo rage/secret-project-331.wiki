@@ -34,8 +34,9 @@ If your task has multiple correct answer options, you can select how the answers
 * **Reduce points from incorrect and unselected options**: Each correct option awards students points. Each **incorrect and unselected correct** option selected reduces points. Each wrong and unselected correct option cancels out one correct option. 
 * **Some correct, none incorrect**: You get full points for any combination of correct answers and if none of the incorrect answers are selected.
 
-### Example: Same exercise graded with different policies
+### Examples: Same exercise graded with different policies
 
+#### No incorrect options selected
 ![2023-10-19_multiple_grading_policies_example](https://github.com/rage/secret-project-331/assets/46688963/b733297c-a323-438b-8530-c261cf0ced12)
 
 How many points would be awarded for the answer in the image above according to each grading policy
@@ -43,6 +44,16 @@ How many points would be awarded for the answer in the image above according to 
 * **Reduce points from incorrect options**: 2/3 points. Student would receive a point for each correct answer option they selected (+ 2 points). They did not select any incorrect options (option 4), so no deductions based on the criteria occur (-0 points). 
 * **Reduce points from incorrect and unselected options**: 1/3. Student receives a point for each correct answer option they selected (+ 2 points). However, since they also missed one correct option (option 3), one of the correct options they selected is canceled out (-1 point). 
 * **Some correct, none incorrect**: 3/3 points. It is enough for the student to select any one of the correct answer options. As long as they do not select any incorrect options, they receive full points for the exercise.
+
+#### Incorrect option selected
+
+![2023-10-19_multiple_grading_policies_example_2](https://github.com/rage/secret-project-331/assets/46688963/df3119de-03d1-4970-800e-65dbb106dc45)
+
+How many points would be awarded for the answer in the image above according to each grading policy
+* **All correct, none incorrect**: 0/3 points. One correct answer option has not been selected (option 3) AND one incorrect option is selected. Since the answer is not 100% correct, no points are awarded.
+* **Reduce points from incorrect options**: 1/3 points. Student would receive a point for each correct answer option they selected (+ 2 points). However, they also selected one incorrect option, so one correct answers options selected is cancelled out (-1 points). 
+* **Reduce points from incorrect and unselected options**: 0/3. Student receives a point for each correct answer option they selected (+ 2 points). However, since they also missed one correct option, one of the correct options they selected is canceled out (-1 point). In addition, they have also selected one incorrect answer option, so another correct answer option is cancelled out (-1 point).
+* **Some correct, none incorrect**: 0/3 points. It is enough for the student to select any one of the correct answer options. However, as a student has also selected one incorrect answer option, they receive no points at all.
 
 ### Examples of multiple options grading policies
 
