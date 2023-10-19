@@ -34,6 +34,12 @@ If your task has multiple correct answer options, you can select how the answers
 * **Reduce points from incorrect and unselected options**: Each correct option awards students points. Each **incorrect and unselected correct** option selected reduces points. Each wrong and unselected correct option cancels out one correct option. 
 * **Some correct, none incorrect**: You get full points for any combination of correct answers and if none of the incorrect answers are selected.
 
+![2023-10-19_multiple_grading_policies_example](https://github.com/rage/secret-project-331/assets/46688963/b733297c-a323-438b-8530-c261cf0ced12)
+
+How many points would be awarded for the answer in the image above according to each grading policy
+* **All correct, none incorrect**: 0 points. One correct answer option has not been selected (option 3). Since the answer is not 100% correct, no points are awarded.
+* **Reduce points from incorrect options**: 
+
 ### Examples of multiple options grading policies
 
 #### Case 1
