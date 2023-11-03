@@ -9,7 +9,7 @@ In the context of MOOC courses, certificates are often used to verify that a stu
 ## Certificate guidelines
 - Format: SVG image (.svg)
 - Size: TBA
-- Fonts: TBA
+- Fonts: Lato (defined in the system), others can be added.
 
 ## How to configure
 
