@@ -25,6 +25,7 @@ See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki
       * PASS:  If the average score of the likert scale questions that the student receives is above the peer review accepting threshold: student receives full points for the exercise. 
       * FAIL: The answer will be moved to the answer requiring attention section, where the course staff grades the answer. Student does NOT receive points automatically. 
    * C **Manual review everything**: All answers are moved to the answer requiring attention section after they have received enough peer reviews.
+* **Points are all or nothing**: See section of this page called _Points: All or nothing and weighted questions_
 * **Peer review accepting threshold**: Students either pass or fail the exercise based on the average of grades they receive from the Likert scale type peer review questions. If the average is above the threshold, the student completes the exercise successfully and get points (if accepting strategy is A or B). If the average is below the threshold: student does not receive points (accepting strategy A) or the answer will be moved to the answer requiring attention section, where the course staff grades the answer (accepting strategy B). NOTE: This setting does not apply to accepting strategy C. 
 
 **Example**: If student A receives these scores:
@@ -40,6 +41,49 @@ See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki
 * **Peer review question type** dropdown: Select question type (likert scale, essay). Likert scale questions are required if you want to use automatic scoring for the exercise task.
 * **Peer review question**: This text is shown to students when they peer review other students answers. Should include the criteria for grading the answer. 
 * **Answer required**: Determines whether an answer must be given or not.
+
+## Points: All or nothing and weighted questions
+* Points are all or nothing is **enabled**: On the platform, the default scoring for peer review exercises is that the students either receive full points for the exercise or no points. 
+* Points are all or nothing is **disabled**: If you disable the all or nothing scoring option, you can set weights to peer review questions. The number of points students can receive in this case varies anywhere between the full points and no points at all (instead of just the options of no points or max points). 
+
+### Set up weighted questions
+1. Uncheck the _Points are all or nothing_ option in the exercise settings
+
+![2024-01-11_all_or_nothing](https://github.com/rage/secret-project-331/assets/46688963/ab20cda2-f992-4d1a-8c0a-0fa97fa0c995)
+
+2. Set the weight for each likert scale type peer review question. The weight is a value between 0 and 1. The total weights for likert scale type peer review questions should add up to 1. For example: 
+* Q1: weight: 0,3 
+* Q2: weight: 0,2
+* Q3: weight: 0,5
+*TOTAL = 1.0 (0,3 + 0,2 + 0,5)
+
+![2024-01-11_peer-review-question-weight](https://github.com/rage/secret-project-331/assets/46688963/f3098ddb-0bc9-40a1-b009-cb3efbe7f0ca)
+
+3. Save your changes. 
+
+### Formula for determining points when _Points are all or nothing is disabled_
+Student B evaluates student A's submission.
+
+The likert values that Student A receives from student B are multiplied by the weight of the question.
+Peer review Q1: 5 (likert-value, 1-5) x 0.25 (weight of the question) = 1.25
+Peer review Q2: 4 x 0.25 = 1
+Peer review Q3: 5 x 0.25 = 1.25
+Peer review Q4: 5 x 0.25 = 1.25
+
+Values are added together
+values added together 1.25 + 1 + 1.25 + 1.25 = 4.75
+
+Calculate average of total values received from all students doing the peer review:
+4.75 (Student B ) + 3.25 (student C) + 3.25 (Student X) = 11.25
+11.25 (total value) / 3 (number of students who have peer reviewed the essay) = 3.75
+
+Convert the total value received from students into percentage
+3.75 (average from all students) / 5 (number of possible likert values) = 0.75 (or 75%) (percentage on likert scale)
+
+Multiple percentage with the maximum number of points available for the exercise:
+0.75 (percentage on likert scale) x 4 (max points) = 3 points
+
+Student A would receive 3 out of 4 points for the submission to the exercise.
 
 ## Peer review flow - from a student point of view
 1. Student A submits an answer to an exercise. The answer is usually a text of a certain length. 
