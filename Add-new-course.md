@@ -28,4 +28,5 @@ This page explains how you can create a new course area on the platform. You nee
 * **Grant access to this course to everyone who had access to the original one**: Select this if you want the same users to have access to the copy of the course material you create. If you do not select this option, only you and the platform administrators have access to the course area. You can also give access to users once the course area has been created. 
 * **Course language**: Select the language of the version of the course you will create first. You can add different language versions once the course has been created. 
 
+5. In the dialog, click the _create_ button to create the course area. After this you can find the course area in your organization's page. 
 
