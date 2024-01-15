@@ -5,7 +5,7 @@ Recommended format for images: **.svg**
 
 ## Size guide for image elements
 
-- **Landing page hero image**: Depends on the art direction, but if you want to use the full width of the screen: **width 1920px** and **height 602px**
+- **Landing page hero image**: Depends on the art direction, but if you want to use the full width of the screen: **width 1920px** and **height 602px**. If you wish, you can make the image wider, but you'll have to keep the image height.
 - **Chapter card image**: width 528px and height 370px
 - **Body text image**: Maximum width 768px; the height is not defined - any height is fine as far it doesn’t break the aspect ratio of the image.
 - **Hero-image on chapter page**: It is possible to place .svg (Scalable Vector Graphics) images to chapter page hero sections.
