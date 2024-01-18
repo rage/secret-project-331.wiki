@@ -30,6 +30,9 @@ Go to [this page to create an account](https://courses.mooc.fi/signup?return_to=
 ### Get familiar with the MOOC platform
 Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting where you will learn how to use the platform.
 
+### Create MOOC material
+Course materials on the platform are organized into chapters and pages. Each Chapter has front page that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1).
+
 ### Polish the course front page
 
 
