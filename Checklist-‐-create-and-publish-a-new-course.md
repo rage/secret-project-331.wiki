@@ -36,22 +36,26 @@ Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting w
 
 * Course front page (title, brief course description, links to FAQ and other information pages, list of chapters)
    * Chapter 1 front page (brief description of the chapter contents and goals (optional), chapter page list, chapter exercise list)
-      * Chapter 1, page 1 (learning content: text, videos, exercises)
-      * Chapter 1, page 2
-      * Chapter 1, page 3 ...
+      * Page 1 (learning content: text, videos, exercises)
+      * Page 2
+      * Page 3 ...
    * Chapter 2 front page
-      * Chapter 2, page 1 ...
+      * Page 1 ...
 
 Course materials on the platform are organized into chapters and pages. 
+* **Front page** contents include: title, brief course description, links to FAQ and other information pages, list of chapters
 * Each Chapter has a **chapter front page** that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1). 
 * **Pages** contain the actual learning content of the course: text, video, audio, embedded content, exercises
 * In addition, you can create **information pages (or top level pages)** for all course related information that is not actually learning content: FAQs, instructions for studying the course, contributors page, etc. 
 
-### Polish the course front page
+### 4. Add FAQ and Contributors pages
 
-
-### Add FAQ and Contributors pages
-
+### 5. Polish the course front page
+Course front page is the page that potential students first see when they begin (or consider beginning) the course. 
+5.1. Add an attractive hero image (SVG format), 
+5.2. write a brief and inviting description of the course,
+5.3 create links to information pages such as the FAQ. 
+5.4. Add images to course chapter cards (instructions [on this wiki page](https://github.com/rage/secret-project-331/wiki/Editing-chapters-and-chapter-cards).
 
 ### Make sure images have alt text
 
