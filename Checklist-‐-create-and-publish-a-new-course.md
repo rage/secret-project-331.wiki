@@ -34,7 +34,7 @@ Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting w
 
 #### Structure
 
-* Front page (title, brief course description, links to FAQ and other information pages, list of chapters)
+* Course front page (title, brief course description, links to FAQ and other information pages, list of chapters)
    * Chapter 1 front page (brief description of the chapter contents and goals (optional), chapter page list, chapter exercise list)
       * Chapter 1, page 1 (learning content: text, videos, exercises)
       * Chapter 1, page 2
@@ -42,7 +42,10 @@ Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting w
    * Chapter 2 front page
       * Chapter 2, page 1 ...
 
-Course materials on the platform are organized into chapters and pages. Each Chapter has front page that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1). Pages contain the actual learning content of the course. 
+Course materials on the platform are organized into chapters and pages. 
+* Each Chapter has a **chapter front page** that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1). 
+* **Pages** contain the actual learning content of the course: text, video, audio, embedded content, exercises
+* In addition, you can create **information pages (or top level pages)** for all course related information that is not actually learning content: FAQs, instructions for studying the course, contributors page, etc. 
 
 ### Polish the course front page
 
