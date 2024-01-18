@@ -30,6 +30,8 @@ Go to [this page to create an account](https://courses.mooc.fi/signup?return_to=
 ### 2. Get familiar with the MOOC platform
 Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting where you will learn how to use the platform.
 
+### 3. Create course content
+
 #### Structure
 
 * Course front page (title, brief course description, links to FAQ and other information pages, list of chapters)
