@@ -22,15 +22,13 @@ Send an email to MOOC Center (mooc@cs.helsinki.fi). In your email, include
 * the Sisu course code 
 MOOC Center will be in touch with admins of the Suotar system (Toska group) that handles writing the course completion information to Sisu. 
 
-## Course material
+## Create course material
 
 ### 1. Create a MOOC.fi user account
 Go to [this page to create an account](https://courses.mooc.fi/signup?return_to=%2F).
 
 ### 2. Get familiar with the MOOC platform
 Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting where you will learn how to use the platform.
-
-### 3. Create MOOC material
 
 #### Structure
 
@@ -48,19 +46,27 @@ Course materials on the platform are organized into chapters and pages.
 * **Pages** contain the actual learning content of the course: text, video, audio, embedded content, exercises
 * In addition, you can create **information pages (or top level pages)** for all course related information that is not actually learning content: FAQs, instructions for studying the course, contributors page, etc. 
 
-### 4. Add FAQ and Contributors pages
+## Polish and launch
 
-### 5. Polish the course front page
+### 1. Add FAQ and Contributors pages
+
+### 2. Polish the course front page
 Course front page is the page that potential students first see when they begin (or consider beginning) the course. 
-5.1. Add an attractive hero image (SVG format), 
-5.2. write a brief and inviting description of the course,
-5.3 create links to information pages such as the FAQ. 
-5.4. Add images to course chapter cards (instructions [on this wiki page](https://github.com/rage/secret-project-331/wiki/Editing-chapters-and-chapter-cards).
+* 2.1. Add an attractive hero image (SVG format). 
+* 2.2. Write a brief and inviting description of the course. 
+* 2.3 Create links to information pages such as the FAQ. You can use the _top level pages_ block as well. 
+* 2.4. Add images to course chapter cards (instructions [on this wiki page](https://github.com/rage/secret-project-331/wiki/Editing-chapters-and-chapter-cards).
 
-### Make sure images have alt text
+### 3. Make sure images have alt text
+Go through your images and make sure they have alt texts if they are not decorative. You can find more detailed instructions related to alt texts next to the alt text field of an image. 
 
+### 4. Configure completion requirements
+Once you have all course exercises in place you can set the threshold for
+* the number of exercises that students must attempt (out of the total number of exercises on the course)
+* the number of points that students need to receive (out of total points available for all exercises)
+See instructions for setting up completion requirements [on this wiki page](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions)
 
-### Configure completion requirements
+### 5. Make course public
+Remember to remove draft checkbox in the course material settings once you want the course to be visible to the public: _Overview_ tab -> _Edit_ button -> uncheck _draft_ -> update
 
-
-### Make course public
+![2024-01-11_make_course_visible](https://github.com/rage/secret-project-331/assets/46688963/e5758c41-b1ed-40c6-8985-b7c46699b5cc)
