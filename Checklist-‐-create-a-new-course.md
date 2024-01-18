@@ -1,0 +1,28 @@
+The purpose of this page is to help you successfully create and publish your course. 
+
+## Administration
+
+### Make sure your course is recognized as a part of a University of Helsinki degree programme
+Your MOOC course needs to have a course code (for example TKT10002) in Sisu for you to be able award credits for the course. University of Helsinki MOOC Center only supports MOOCs that can be studied for credit. The scope for MOOC courses is usually 2 credits, but can be slightly more or less as well.
+1. Discuss your MOOC plans with the heads of your degree programme. 
+2. Make sure that both the heads of the degree programme and the faculty council approve the course as a part of the degree programme.
+3. Add course descriptions (prerequisites, learning objectives, course structure) to Sisu for the course code. 
+
+### Contact (University of Helsinki) Open University
+If you have not been in touch with the open 
+
+## Course material
+
+## Polish the course front page
+
+
+## Add FAQ and Contributors pages
+
+
+## Make sure images have alt text
+
+
+## Configure completion requirements
+
+
+## Make course public
