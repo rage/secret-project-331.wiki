@@ -53,8 +53,8 @@ Course materials on the platform are organized into chapters and pages.
 Create information pages (or top level pages) for all course related information that is not actually learning content: FAQs, instructions for studying the course, contributors page, etc. 
 _Pages_ tab > _Top level pages_ section > _New page_ button
 
-[FAQ page example](https://courses.mooc.fi/org/uh-cs/courses/ai-in-society/faq)
-[Contributors page example](https://courses.mooc.fi/org/uh-cs/courses/ai-in-society/contributors)
+* [FAQ page example](https://courses.mooc.fi/org/uh-cs/courses/ai-in-society/faq)
+* [Contributors page example](https://courses.mooc.fi/org/uh-cs/courses/ai-in-society/contributors)
 
 ### 2. Polish the course front page
 Course front page is the page that potential students first see when they begin (or consider beginning) the course. 
