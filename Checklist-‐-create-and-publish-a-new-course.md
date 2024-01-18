@@ -24,14 +24,25 @@ MOOC Center will be in touch with admins of the Suotar system (Toska group) that
 
 ## Course material
 
-### Create a MOOC.fi user account
+### 1. Create a MOOC.fi user account
 Go to [this page to create an account](https://courses.mooc.fi/signup?return_to=%2F).
 
-### Get familiar with the MOOC platform
+### 2. Get familiar with the MOOC platform
 Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting where you will learn how to use the platform.
 
-### Create MOOC material
-Course materials on the platform are organized into chapters and pages. Each Chapter has front page that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1).
+### 3. Create MOOC material
+
+#### Structure
+
+* Front page (title, brief course description, links to FAQ and other information pages, list of chapters)
+   * Chapter 1 front page (brief description of the chapter contents and goals (optional), chapter page list, chapter exercise list)
+      * Chapter 1, page 1 (learning content: text, videos, exercises)
+      * Chapter 1, page 2
+      * Chapter 1, page 3 ...
+   * Chapter 2 front page
+      * Chapter 2, page 1 ...
+
+Course materials on the platform are organized into chapters and pages. Each Chapter has front page that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1). Pages contain the actual learning content of the course. 
 
 ### Polish the course front page
 
