@@ -44,11 +44,15 @@ Course materials on the platform are organized into chapters and pages.
 * **Front page** contents include: title, brief course description, links to FAQ and other information pages, list of chapters
 * Each Chapter has a **chapter front page** that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1). 
 * **Pages** contain the actual learning content of the course: text, video, audio, embedded content, exercises
-* In addition, you can create **information pages (or top level pages)** for all course related information that is not actually learning content: FAQs, instructions for studying the course, contributors page, etc. 
 
 ## Polish and launch
 
 ### 1. Add FAQ and Contributors pages
+Create information pages (or top level pages) for all course related information that is not actually learning content: FAQs, instructions for studying the course, contributors page, etc. 
+_Pages_ tab > _Top level pages_ section > _New page_ button
+
+[FAQ page example](https://courses.mooc.fi/org/uh-cs/courses/ai-in-society/faq)
+[Contributors page example](https://courses.mooc.fi/org/uh-cs/courses/ai-in-society/contributors)
 
 ### 2. Polish the course front page
 Course front page is the page that potential students first see when they begin (or consider beginning) the course. 
