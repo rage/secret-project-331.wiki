@@ -97,6 +97,12 @@ Student A would receive 3 out of 4 points for the submission to the exercise.
 * **Not enough peer reviews received**: If the student does not receive enough peer reviews for their answer: The answer will be automatically moved answers requiring attention category (in other words, to be graded by the teacher) after **21 days (3 weeks)**.
 * **Teacher does not grade in time**: If the teacher does not grade an answer in the answers requiring attention category within **90 days (3 months)**, student will automatically receive full points for the answer.
 
+## Questions and asnwers:
+* **Question**: When does a submission start to receive peer reviews? **Answer**: As soon as the student has submitted their answer.
+* **Question**: When are the points for a submission calculated? **Answer**: The points are calculated after the student has submitted the number of peer reviews required by the exercise.
+* **Question**: Do all received peer reviews affect the points the student receives for their exercise submission? **Answer**: No, only the peer reviews received until the required number of peer reviews to receive is met. For example, if peer reviews to receive is set to 3, the points the student receives for the exercise are based on the first three received peer reviews. Additional peer reviews do not matter.
+
+
 
 
 
