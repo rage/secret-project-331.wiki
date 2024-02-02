@@ -80,3 +80,20 @@ WHERE exercise_slide_id in
 
 6. Go to https://courses.mooc.fi/manage/regradings/ -> click button New regrading -> paste copied content
 7. Set the _user points regrading policy_ (default _Can add points but cannot remove points_ is usually good). Click Create button wait until regrading finishes. 
+
+## Number of students who have completed course (from start until present date). 
+Works for courses with one checkbox.
+
+SELECT cbqa.answer_value, COUNT(DISTINCT cbqa.user_id)
+FROM course_background_question_answers cbqa
+       JOIN course_background_questions cbq ON cbqa.course_background_question_id = cbq.id
+       JOIN course_module_completions cmc ON cmc.user_id = cbqa.user_id AND cmc.course_id = cbq.course_id
+       JOIN course_module_completion_registered_to_study_registries cmcrtsr
+            ON cmc.id = cmcrtsr.course_module_completion_id
+WHERE cbq.course_id = '${course_id}'
+  AND cmc.course_id = '${course_id}'
+  AND cbqa.deleted_at IS NULL
+  AND cbq.deleted_at IS NULL
+  AND cmc.deleted_at IS NULL
+  AND cmcrtsr.deleted_at IS NULL
+GROUP BY cbqa.answer_value;
