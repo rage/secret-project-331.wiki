@@ -87,19 +87,19 @@ Works for courses with one checkbox.
 1. Navigation on the left (Database Explorer) → click second mouse button -> New -> Query console
 2. Paste in the console:
 
-`SELECT cbqa.answer_value, COUNT(DISTINCT cbqa.user_id)`
-`FROM course_background_question_answers cbqa`
-       `JOIN course_background_questions cbq ON cbqa.course_background_question_id = cbq.id`
-       `JOIN course_module_completions cmc ON cmc.user_id = cbqa.user_id AND cmc.course_id = cbq.course_id`
-       `JOIN course_module_completion_registered_to_study_registries cmcrtsr`
-            `ON cmc.id = cmcrtsr.course_module_completion_id`
-`WHERE cbq.course_id = '${course_id}'`
-  `AND cmc.course_id = '${course_id}'`
-  `AND cbqa.deleted_at IS NULL`
-  `AND cbq.deleted_at IS NULL`
-  `AND cmc.deleted_at IS NULL`
-  `AND cmcrtsr.deleted_at IS NULL`
-`GROUP BY cbqa.answer_value;`
+SELECT cbqa.answer_value, COUNT(DISTINCT cbqa.user_id)
+FROM course_background_question_answers cbqa
+       JOIN course_background_questions cbq ON cbqa.course_background_question_id = cbq.id
+       JOIN course_module_completions cmc ON cmc.user_id = cbqa.user_id AND cmc.course_id = cbq.course_id
+       JOIN course_module_completion_registered_to_study_registries cmcrtsr
+            ON cmc.id = cmcrtsr.course_module_completion_id
+WHERE cbq.course_id = '${course_id}'
+  AND cmc.course_id = '${course_id}'
+  AND cbqa.deleted_at IS NULL
+  AND cbq.deleted_at IS NULL
+  AND cmc.deleted_at IS NULL
+  AND cmcrtsr.deleted_at IS NULL
+GROUP BY cbqa.answer_value;
 
 3. Click the green arrow ('Execute')
 4. Fill in ´course id´ when promted. (How to find it? Go to edit the page in [courses.mooc.fi](http://courses.mooc.fi/) and from the URL, copy the id)
