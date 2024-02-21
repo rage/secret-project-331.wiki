@@ -57,6 +57,11 @@ A list of exercises included in the chapter. Automatically placed on chapter fro
 ## File
 Upload files for students to download. Creates a download button on the page.
 
+## Glossary
+Items defined on the course glossary tab are shown as a table.
+
+![2024-02-21_glossary_block](https://github.com/rage/secret-project-331/assets/46688963/fdf592b9-b745-415d-8307-85ce2902f788)
+
 ## Heading
 Add and edit headings.
 
