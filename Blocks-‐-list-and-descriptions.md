@@ -102,6 +102,11 @@ Add learning objectives - you can have Learning Objective Section block on each 
 ## List
 Ordered (numbers) and unordered (bullet points) lists. 
 
+## Map
+An interactive block where students select the country they live in and after that a map of participants is shown to students.
+
+![2024-02-21_map_block](https://github.com/rage/secret-project-331/assets/46688963/56600ec0-37b1-4e1e-a775-6c33080ba8e6)
+
 ## Mentimeter
 Embed Mentimeter content.
 
