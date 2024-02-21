@@ -42,5 +42,10 @@ Add tables.
 
 ![2024-02-21_table_block](https://github.com/rage/secret-project-331/assets/46688963/232eb5dc-e663-4ec6-a7a1-1c879c37b41b)
 
+## Verse
+For adding poetry, lyrics and other kinds of verse. 
+
+![2024-02-21_verse_block](https://github.com/rage/secret-project-331/assets/46688963/7f8f4853-591e-4cc3-89aa-753d2b79c2c3)
+
 
 
