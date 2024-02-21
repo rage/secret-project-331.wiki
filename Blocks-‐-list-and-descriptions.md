@@ -18,6 +18,12 @@ Add buttons with links to other pages.
 
 ![2024-02-21_buttons_block](https://github.com/rage/secret-project-331/assets/46688963/5ad85af3-91b1-4053-92c1-b787d87ab5cb)
 
+## Chapter Progress
+Visualize student progress in the chapter (exercises attempted + points received). Automatically placed on chapter front pages.
+
+## Chapters Grid
+Automatically placed on course front page. Do not use on other pages.
+
 ## Code
 Add and display code snippets with syntax highlighting.
 
@@ -31,8 +37,22 @@ Arrange content in columns to have show contents side by side.
 ## Conditional Block
 Contents of the block will be shown to students who all the given conditions. For example, a student must have a completed a certain course module before they will see the contents of the block. The block can contain following blocks: Heading, Paragraph, Button, Buttons. 
 
+## Congratulations
+A special block that is shown to students once they have completed a course (module). 
+* Register completion button: Congratulations block has a link to Open University enrollment system if the course code has been configured in the Modules tab. The course code must also be whitelisted in the Open University enrollment system. 
+* Generate certificate button: If certificate has been configured, students can generate their certificate through a button on the congratulations block.
+
+## Course progress
+Visualizes the student course progress (exercises attempted + points received). Placed automatically on the course front page. Do not use on other pages.
+
 ## Embed
 Generic embed block used with embed URLs. Please note that the LMS has blocks for embedding specific services such as YouTube videos.
+
+## Exercise
+Add exercises to the course material. See other wiki pages for more information on setting up exercises.
+
+## Exercises in chapter
+A list of exercises included in the chapter. Automatically placed on chapter front pages. Do not add to other pages.
 
 ## File
 Upload files for students to download. Creates a download button on the page.
