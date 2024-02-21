@@ -16,6 +16,11 @@ Contents of the block will be shown to students who all the given conditions. Fo
 ## Heading
 Add and edit headings.
 
+## Latex
+"LaTeX is a high-quality typesetting system; it includes features designed for the production of technical and scientific documentation. LaTeX is the de facto standard for the communication and publication of scientific documents."
+
+![2024-02-21_latex_block](https://github.com/rage/secret-project-331/assets/46688963/f5059241-a1dd-486e-a8b0-1b90ffc59579)
+
 ## List
 Ordered (numbers) and unordered (bullet points) lists. 
 
