@@ -23,10 +23,18 @@ Add and edit headings.
 
 ## Highlight Box
 
+## iframe
+A generic block for embedding content from other webpages. Please note that the LMS has blocks for embedding specific services such as YouTube videos. "An inline frame (iframe) is a HTML element that loads another HTML page within the document. It essentially puts another webpage within the parent page. They are commonly used for advertisements, embedded videos, web analytics and interactive content."
+
 ## Infobox
 Block that helps parts of stand out.
 
 ![2024-02-21_infobox_block](https://github.com/rage/secret-project-331/assets/46688963/d821bb55-43e7-4abc-bc8e-c5a35912bb6d)
+
+## Instruction Box
+Add instructions that stand out from the rest of the course material.
+
+![2024-02-21_instruction_box_block](https://github.com/rage/secret-project-331/assets/46688963/1e2cf5c2-6119-44f8-bdc8-ea0eba088345)
 
 ## Latex
 "LaTeX is a high-quality typesetting system; it includes features designed for the production of technical and scientific documentation. LaTeX is the de facto standard for the communication and publication of scientific documents."
