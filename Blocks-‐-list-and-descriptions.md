@@ -3,6 +3,8 @@ This page contains a list of available blocks with short descriptions.
 ## Authors
 Display brief bio and photo of author(s) of a specific page. Images and text can be used within the block.
 
+![2024-02-21_author_block](https://github.com/rage/secret-project-331/assets/46688963/a73a80cb-026c-4217-bab7-d0fba894172a)
+
 ## Code
 Add and display code snippets with syntax highlighting.
 
@@ -19,8 +21,6 @@ Ordered (numbers) and unordered (bullet points) lists.
 
 ## Paragraph
 Enter and format text.
-
-
 
 ## Preformatted
 Add text that is displayed exactly as you type it.
