@@ -1,5 +1,10 @@
 This page contains a list of available blocks with short descriptions.
 
+## Aside
+Block that helps parts of content stand out.
+
+![2024-02-21_aside_block](https://github.com/rage/secret-project-331/assets/46688963/fe06fb90-f71c-4168-998f-05d7e9823bbf)
+
 ## Authors
 Display brief bio and photo of author(s) of a specific page. Images and text can be used within the block.
 
@@ -15,6 +20,13 @@ Contents of the block will be shown to students who all the given conditions. Fo
 
 ## Heading
 Add and edit headings.
+
+## Highlight Box
+
+## Infobox
+Block that helps parts of stand out.
+
+![2024-02-21_infobox_block](https://github.com/rage/secret-project-331/assets/46688963/d821bb55-43e7-4abc-bc8e-c5a35912bb6d)
 
 ## Latex
 "LaTeX is a high-quality typesetting system; it includes features designed for the production of technical and scientific documentation. LaTeX is the de facto standard for the communication and publication of scientific documents."
