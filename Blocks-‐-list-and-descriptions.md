@@ -6,6 +6,8 @@ Display brief bio and photo of author(s) of a specific page. Images and text can
 ## Code
 Add and display code snippets with syntax highlighting.
 
+![2024-02-21_code_block](https://github.com/rage/secret-project-331/assets/46688963/7dfc1538-8b35-441a-b770-9bdb911f3ae3)
+
 ## Conditional Block
 Contents of the block will be shown to students who all the given conditions. For example, a student must have a completed a certain course module before they will see the contents of the block. The block can contain following blocks: Heading, Paragraph, Button, Buttons. 
 
@@ -18,9 +20,20 @@ Ordered (numbers) and unordered (bullet points) lists.
 ## Paragraph
 Enter and format text.
 
+
+
 ## Preformatted
 Add text that is displayed exactly as you type it.
 
+![2024-02-21_preformatted_quote](https://github.com/rage/secret-project-331/assets/46688963/f020a61f-36a7-4827-a1b6-5b484ffd0c78)
+
+## Pullquote
+Add quotes that include the quote text and the name of the person or entity being quoted. Commands a lot of attention.
+
+![2024-02-21_pullquote](https://github.com/rage/secret-project-331/assets/46688963/e559feba-69ff-44d6-a67e-5c2c6bf741cf)
+
 ## Quote
 Add quotes that include the quote text and the name of the person or entity being quoted.
+
+![2024-02-21_quote_block](https://github.com/rage/secret-project-331/assets/46688963/ea7d08b8-f63e-4c2e-9a2f-c70847567b12)
 
