@@ -37,3 +37,10 @@ Add quotes that include the quote text and the name of the person or entity bein
 
 ![2024-02-21_quote_block](https://github.com/rage/secret-project-331/assets/46688963/ea7d08b8-f63e-4c2e-9a2f-c70847567b12)
 
+## Table
+Add tables.
+
+![2024-02-21_table_block](https://github.com/rage/secret-project-331/assets/46688963/232eb5dc-e663-4ec6-a7a1-1c879c37b41b)
+
+
+
