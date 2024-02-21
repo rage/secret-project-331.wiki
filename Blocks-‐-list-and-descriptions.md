@@ -65,6 +65,9 @@ Items defined on the course glossary tab are shown as a table.
 ## Heading
 Add and edit headings.
 
+## Hero section
+Automatically placed at the beginning of each page. Do not add additional hero sections.
+
 ## Highlight Box
 For highlighting short pieces of text.
 
@@ -91,11 +94,19 @@ Add instructions that stand out from the rest of the course material.
 
 ![2024-02-21_latex_block](https://github.com/rage/secret-project-331/assets/46688963/f5059241-a1dd-486e-a8b0-1b90ffc59579)
 
+## Learning Objective Section
+Add learning objectives - you can have Learning Objective Section block on each page of your course. 
+
+![2024-02-21_learning_objective_section](https://github.com/rage/secret-project-331/assets/46688963/c1d9f03c-2c91-41b9-97c2-ae00730f5103)
+
 ## List
 Ordered (numbers) and unordered (bullet points) lists. 
 
 ## Mentimeter
 Embed Mentimeter content.
+
+## Pages in Chapter
+Lists pages within a chapter. Automatically placed on chapter front pages. Do not use on other pages.
 
 ## Paragraph
 Enter and format text.
@@ -130,6 +141,11 @@ Embed content from Spotify.
 Add tables.
 
 ![2024-02-21_table_block](https://github.com/rage/secret-project-331/assets/46688963/232eb5dc-e663-4ec6-a7a1-1c879c37b41b)
+
+## Table box
+Table with a specific design. 
+
+![2024-02-21_tablebox_block](https://github.com/rage/secret-project-331/assets/46688963/618292be-e5a6-4dc6-8bc6-dfb00390f796)
 
 ## Thinglink
 Embed Thinglink content.
