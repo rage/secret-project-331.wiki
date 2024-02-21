@@ -23,6 +23,11 @@ Add and display code snippets with syntax highlighting.
 
 ![2024-02-21_code_block](https://github.com/rage/secret-project-331/assets/46688963/7dfc1538-8b35-441a-b770-9bdb911f3ae3)
 
+## Columns
+Arrange content in columns to have show contents side by side.
+
+![2024-02-21_columns](https://github.com/rage/secret-project-331/assets/46688963/cbff8f68-5df9-4252-b8d4-ba8d90a8ad05)
+
 ## Conditional Block
 Contents of the block will be shown to students who all the given conditions. For example, a student must have a completed a certain course module before they will see the contents of the block. The block can contain following blocks: Heading, Paragraph, Button, Buttons. 
 
@@ -78,6 +83,11 @@ Add quotes that include the quote text and the name of the person or entity bein
 Add quotes that include the quote text and the name of the person or entity being quoted.
 
 ![2024-02-21_quote_block](https://github.com/rage/secret-project-331/assets/46688963/ea7d08b8-f63e-4c2e-9a2f-c70847567b12)
+
+## Separator
+Create clear visual separation between elements.
+
+![2024-02-21_separator](https://github.com/rage/secret-project-331/assets/46688963/101d1da9-f2f8-4988-8b6f-90331b17051a)
 
 ## Table
 Add tables.
