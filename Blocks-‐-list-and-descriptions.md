@@ -5,10 +5,18 @@ Block that helps parts of content stand out.
 
 ![2024-02-21_aside_block](https://github.com/rage/secret-project-331/assets/46688963/fe06fb90-f71c-4168-998f-05d7e9823bbf)
 
+## Audio
+Embed audio files.
+
 ## Authors
 Display brief bio and photo of author(s) of a specific page. Images and text can be used within the block.
 
 ![2024-02-21_author_block](https://github.com/rage/secret-project-331/assets/46688963/a73a80cb-026c-4217-bab7-d0fba894172a)
+
+## Buttons
+Add buttons with links to other pages. 
+
+![2024-02-21_buttons_block](https://github.com/rage/secret-project-331/assets/46688963/5ad85af3-91b1-4053-92c1-b787d87ab5cb)
 
 ## Code
 Add and display code snippets with syntax highlighting.
@@ -18,13 +26,22 @@ Add and display code snippets with syntax highlighting.
 ## Conditional Block
 Contents of the block will be shown to students who all the given conditions. For example, a student must have a completed a certain course module before they will see the contents of the block. The block can contain following blocks: Heading, Paragraph, Button, Buttons. 
 
+## File
+Upload files for students to download. Creates a download button on the page.
+
 ## Heading
 Add and edit headings.
 
 ## Highlight Box
+For highlighting short pieces of text.
+
+![2024-02-21_highlight_box_block](https://github.com/rage/secret-project-331/assets/46688963/b7a59f5a-209a-4fee-8135-ee365fee4757)
 
 ## iframe
 A generic block for embedding content from other webpages. Please note that the LMS has blocks for embedding specific services such as YouTube videos. "An inline frame (iframe) is a HTML element that loads another HTML page within the document. It essentially puts another webpage within the parent page. They are commonly used for advertisements, embedded videos, web analytics and interactive content."
+
+## Image
+Add images.
 
 ## Infobox
 Block that helps parts of stand out.
