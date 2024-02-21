@@ -31,6 +31,9 @@ Arrange content in columns to have show contents side by side.
 ## Conditional Block
 Contents of the block will be shown to students who all the given conditions. For example, a student must have a completed a certain course module before they will see the contents of the block. The block can contain following blocks: Heading, Paragraph, Button, Buttons. 
 
+## Embed
+Generic embed block used with embed URLs. Please note that the LMS has blocks for embedding specific services such as YouTube videos.
+
 ## File
 Upload files for students to download. Creates a download button on the page.
 
@@ -66,6 +69,9 @@ Add instructions that stand out from the rest of the course material.
 ## List
 Ordered (numbers) and unordered (bullet points) lists. 
 
+## Mentimeter
+Embed Mentimeter content.
+
 ## Paragraph
 Enter and format text.
 
@@ -89,15 +95,33 @@ Create clear visual separation between elements.
 
 ![2024-02-21_separator](https://github.com/rage/secret-project-331/assets/46688963/101d1da9-f2f8-4988-8b6f-90331b17051a)
 
+## Spacer
+Add empty space between elements.
+
+## Spotify
+Embed content from Spotify.
+
 ## Table
 Add tables.
 
 ![2024-02-21_table_block](https://github.com/rage/secret-project-331/assets/46688963/232eb5dc-e663-4ec6-a7a1-1c879c37b41b)
 
+## Thinglink
+Embed Thinglink content.
+
+## Twitter
+Embed Twitter / X content.
+
 ## Verse
 For adding poetry, lyrics and other kinds of verse. 
 
 ![2024-02-21_verse_block](https://github.com/rage/secret-project-331/assets/46688963/7f8f4853-591e-4cc3-89aa-753d2b79c2c3)
+
+## Vimeo
+Embed Vimeo videos.
+
+## Youtube
+Embed YouTube videos.
 
 
 
