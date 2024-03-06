@@ -62,6 +62,7 @@ Course front page is the page that potential students first see when they begin 
 * 2.2. Write a brief and inviting description of the course. 
 * 2.3 Create links to information pages such as the FAQ. You can use the _top level pages_ block as well. 
 * 2.4. Add images to course chapter cards (instructions [on this wiki page](https://github.com/rage/secret-project-331/wiki/Editing-chapters-and-chapter-cards).
+* 2.5. Peer-reviewed exercises: Add example answers for students to peer review: We recommend that you and other course staff submit sample answers to peer review exercises. The number of sample answer should be the number of minimum peer reviews to give. This way students who are first to complete the exercises have answers to peer review immediately after they have submitted their own answers and do not have to wait for answers by other students. The sample answers do not need to be perfect or ideal answers, but instead something similar to what students might submit. 
 
 ### 3. Make sure images have alt text
 Go through your images and make sure they have alt texts if they are not decorative. You can find more detailed instructions related to alt texts next to the alt text field of an image. 
