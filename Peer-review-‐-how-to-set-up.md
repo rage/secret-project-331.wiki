@@ -93,6 +93,9 @@ Student A would receive 3 out of 4 points for the submission to the exercise.
 5. Student A waits until they have enough peer reviews from other students. 
 6. Student A receives points for the exercise based on the `Peer review accepting strategy`.
 
+## Tip: Add example answers for students to peer review
+We recommend that you and other course staff submit sample answers to peer review exercises. The number of sample answer should be the number of minimum peer reviews to give. This way students who are first to complete the exercises have answers to peer review immediately after they have submitted their own answers and do not have to wait for answers by other students. The sample answers do not need to be perfect or ideal answers, but instead something similar to what students might submit. 
+
 ## Special cases
 * **Not enough peer reviews received**: If the student does not receive enough peer reviews for their answer: The answer will be automatically moved answers requiring attention category (in other words, to be graded by the teacher) after **21 days (3 weeks)**.
 * **Teacher does not grade in time**: If the teacher does not grade an answer in the answers requiring attention category within **90 days (3 months)**, student will automatically receive full points for the answer.
