@@ -10,6 +10,12 @@ In the context of MOOC courses, certificates are often used to verify that a stu
 - Format: SVG image (.svg)
 - Size: TBA
 - Fonts: Lato (defined in the system), others can be added.
+- Content: The image file (SVG) should include all other content (logos, course description, etc.) besides the automatically filled information: student name, timestamp, verification link
+
+## Certificate template
+You can use the following certificate template as a starting point for the desing of you own certificate:
+![certificate-template_general](https://github.com/rage/secret-project-331/assets/46688963/588a5d22-e8a8-4866-b77b-c63b23e716bf)
+If you need a tool to edit .svg files, you can download Inkscape software from the University Software Center (if you are a University of Helsinki staff member)
 
 ## How to configure
 
