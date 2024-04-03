@@ -9,7 +9,7 @@ In the context of MOOC courses, certificates are often used to verify that a stu
 ## Certificate guidelines
 - Format: SVG image (.svg)
 - Size: TBA
-- Fonts: Lato (defined in the system), others can be added.
+- Fonts: Lato (defined in the system), others can be added. Font should be available through Google Fonts. 
 - Content: The image file (SVG) should include all other content (logos, course description, etc.) besides the automatically filled information: student name, timestamp, verification link
 
 ## Certificate template
