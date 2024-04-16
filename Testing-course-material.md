@@ -12,5 +12,22 @@ You can remove exercise submissions and reset exercise points.
 * **reset my own progress on the course**: Remove all exercise submissions that you have done and reset your points on the course.
 * **reset progress for all students on the course (works only on draft courses)**: Remove all exercise submissions by **all** users. This only works on courses that are in draft mode.
 
-## Group of students
+![2024-04-16_reset-buttons](https://github.com/rage/secret-project-331/assets/46688963/0ae403ab-69ad-41e8-a4a6-96dd1135b814)
 
+## Group of students or other testers
+While the course is draft mode, students cannot access freely. Here's how you can enable a group of students or other testers to test the course material
+1. Ask testers to create a user account and log into the platform. Steps under the heading Register as user on the [Get Started wiki page](https://github.com/rage/secret-project-331/wiki/Get-started).
+2. After a tester has completed the steps above, go to _permissions_ tab in admin mode. 
+3. Enter tester email address and select the _material viewer_ role and click _add user_ button. 
+
+![2024-04-16_add-material-viewer](https://github.com/rage/secret-project-331/assets/46688963/a357c370-8e43-4e14-a1cd-52d2cb9da9ae)
+
+After this, the tester can view course material pages and complete exercises even if the course is in draft mode. With the _material viewer_ role, the testers cannot access the admin mode and therefore the role is ideal for testing. 
+
+### Troubleshoot
+![2024-04-16_error_has-not-logged-in](https://github.com/rage/secret-project-331/assets/46688963/4bc98764-8c65-4fea-8c1d-6c0863bef2dd)
+
+If you are unable to add user and see a message similar to the image above, make sure that
+* the tester has created a MOOC.fi user account
+* the tester has logged into the courses.mooc.fi platform once
+* you are trying to add the tester with the correct email address (the one that they have used to register for the platform. 
