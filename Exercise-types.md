@@ -47,6 +47,16 @@ This page explains the different exercise types available. More exercise types w
 * **When to use**: When you want the student to submit a short written answer. For example a single word or number.
 * **Tip**: Try out [regex101](https://regex101.com/) to formulate and test your regex rules.
 
+#### How to set up
+* Currently, always select _Regex_ as grading strategy (this instruction will change once the block is updated)
+* **format regular expression* = Prevents student from submitting an answer that where the format is incorrect. For example, if the student is asked to submit a single character answer, the format regular expression check prevents students from submitting answers longer than one character. 
+* **validity regular expression* = checks whether the student's submission matches the correct answer. For example, if the student is asked to submit a single character answer, and the correct answer is 'w' or 'W', the validity regular expression checks if students answer is correct and worth a point. 
+
+Example
+* Exercise: in Python, which **character** do you have to pass as an argument to the function `open` if you want to open the file for writing and want the whole file content to be overwritten.
+* **format regular expression* = `^[a-z]{1}` This rule should prevent the student from entering anything longer than 1 character and that the character should be from the Latin alphabet, not a numeral or symbol.  The character should also be lower case. 
+* **validity regular expression* = `^[w]{1}` This rule should check if the student's submission is the character we are looking for, in this example case 'w'
+
 ## Specialized
 
 ### Scale
