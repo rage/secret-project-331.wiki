@@ -34,6 +34,8 @@ Send an email to MOOC Center (mooc@cs.helsinki.fi) and schedule a Zoom meeting w
 
 #### Structure
 
+![MOOC-structure](https://github.com/rage/secret-project-331/assets/46688963/f9fb8498-c61e-4d4f-8666-500b7fe48864)
+
 * Course front page (title, brief course description, links to FAQ and other information pages, list of chapters)
    * Chapter 1 front page (brief description of the chapter contents and goals (optional), chapter page list, chapter exercise list)
       * Page 1 (learning content: text, videos, exercises)
