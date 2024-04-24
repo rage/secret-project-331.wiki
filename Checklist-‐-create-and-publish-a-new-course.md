@@ -49,7 +49,7 @@ Course materials on the platform are organized into chapters and pages.
 
 #### Exercise tips
 * Create **multiple slides** for each (multiple-cchoice) exercise. Each student is randomly assigned one slide per exercise. This makes sharing answers or working together a bit more difficult as each student gets a different set of questions to answer.
-* Try to use **multiple exercise types** in your course material. Do not rely exclusively on multiple-choice questions. Essay-type exercises that are peer-reviewed are a good way to add interaction between students and create variation in exercise types. [This wiki page explains how to set up peer-review exercises.](https://github.com/rage/secret-project-331/wiki/Peer-review-%E2%80%90-how-to-set-up) 
+* Try to use **multiple exercise types** in your course material. Do not rely exclusively on multiple-choice questions. Essay-type exercises that are peer-reviewed are a good way to add interaction between students and create variation in exercise types. You can set the point threshold for the course so that students cannot pass the course by only completing multiple-choice exercises. [This wiki page explains how to set up peer-review exercises.](https://github.com/rage/secret-project-331/wiki/Peer-review-%E2%80%90-how-to-set-up) 
 
 ## Polish and launch
 
