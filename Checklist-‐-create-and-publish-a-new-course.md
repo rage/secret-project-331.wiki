@@ -47,6 +47,10 @@ Course materials on the platform are organized into chapters and pages.
 * Each Chapter has a **chapter front page** that lists all pages and exercises in the chapter. This page can also include a short description of the chapter contents and learning objectives. For example, take a look at the Uncover Finnish Education MOOC [Chapter 1 front page](https://courses.mooc.fi/org/uh-edu/courses/uncover-finnish-education/chapter-1). 
 * **Pages** contain the actual learning content of the course: text, video, audio, embedded content, exercises
 
+#### Exercise tips
+* Create **multiple slides** for each (multiple-cchoice) exercise. Each student is randomly assigned one slide per exercise. This makes sharing answers or working together a bit more difficult as each student gets a different set of questions to answer.
+* Try to use multiple exercise types in your course material. Do not rely exclusively on multiple-choice questions. Essay-type exercises that are peer-reviewed are a good way to add interaction between students and create variation in exercise types. [This wiki page explains how to set up peer-review exercises.](https://github.com/rage/secret-project-331/wiki/Peer-review-%E2%80%90-how-to-set-up) 
+
 ## Polish and launch
 
 ### 1. Add FAQ and Contributors pages
