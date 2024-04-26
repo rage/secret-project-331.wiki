@@ -24,6 +24,19 @@ While the course is draft mode, students cannot access freely. Here's how you ca
 
 After this, the tester can view course material pages and complete exercises even if the course is in draft mode. With the _material viewer_ role, the testers cannot access the admin mode and therefore the role is ideal for testing. 
 
+## Restrict access to individual chapter
+
+1. Go to __Pages__-tab
+2. Click three dots next to chapter heading.
+3. Select __Edit__
+
+![2024-04-26_edit_chapter](https://github.com/rage/secret-project-331/assets/46688963/c1c1f0a3-6457-4020-a00f-0844da669c1e)
+
+4. Set **Opens at** date into the future. 
+5. Confirm changes with the Update button.
+
+![2024-04-26_set-opens-at](https://github.com/rage/secret-project-331/assets/46688963/ff7e7208-374d-49f3-8472-f9fa9881d2ab)
+
 ### Troubleshoot
 ![2024-04-16_error_has-not-logged-in](https://github.com/rage/secret-project-331/assets/46688963/4bc98764-8c65-4fea-8c1d-6c0863bef2dd)
 
