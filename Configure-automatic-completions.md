@@ -12,9 +12,12 @@ You set completion requirements for each module separately. Each module consist 
 
 ### Steps
 
-#### 1. Edit module information
+#### 1. Open default module for editing 
+Scroll down on the page to find the __default module__. If your course only has one module (and one course code in Sisu), do not create a new module. 
+![2024-04-26_edit_default_module](https://github.com/rage/secret-project-331/assets/46688963/c3b835c8-ee74-4829-8dca-d940fa0ee9c3)
 
-![2022-12-12_enable_automatic_completion](https://user-images.githubusercontent.com/46688963/207037217-8284eac8-7655-44c0-ab6f-ed2a70b73e6b.png)
+#### 2. Edit module information 
+![2024-04-26_automatic_completion_edit_module_info](https://github.com/rage/secret-project-331/assets/46688963/a5554139-507d-40c7-8925-cda1c85076d4)
 
 * **Starts**: First chapter of the module. Make sure default settings are correct.
 * **Ends**: Last chapter of the module. Make sure default settings are correct.
@@ -25,21 +28,21 @@ You set completion requirements for each module separately. Each module consist 
 * **Exercises attempted threshold**: Set the number of exercises student has to attempt to pass the course. As long as a student submits any answer, the exercise is consider attempted by the system. 
 * **Requires completing an exam**: If you check this box, the student does not receive a completion based on the _points threshold_ and _exercises attempted threshold_ set above. Instead, the student is able to access the course exam if they meet the completion requirements. See separate instruction page for configuring an exam. 
 * **Override completion registration link**: Check this selection if you want to manually configure where student is directed from the registration link on the congratulations block that they see when they pass the course. For example, you can direct students to a subpage with further enrollment instructions. If your course is a University of Helsinki course where students enroll through the Open University, you can leave this unchecked.
-* **Completion registration link**: Paste the link (where students who have passed the course should be directed to if they want to register their completion) here. 
+* **Completion registration link**: This is only used when override completion registration link is active and students do not register credits though the University of Helsinki Open University. Paste the link (where students who have passed the course should be directed to if they want to register their completion) here. 
 
-#### 2. Confirm changes
+#### 3. Confirm changes
 
 Remember to confirm the changes you have made with check mark in the bottom right corner of the module settings (see image below)
 
-![2022-12-12_enable_automatic_completion_confirm](https://user-images.githubusercontent.com/46688963/207048165-22ad9ac0-2ee7-4d2f-be63-3f08e7fd8496.png)
+![2024-04-26_automatic_completion_save_changes](https://github.com/rage/secret-project-331/assets/46688963/698f3a70-b51f-43c6-afe0-a6ed1b1698be)
 
-#### 3. Save changes to modules
+#### 4. Save changes to modules
 
 Finally, save all changes you have made to modules in the separate dialog.
 
 ![2022-12-12_modules_save_changes](https://user-images.githubusercontent.com/46688963/207048417-835bd301-644b-4677-8b0c-a5988089c644.png)
 
-#### 4. Remember to add Congratulations block to the course front page. 
+#### 5. Remember to add Congratulations block to the course front page. 
 
 Otherwise students will not know whether they have passed the course or not.
 
