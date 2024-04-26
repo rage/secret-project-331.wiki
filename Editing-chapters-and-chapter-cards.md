@@ -1,4 +1,4 @@
-This page describes how course authors can edit chapters and customize chapter cards displayed on the course material front page. 
+This page describes how course authors can edit chapters and customize chapter cards displayed on the course material front page. Last section explains how to restrict access to chapter.
 
 ![2022-09-29_chapter_cards_01](https://user-images.githubusercontent.com/46688963/193038341-70e0018e-97e4-4ee0-8c17-2c8b802a2391.png)
 
