@@ -80,7 +80,13 @@ Once you have all course exercises in place you can set the threshold for
 See instructions for setting up completion requirements [on this wiki page](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions)
 If your course is graded on the scale 0-5 or you don't want to automatically give completions for some other reason see instructions for giving completions manually here: [Manual completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions)
 
-### 5. Make course public
+### 5. Get feedback from testers
+* Ask for your colleagues or a small group of students to test the course. This wiki page explains how you how course material can be tested: [Testing course material](https://github.com/rage/secret-project-331/wiki/Testing-course-material)
+* Based on the feedback received from testers, do improvements to the course material. 
+
+### 6. Make course public
 Remember to remove draft checkbox in the course material settings once you want the course to be visible to the public: _Overview_ tab -> _Edit_ button -> uncheck _draft_ -> update
 
 ![2024-01-11_make_course_visible](https://github.com/rage/secret-project-331/assets/46688963/e5758c41-b1ed-40c6-8985-b7c46699b5cc)
+
+* Please make sure the MOOC Center staff knows when the course material is opened to public.
