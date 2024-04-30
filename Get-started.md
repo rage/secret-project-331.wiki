@@ -2,7 +2,7 @@ This page helps you get started with editing your course area on the courses.moo
 
 ## Register as a user
  
-1. [Create a MOOC.fi user account](https://www.mooc.fi/en/sign-up/)
+1. [Create a MOOC.fi user account](https://courses.mooc.fi/signup?return_to=%2F)
 2. [Log in to the course platform](https://courses.mooc.fi/)
 3. Send a message to your contact person on the MOOC Center team. 
 
