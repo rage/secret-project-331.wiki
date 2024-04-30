@@ -20,6 +20,7 @@ The Open University contact person will create
 Send an email to MOOC Center (mooc@cs.helsinki.fi). In your email, include 
 * a link to the course material, 
 * the Sisu course code 
+* name and email address of the responsible teacher
 MOOC Center will be in touch with admins of the Suotar system (Toska group) that handles writing the course completion information to Sisu. 
 
 ## Create course material
