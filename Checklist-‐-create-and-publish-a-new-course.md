@@ -78,6 +78,7 @@ Once you have all course exercises in place you can set the threshold for
 * the number of exercises that students must attempt (out of the total number of exercises on the course)
 * the number of points that students need to receive (out of total points available for all exercises)
 See instructions for setting up completion requirements [on this wiki page](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions)
+If your course is graded on the scale 0-5 or you don't want to automatically give completions for some other reason see instructions for giving completions manually here: [Manual completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions)
 
 ### 5. Make course public
 Remember to remove draft checkbox in the course material settings once you want the course to be visible to the public: _Overview_ tab -> _Edit_ button -> uncheck _draft_ -> update
