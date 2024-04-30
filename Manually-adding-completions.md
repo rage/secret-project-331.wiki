@@ -43,6 +43,6 @@ user_id,grade,completion_date
 ```
 
 ## What happens after a student has received a completion
-Student that has received a completion will see a congratulations message (on green background) on the course front page. The congratulations message includes the course grade and button to register their completion. This button takes the student to the Open University enrollment system. 
+Student that has received a completion will see a congratulations message (on green background) on the course front page. The congratulations message includes the course grade and button to register their completion. This button takes the student to the Open University enrollment system. After the student has completed the course enrollment, credits will be registered to Sisu. 
 
 
