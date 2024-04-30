@@ -1,7 +1,10 @@
 This page explains how conditions for automatic course completions can be configured.
 
 ## What are automatic completions?
-Automatic completions enable students who complete enough exercises and receive enough points to pass courses automatically. This reduces the need teacher involvement.
+Automatic completions enable students who complete enough exercises and receive enough points to pass courses automatically. This reduces the need for teacher involvement.
+
+## When to use automatic completions?
+Automatic completions are suitable for MOOC course that are graded on the scale **pass-fail**. Course completion can be based on just course exercises, or course exercises and an exam. If your course is graded on the scale 0-5 or want to give the completion manually for some other reason, see this wiki page: [Manual completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions)
 
 ## Where and how to configure automatic completions
 You can configure automatic completions in the editor view, on the Modules tab (see image below).
