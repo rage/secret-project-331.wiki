@@ -13,6 +13,7 @@ See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki
 ![2024-05-15_peer-review_02](https://github.com/rage/secret-project-331/assets/46688963/d0122793-cfba-4dd1-a65a-21588572bd67)
 
 * **Add peer review**: toggle peer review on / off. 
+* **Add self review**: If enabled: Once student has 
 * **Use course default peer review config**: 
    * On: the exercise uses the shared courses default peer review settings. This is useful if all peer reviews follow the same format, for example students always answer the same set of questions.
    * Off: the peer review settings only apply to this particular question. This is useful if the peer review questions only apply to this one question. 
