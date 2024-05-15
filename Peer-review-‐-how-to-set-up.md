@@ -9,7 +9,8 @@ See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki
 
 ### 2. Configure peer review 
 
-![2023-10-12_peer-review_setup](https://github.com/rage/secret-project-331/assets/46688963/6a818247-548e-42b4-9075-6166164ea6f1)
+![2024-05-15_peer-review_01](https://github.com/rage/secret-project-331/assets/46688963/28ea3db3-a0f1-4327-90ec-eada5f7da510)
+![2024-05-15_peer-review_02](https://github.com/rage/secret-project-331/assets/46688963/d0122793-cfba-4dd1-a65a-21588572bd67)
 
 * **Add peer review**: toggle peer review on / off. 
 * **Use course default peer review config**: 
@@ -35,7 +36,7 @@ See [Add new exercise wiki page](https://github.com/rage/secret-project-331/wiki
 * RESULT: 3.5 > 2.1 (Peer review accepting threshold set for the exercise task), which means that Student A's answer is passes the check and receives points. 
 
 ### 3. Add peer review questions
-![2023-10-12_configure_peerreview_questions](https://github.com/rage/secret-project-331/assets/46688963/45c92a62-84e0-4fe8-afb1-38164c0ae360)
+![2024-05-15_peer-review-questions](https://github.com/rage/secret-project-331/assets/46688963/eef4d1af-9eb1-4b02-a680-519379538410)
 
 * **Add peer review question** button: Adds a new peer review question
 * **Peer review question type** dropdown: Select question type (likert scale, essay). Likert scale questions are required if you want to use automatic scoring for the exercise task.
