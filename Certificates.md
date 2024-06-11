@@ -46,3 +46,7 @@ Settings:
 Finally, once a student has passed the course, they should be able to generate their certificate through the **Generate certificate for completion** button. 
 
 ![2023-06-08_generate_certificate_button](https://github.com/rage/secret-project-331/assets/46688963/c64e0c37-ef51-4cd3-8f84-85718a8fe566)
+
+## FAQ
+Q: If a student receives grade 0, can they still generate a certificate?
+A: No, if a student receives grade 0 (which corresponds to fail), student cannot generate a certificate for the course. The 'generate certificate' button does not appear in the congratulations block. 
