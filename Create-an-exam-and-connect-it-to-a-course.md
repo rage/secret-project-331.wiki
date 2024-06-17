@@ -1,15 +1,15 @@
 This page explains how you can create and exam and connect it to your course.
 
-**NOTE!: 25.04.2023: Currently only MOOC Center staff can add new exams to the system.**
-
 ## Create a new exam
 1. Log in with a user account with admin level permissions
-2. Go to the organization page your course is on
+2. Go to the organization page your course is on. All organizations are [listed on this page](https://courses.mooc.fi/organizations). 
 
 ![2023-04-25_organization_page](https://user-images.githubusercontent.com/46688963/234217880-d9caa67d-b02f-4051-922e-f98a39f9610e.png)
 
 3. Scroll to the bottom of the page to see the list of exams.
 4. Click the _Create_ button.
+
+If you do not see the _Create_ button, it means that you do not have the required permission to create exams in the organization. In such a case, please contact MOOC Center staff. 
 
 ## Fill in exam details
 
