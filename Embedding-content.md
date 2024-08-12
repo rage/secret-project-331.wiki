@@ -12,6 +12,7 @@ Examples:
 * **Mentimeter**. In the editor press the share button, and copy one of the links in the dialog.
 * **Spotify**. Got to spotify on your web brower. Copy the link from your browser address bar. Example link: https://open.spotify.com/track/2zRJYdFxMkIVivVdtE7qVu
 * **Twitter**: copy the link from the browser address bar. Example link: https://twitter.com/helsinkiuni/status/1640956958583959553?cxt=HHwWgsDRgZzq7MUtAAAA
+* **Unitube**: Use the iFrame block. Write a link in this format: https://unitube.it.helsinki.fi/unitube/embed.html?id=1234abcd-12ab-12a1-1a12-7418d836ca90. Copy the last part from the Unitube address bar URL, example: https://www.helsinki.fi/fi/unitube/video/**1234abcd-12ab-12a1-1a12-7418d836ca90**
 
 ## Alternative way for other services
 
