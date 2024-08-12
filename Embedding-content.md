@@ -16,8 +16,7 @@ Examples:
 ## Unitube
 * Use the iFrame block. Write a link in this format: 
    * https://unitube.it.helsinki.fi/unitube/embed.html?id=6f9ab146-bd85-4268-802f-098003466829. 
-* Copy the last part from the Unitube address bar URL, example: https://www.helsinki.fi/fi/unitube/video/6f9ab146-bd85-4268-802f-098003466829 
-* -> **6f9ab146-bd85-4268-802f-098003466829**
+* Copy the last part from the Unitube address bar URL, example: https://www.helsinki.fi/fi/unitube/video/6f9ab146-bd85-4268-802f-098003466829 -> **6f9ab146-bd85-4268-802f-098003466829**
 
 ## Alternative way for other services
 
