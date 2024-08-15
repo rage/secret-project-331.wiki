@@ -12,6 +12,7 @@ Recommended format for images: **.svg**
 - **Hero-image on (lesson) pages**: It is possible to place .svg (Scalable Vector Graphics) images to page hero sections.
 
 ## Hero images
+Large images that stretch from one of the students screen to the other. 
 
 * Image format: .svg (Scalable Vector Graphics)
 * Smaller is better: Make hero images as small possible in file size.
@@ -19,5 +20,15 @@ Recommended format for images: **.svg**
 * Only use images up to 1 MB (1000 KB). 
 * Make images repeatable, pattern-like. This we can seamlessly repeat the same image on wider screens. OR Make image edges (left and right) end in the image background color. This way the image blends to the background on larger screens. 
 * Leave space in the middle of the image for the title of the course (automatically rendered on top of the image by the system). [See 5G MOOC hero image for example](https://courses.mooc.fi/org/uh-cs/courses/5g-mooc).
+
+### Landing page hero image
+* The first image that students see when they open the course material. 
+![2024-08-15_front_page_hero_image](https://github.com/user-attachments/assets/213bc054-a68f-4bc7-a2ef-6b41bc078cf8)
+
+### Chapter front page hero image and (lesson) page hero image
+* The first image on the front page of a chapter and on each lesson page. Each page can have a different image.
+![2024-08-15_chapter_and_lesson_page_hero_image](https://github.com/user-attachments/assets/59f597aa-6fb6-4a96-9e52-7e504b42d645)
+
+
 
 Send images to the MOOC Center team to see that they work within the course platform. Alternatively add the images to the course platform yourself and notify the MOOC team, so they can check that the images meet the requirements of the platform. 
