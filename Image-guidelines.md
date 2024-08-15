@@ -29,6 +29,9 @@ Large images that stretch from one of the students screen to the other.
 * The first image on the front page of a chapter and on each lesson page. Each page can have a different image.
 ![2024-08-15_chapter_and_lesson_page_hero_image](https://github.com/user-attachments/assets/59f597aa-6fb6-4a96-9e52-7e504b42d645)
 
-
+## Chapter card images
+* Chapter card images are displayed in the chapters grid on the course front page. 
+* You can, for example, use the chapter hero image on chapter cards as well, or a variation of the image. This way the identity of the chapter stays consistent. 
+![2024-08-15_chapter_card_images](https://github.com/user-attachments/assets/9e5712c8-2465-4d74-b8cf-96a41adf0ef7)
 
 Send images to the MOOC Center team to see that they work within the course platform. Alternatively add the images to the course platform yourself and notify the MOOC team, so they can check that the images meet the requirements of the platform. 
