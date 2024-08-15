@@ -34,5 +34,5 @@ This page gives you a rough guide for creating images for the platform.
 * **Size**: Maximum width 768px; the height is not defined - any height is fine as far it doesn’t break the aspect ratio of the image.
 ![2024-08-15_body_text_image](https://github.com/user-attachments/assets/406d7aec-3f3c-4260-9ab7-d1e8105c551f)
 
-
+## How to make sure images work on the platfrom
 Send images to the MOOC Center team to see that they work within the course platform. Alternatively add the images to the course platform yourself and notify the MOOC team, so they can check that the images meet the requirements of the platform. 
