@@ -44,4 +44,26 @@ This page helps you create exams and configure their settings.
 * **Edit exam**: Edit exam details such as start time, end time, duration.
 
 ## Exam grading
+Exam grading is either automatic or manually done by teacher. By default exam answer submissions are graded automatically - this works for multiple-choice exercises and others where students do not write longer answers themselves. Manual grading is enabled with the `Grade exam manually` checkbox while editing answer options.
 
+![2024-09-03_grade_exam_manually](https://github.com/user-attachments/assets/6098688e-2ac6-4a4a-959d-3608908f0acb)
+
+### Automatic grading 
+* All answer submissions are automatically graded. Students will receive an automatic completion for the MOOC course after the exam period is over if the following conditions are met:
+1. `Related courses can be completed automatically` is enabled and number of points required  is set in exam settings
+2. Course is connected to the MOOC material (see section __manage your exam__ on this page)
+3. Student receives enough points to pass.
+
+### Manual grading
+
+
+## Create instructions for students
+Exam instructions are shown to students before they start their exam attempt and the timer starts to run.
+
+### How create exam instructions
+1. In the exams list click the `Manage` link.
+2. Select `Edit exam instrucions`
+3. Write the instructions and click save.
+
+### Example instructions 
+> Use the submit button to save your answer to each exercise question. You can use the 'End exam' button to finish your exam attempt. However, using the 'End exam' button is not required. It is enough to submit each answer before the exam attempt time ends. If you use the 'End exam' button, you cannot continue to answer exam questions even if you have time left. You are allowed to use the course material and other sources of information while answering the questions. Do not use LLMs (including tools like ChatGPT). 
