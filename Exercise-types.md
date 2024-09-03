@@ -79,6 +79,15 @@ Example
 
 ## Specialized
 
+### Highlighting
+![2024-09-03_highlighting](https://github.com/user-attachments/assets/34d93294-1ccc-4b28-a97e-965948df035c)
+
+* **What**: Students click on words or phrases in a text to highlight them. 
+* **When to use**: This exercise type is useful for language learning and finding key information in a text, for example.  
+* **How to use**: The text can include multiple blanks. Mark the correct answer with brackets to create a blank, for example `[ran]`.
+
+***
+
 ### Scale
 ![2023-01-11_scale_exercise](https://user-images.githubusercontent.com/46688963/211820441-11cfa20f-fe14-436f-aeac-f342123a9dc0.png)
 
