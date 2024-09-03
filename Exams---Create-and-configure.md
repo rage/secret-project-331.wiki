@@ -76,6 +76,8 @@ Manual grading is enabled with the `Grade exam manually` checkbox while editing 
 
 * 6. Finally, in the manual grading overview, publish grades to students. Students will not be able to see their score until you publish grades.
 
+**NOTE!** Remember to generate a manual completion for all students who passed the exam. See [Manually adding completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions)
+
 ## Create instructions for students
 Exam instructions are shown to students before they start their exam attempt and the timer starts to run.
 
