@@ -15,6 +15,7 @@ This page helps you create exams and configure their settings.
 * **Starts at**: Set the time when your exam will open to students.
 * **Ends at**: Set the end time for your exam. After this, students can no longer access the exam. Students must start their exam attempt between the start and end time.
 * **Time in minutes**: Set the amount minutes students can work on the exam after they open it. 
+* **Grade exam manually**: Select this option if you want to grade exercise submissions manually. See section **Exam grading** below for more information.
 * **Related courses can be completed automatically**: Check this option if you want students to receive an automatic completion for the course based on points received in the exam.
 * **Minimum points to pass**: Set the number of points required to pass the course.
 * **Duplicate**: Check this option if you want to copy a previous exam as the template for the new one.
@@ -40,4 +41,7 @@ This page helps you create exams and configure their settings.
 * **Edit exam instructions**: This instruction page is displayed to students before they begin working on the actual exam. Here it is good tell the students: What kind of exercises are in the exam. How much time the students have to complete the exam once they start.
 * **Export points as CSV**: Download exam points done in .csv format (after there are exam submissions).
 * **Export submissions as CSV**: Download student answers to exercises in .csv format ((after there are exam submissions).
+* **Edit exam**: Edit exam details such as start time, end time, duration.
+
+## Exam grading
 
