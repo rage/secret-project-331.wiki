@@ -72,6 +72,10 @@ Manual grading is enabled with the `Grade exam manually` checkbox while editing 
 
 * 5. Enter __score__, __feedback__, and click `Submit`. 
 
+![2024-09-03_manual_grading_publish](https://github.com/user-attachments/assets/2688bdf2-a5b4-46cd-a958-290586d35cd9)
+
+* 6. Finally, in the manual grading overview, publish grades to students. Students will not be able to see their score until you publish grades.
+
 ## Create instructions for students
 Exam instructions are shown to students before they start their exam attempt and the timer starts to run.
 
