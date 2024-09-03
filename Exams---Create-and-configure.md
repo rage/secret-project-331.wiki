@@ -44,7 +44,7 @@ This page helps you create exams and configure their settings.
 * **Edit exam**: Edit exam details such as start time, end time, duration.
 
 ## Exam grading
-Exam grading is either automatic or manually done by teacher. By default exam answer submissions are graded automatically - this works for multiple-choice exercises and others where students do not write longer answers themselves. Manual grading is enabled with the `Grade exam manually` checkbox while editing answer options.
+Exam grading is either automatic or manually done by teacher. By default exam answer submissions are graded automatically - this works for multiple-choice exercises and others where students do not write longer answers themselves. 
 
 ![2024-09-03_grade_exam_manually](https://github.com/user-attachments/assets/6098688e-2ac6-4a4a-959d-3608908f0acb)
 
@@ -55,14 +55,29 @@ Exam grading is either automatic or manually done by teacher. By default exam an
 3. Student receives enough points to pass.
 
 ### Manual grading
+Manual grading is enabled with the `Grade exam manually` checkbox while editing answer options. 
 
+* 1. In the exams list click the `Manage` link.
+* 2. Select `Grading`
+
+![2024-09-03_manual_grading_01](https://github.com/user-attachments/assets/a33032e6-c2d2-4c4d-8c1c-37f7bf34cd52)
+
+* 3. In the manual grading view, you see a list of all exercises. Click on the `Grade` button next to any question to start grading submissions for the exercise. 
+
+![2024-09-03_manual_grading_submissions](https://github.com/user-attachments/assets/7eb51bb9-14db-40a7-85cb-2057d531f597)
+
+* 4. Under each exercise, you will see a list of all exercise answer submissions. Click `Grade`.
+
+![2024-09-03_manual_grading_grade_submission](https://github.com/user-attachments/assets/1210db07-1537-499c-84e2-afab3cd9389e)
+
+* 5. Enter __score__, __feedback__, and click `Submit`. 
 
 ## Create instructions for students
 Exam instructions are shown to students before they start their exam attempt and the timer starts to run.
 
 ### How create exam instructions
 1. In the exams list click the `Manage` link.
-2. Select `Edit exam instrucions`
+2. Select `Edit exam instructions`
 3. Write the instructions and click save.
 
 ### Example instructions 
