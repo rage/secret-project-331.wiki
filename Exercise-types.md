@@ -21,6 +21,17 @@ This page explains the different exercise types available. More exercise types w
 * **What**: Similar to multiple choice, but student selects their answer through a dropdown menu. 
 * **When to use**: This exercise type is not as versatile as the other multiple-choice exercise. It can be useful in exercises where the list of answers is long and would take up a lot of space, and the answer options are short. Only allows the student to select one answer option.
 
+*** 
+
+### Dragging
+![2024-09-03_dragging](https://github.com/user-attachments/assets/30dd21d5-bed7-4f4a-880c-6399ed61951d)
+
+* **What**: Students select the correct answer option to fill a blank from a dropdown menu. Each answer option can only be selected once.
+* **When to use**: This exercise type is useful for language learning and studying terms related to a certain topic or field, for example.  
+* **How to use**: each option can include one or multiple blanks. Mark the correct answer with brackets to create a blank, for example `[ran]`. Fake options are added through separate inputs. 
+
+![2024-03-09_dragging-how-to-edit](https://github.com/user-attachments/assets/d7f36a7d-82a8-407c-836f-12e15b43788a)
+
 ***
 
 ### Select n
