@@ -12,7 +12,7 @@ The platform includes various exercise types that you can embed to your course m
 * number of tries
 * number of points available for each exercise. 
 
-You can find the complete list of exercise types on the [Exercise Types page](https://github.com/rage/secret-project-331/wiki/Exercise-types).
+Current exercise types include multiple-choice, fill-in-the-blank, and essay exercises, for example. You can find the complete list of exercise types on the [Exercise Types page](https://github.com/rage/secret-project-331/wiki/Exercise-types).
 
 ## Automatic completions
 Teachers can set up automatic completions to reduce manual grading work. Automatic completions are based on number of attempted exercises and total points received. 
