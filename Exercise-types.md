@@ -51,6 +51,15 @@ This page explains the different exercise types available. More exercise types w
 
 ***
 
+### Typing
+![2024-09-03_typing](https://github.com/user-attachments/assets/ea195e68-1cac-48fd-a1de-89acec707e22)
+
+* **What**: Students type the correct answer option to fill a blank in the text. Answers can be checked case sensitively, or case insensitively (ignoring capitalization). 
+* **When to use**: This exercise type is useful for language learning and studying terms related to a certain topic or field, for example.  
+* **How to use**: each option can include one or multiple blanks. Mark the correct answer with brackets to create a blank, for example `[ran]`.
+
+***
+
 ### Close-ended question
 ![2023-01-11_close-ended_exercise](https://user-images.githubusercontent.com/46688963/211778751-0fcc046e-a014-477c-b8d9-f8cf7fa767dc.png)
 
