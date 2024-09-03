@@ -2,12 +2,12 @@ This page helps you create exams and configure their settings.
 
 ## Create an exam
 
-**1. Go to organization front page**: Your course is under an organization. Go to the front page of your organization in courses.mooc.fi. 
-**2. Create exam**: Under the heading _Exams_, click the _create_ button (see image below). If you cannot see the button, ask administrators to check your rights.
+* **1. Go to organization front page**: Your course is under an organization. Go to the front page of your organization in courses.mooc.fi. 
+* **2. Create exam**: Under the heading _Exams_, click the _create_ button (see image below). If you cannot see the button, ask administrators to check your rights.
 
 ![2022-12-12_create_exam](https://user-images.githubusercontent.com/46688963/207051088-2696b17b-09e0-4f4f-8558-18caded6d5a6.png)
 
-**3. Configure exam**: Set basic information for your exam (see image below for fields).
+* **3. Configure exam**: Set basic information for your exam (see image below for fields).
 
 ![2022-12-12_exam_basic_info](https://user-images.githubusercontent.com/46688963/207052319-4c027061-c9fb-4d07-92cb-582a27df3647.png)
 
@@ -21,8 +21,8 @@ This page helps you create exams and configure their settings.
 
 ## Manage your exam
 
-**4. Go to exam manage page**: Find your exam in the exam list on the organization page. Click on the _Manage_ link below the exam title.
-**5. Connect your exam to course**: 
+* **4. Go to exam manage page**: Find your exam in the exam list on the organization page. Click on the _Manage_ link below the exam title.
+* **5. Connect your exam to course**: 
 * Copy the last part of the url in editor view of your course (see image below)
 
 ![2022-12-12_url_course_id](https://user-images.githubusercontent.com/46688963/207061321-f579a6e9-a059-4799-9240-86071ff57bd5.png)
