@@ -8,8 +8,13 @@
 * [Create and publish a new course](https://github.com/rage/secret-project-331/wiki/Checklist-%E2%80%90-create-and-publish-a-new-course) - Brief description of steps required to create and launch a new MOOC course. 
 * [Tips for copy editing](https://github.com/rage/secret-project-331/wiki/Tips-for-copy-editing) - How to write for a MOOC course.
 
-## Create and edit page contents
+## Course structure
+[Add chapters and lesson pages](https://github.com/rage/secret-project-331/wiki/Add-chapters-and-lesson-pages) - How to create the structure of your MOOC course though chapters and pages.
+
+## Edit contents of pages in MOOC material
 * [Blocks ‐ list and descriptions](https://github.com/rage/secret-project-331/wiki/Blocks-%E2%80%90-list-and-descriptions) - What elements are available and examples of their usage.
+* [Edit lesson pages](https://github.com/rage/secret-project-331/wiki/Edit-lesson-pages) - How to edit page contents.
+* [Add new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) - How to add new exercises. Hierarchy of exercise elements explained (Exercise, slide, task, quiz item). 
 
 ## Finishing up
 * [Configure automatic completions](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions) - Set thresholds for the number of exercises attempted and points required to completed the course.
