@@ -18,6 +18,7 @@
 * [Add new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) - How to add new exercises. Hierarchy of exercise elements explained (Exercise, slide, task, quiz item). 
 * [Page hero sections](https://github.com/rage/secret-project-331/wiki/Page-hero-sections) - How to edit page hero sections to make them visually appealing.
 * [Embedding content](https://github.com/rage/secret-project-331/wiki/Embedding-content) - How to embed different content types. 
+* [Author block](https://github.com/rage/secret-project-331/wiki/Author-block) - What is an author block and how to use it.
 
 ## Exercises
 * [Add new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) - How to add new exercises. Hierarchy of exercise elements explained (Exercise, slide, task, quiz item). 
@@ -30,9 +31,6 @@
 * [Exams - create and configure](https://github.com/rage/secret-project-331/wiki/Exams-%E2%80%90-Create-and-configure) - Optional: You can create an exam that students take on the MOOC platform. 
 * [Certificates](https://github.com/rage/secret-project-331/wiki/Certificates) - Optional: Configure unofficial course certificates that are not connected to credits. 
 * [Testing course material](https://github.com/rage/secret-project-331/wiki/Testing-course-material) - How to test your course material and how to open course material for group of testers.
-
-## Finetuning
-* [Author block](https://github.com/rage/secret-project-331/wiki/Author-block) - What is an author block and how to use it.
 
 ## Visuals
 * [Image guidelines](https://github.com/rage/secret-project-331/wiki/Image-guidelines) - What kind of images should be used in different elements of the MOOC material.
