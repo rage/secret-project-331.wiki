@@ -1,5 +1,8 @@
 This page explains how you can create and exam and connect it to your course.
 
+# This page is obsolete
+Please see page: [Exams - create and configure](https://github.com/rage/secret-project-331/wiki/Exams-%E2%80%90-Create-and-configure)
+
 ## Create a new exam
 1. Log in with a user account with admin level permissions
 2. Go to the organization page your course is on. All organizations are [listed on this page](https://courses.mooc.fi/organizations). 
