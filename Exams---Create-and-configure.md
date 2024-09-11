@@ -2,28 +2,45 @@ This page helps you create exams and configure their settings.
 
 ## Create an exam
 
-* **1. Go to organization front page**: Your course is under an organization. Go to the front page of your organization in courses.mooc.fi. 
-* **2. Create exam**: Under the heading _Exams_, click the _create_ button (see image below). If you cannot see the button, ask administrators to check your rights.
+* **Log in**: Log in with a user account with admin level permissions
+* **Go to organization front page**: Go to the organization page your course is on. All organizations are [listed on this page](https://courses.mooc.fi/organizations).
+* **Create exam**: Scroll to the bottom of the page to see the list of exams. Under the heading _Exams_, click the _create_ button (see image below). If you do not see the __Create__ button, it means that you do not have the required permission to create exams in the organization. In such a case, please contact MOOC Center staff.
 
 ![2022-12-12_create_exam](https://user-images.githubusercontent.com/46688963/207051088-2696b17b-09e0-4f4f-8558-18caded6d5a6.png)
 
-* **3. Configure exam**: Set basic information for your exam (see image below for fields).
+* **Configure exam**: Set basic information for your exam (see image below for fields).
 
 ![2022-12-12_exam_basic_info](https://user-images.githubusercontent.com/46688963/207052319-4c027061-c9fb-4d07-92cb-582a27df3647.png)
 
-* **Name**: Give your exam a descriptive title
+* **Name**: Enter a descriptive title for your exam. Include the name of the course and a reference to the time frame of the exam.
 * **Starts at**: Set the time when your exam will open to students.
 * **Ends at**: Set the end time for your exam. After this, students can no longer access the exam. Students must start their exam attempt between the start and end time.
 * **Time in minutes**: Set the amount minutes students can work on the exam after they open it. 
 * **Grade exam manually**: Select this option if you want to grade exercise submissions manually. See section **Exam grading** below for more information.
 * **Related courses can be completed automatically**: Check this option if you want students to receive an automatic completion for the course based on points received in the exam.
 * **Minimum points to pass**: Set the number of points required to pass the course.
-* **Duplicate**: Check this option if you want to copy a previous exam as the template for the new one.
+* **Duplicate**: Check this option if you want to use a previous exam as the templete for your new exam. The exercises and instructions of the old exam will be copied to the new exam. Use the dropdown below this option to select which exam to use as the base for copying.
 
 ## Manage your exam
 
-* **4. Go to exam manage page**: Find your exam in the exam list on the organization page. Click on the _Manage_ link below the exam title.
-* **5. Connect your exam to course**: 
+* **Go to exam manage page**: Find your exam in the exam list on the organization page. Click on the _Manage_ link below the exam title.
+
+![2023-04-25_manage_link](https://user-images.githubusercontent.com/46688963/234237794-e87b259f-fee4-4e6d-8bbc-7dcf0f12fbc4.png)
+
+**Manage your exam (see image below)**
+
+![2022-12-12_manage_exam](https://user-images.githubusercontent.com/46688963/207062364-11ac77ce-5cb0-43b9-b958-e82765bb92f0.png)
+
+* **Manage page**: Click this link to edit your exam content. You can edit your exam page like any other content page in the system. This page includes the actual exercises/assignments of your exam. Add the exam exercises here. Use slides to set up a random questions. For example, Exercise 1 has Slides 1, 2, 3. Once a student starts an exam attempt, one of these Slides is randomly assigned to the student to answer.
+* **Manage permissions**: Give access to exam admin staff.
+* **Edit exam instructions**: This instruction page is displayed to students before they begin working on the actual exam. See section __Create instructions for students__ of this page for more information and tips. Here it is good to tell the students: What kind of exercises are in the exam. How much time the students have to complete the exam once they start.
+* **Export points as CSV**: Download a CSV file that shows how many points each student who has attempted the exam has received from each exercise.
+* **Export submissions as CSV**: Download every student's exercise answer submissions as CSV file. 
+* **Edit exam**: Edit exam details such as start time, end time, duration.
+
+* **Connect your exam to course**: 
+* **What and why?**: This step creates a connection between the exam and your course. If exam is not connected to course, it is not possible to prevent students from taking the exam before they have completed enough exercises on the course. It is also impossible for students to receive completions for the MOOC automatically based on the exam.
+
 * Copy the last part of the url in editor view of your course (see image below)
 
 ![2022-12-12_url_course_id](https://user-images.githubusercontent.com/46688963/207061321-f579a6e9-a059-4799-9240-86071ff57bd5.png)
@@ -31,17 +48,6 @@ This page helps you create exams and configure their settings.
 * Paste the url into the _Course id_ field in the exam manage page. You will then see that your exam has been linked to the course (see image below). 
 
 ![2022-12-12_exam_add_course](https://user-images.githubusercontent.com/46688963/207061618-47500d98-c362-4403-a63e-8c5bda38ea22.png)
-
-**6. Manage your exam (see image below)**
-
-![2022-12-12_manage_exam](https://user-images.githubusercontent.com/46688963/207062364-11ac77ce-5cb0-43b9-b958-e82765bb92f0.png)
-
-* **Manage page**: Click this link to edit your exam content. You can edit your exam page like any other content page in the system. This page includes the actual exercises/assignments of your exam.
-* **Manage permissions**: Give access to exam admin staff.
-* **Edit exam instructions**: This instruction page is displayed to students before they begin working on the actual exam. Here it is good tell the students: What kind of exercises are in the exam. How much time the students have to complete the exam once they start.
-* **Export points as CSV**: Download exam points done in .csv format (after there are exam submissions).
-* **Export submissions as CSV**: Download student answers to exercises in .csv format ((after there are exam submissions).
-* **Edit exam**: Edit exam details such as start time, end time, duration.
 
 ## Exam grading
 Exam grading is either automatic or manually done by teacher. By default exam answer submissions are graded automatically - this works for multiple-choice exercises and others where students do not write longer answers themselves. 
@@ -87,7 +93,7 @@ Exam instructions are shown to students before they start their exam attempt and
 3. Write the instructions and click save.
 
 ### Example instructions 
-> Use the submit button to save your answer to each exercise question. You can use the 'End exam' button to finish your exam attempt. However, using the 'End exam' button is not required. It is enough to submit each answer before the exam attempt time ends. If you use the 'End exam' button, you cannot continue to answer exam questions even if you have time left. You are allowed to use the course material and other sources of information while answering the questions. Do not use LLMs (including tools like ChatGPT). 
+> In the exam you complete multiple choice questions similar to the ones answered during the course. Use the submit button to save your answer to each exercise question. You can use the 'End exam' button to finish your exam attempt. However, using the 'End exam' button is not required. It is enough to submit each answer before the exam attempt time ends. If you use the 'End exam' button, you cannot continue to answer exam questions even if you have time left. You are allowed to use the course material and other sources of information while answering the questions. Do not use LLMs (including tools like ChatGPT). 
 
 ## Add a link to the exam in your course material
 
