@@ -10,3 +10,4 @@ This page explains what course instances are and when they are useful.
 
 ## When is it useful to have multiple course instances
 * **Joint course between multiple educational institutions**: If a course is organized in collaboration between multiple organizations, it is possible to create a course instance for each institution. After this, an administrator from each institution can be given the permission to view the points list and completion list of their institution. This way, each administrator will only see information relevant them and their institution. 
+* **MOOC is used on multiple versions of the course**: The same MOOC material could be used as stand-alone course worth 2 credits, for example. At the same time another group of students might be studying the MOOC as a part of larger 5 credit course. Course instances can be used to create separate points lists for students taking each version of the course. 
