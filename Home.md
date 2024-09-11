@@ -16,7 +16,14 @@
 * [Blocks ‐ list and descriptions](https://github.com/rage/secret-project-331/wiki/Blocks-%E2%80%90-list-and-descriptions) - What elements are available and examples of their usage.
 * [Edit lesson pages](https://github.com/rage/secret-project-331/wiki/Edit-lesson-pages) - How to edit page contents.
 * [Add new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) - How to add new exercises. Hierarchy of exercise elements explained (Exercise, slide, task, quiz item). 
+* [Page hero sections](https://github.com/rage/secret-project-331/wiki/Page-hero-sections) - How to edit page hero sections to make them visually appealing.
 * [Embedding content](https://github.com/rage/secret-project-331/wiki/Embedding-content) - How to embed different content types. 
+
+## Exercises
+* [Add new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) - How to add new exercises. Hierarchy of exercise elements explained (Exercise, slide, task, quiz item). 
+* [Peer review - how to set up](https://github.com/rage/secret-project-331/wiki/Peer-review-%E2%80%90-how-to-set-up) - How to set up peer review for exercises. Students grade each other's submissions. 
+* [Multiple choice grading policies](https://github.com/rage/secret-project-331/wiki/Multiple-choice-grading-policies) - How to set up automatic grading for multiple choice questions. Some grading policies are more unforgiving than others. 
+* [Points calculation logic](https://github.com/rage/secret-project-331/wiki/Points-calculation-logic) - How points are divided within an exercise.
 
 ## Finishing up
 * [Configure automatic completions](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions) - Set thresholds for the number of exercises attempted and points required to completed the course.
@@ -27,9 +34,17 @@
 ## Finetuning
 * [Author block](https://github.com/rage/secret-project-331/wiki/Author-block) - What is an author block and how to use it.
 
+## Visuals
+* [Image guidelines](https://github.com/rage/secret-project-331/wiki/Image-guidelines) - What kind of images should be used in different elements of the MOOC material.
+* [Editing chapters and chapter cards](https://github.com/rage/secret-project-331/wiki/Editing-chapters-and-chapter-cards) - How to change chapter card images.
+* [Page hero sections](https://github.com/rage/secret-project-331/wiki/Page-hero-sections) - How to edit page hero sections to make them visually appealing.
+
 ## Course administration
+* [Manually adding completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions) - How to add completions manually if students do not receive automatic completions for a course.
 * [Course instances](https://github.com/rage/secret-project-331/wiki/Course-instances) - How to create points lists for different organizations or course versions.
 * [Creating a language version of a course](https://github.com/rage/secret-project-331/wiki/Creating-a-language-version-of-a-course) - How to create a language version of the MOOC material.
+* [Page version history](https://github.com/rage/secret-project-331/wiki/Page-version-history) - How page version history works and how to restore an older version of a page.
+* [Export CSV files to Excel](https://github.com/rage/secret-project-331/wiki/Export-CSV-files-to-Excel) - Tips for making data downloaded from the MOOC platform easily editable in Excel.
 
 ***
 
