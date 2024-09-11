@@ -15,6 +15,9 @@ You can remove exercise submissions and reset exercise points.
 ![2024-04-16_reset-buttons](https://github.com/rage/secret-project-331/assets/46688963/0ae403ab-69ad-41e8-a4a6-96dd1135b814)
 
 ## Group of students or other testers
+
+### Option 1: Give individual access to each tester
+
 While the course is draft mode, students cannot access the course material. Here's how you can enable a group of students or other testers to test the course material before it is opened to the public.
 1. Ask testers to create a user account and log into the platform once. Steps are listed under the heading __Register as user__ on the [Get Started wiki page](https://github.com/rage/secret-project-331/wiki/Get-started).
 2. After a tester has completed the steps above, go to _Permissions_ tab in admin mode. 
@@ -23,6 +26,21 @@ While the course is draft mode, students cannot access the course material. Here
 ![2024-04-16_add-material-viewer](https://github.com/rage/secret-project-331/assets/46688963/a357c370-8e43-4e14-a1cd-52d2cb9da9ae)
 
 After this, the tester can view course material pages and complete exercises even if the course is in draft mode. With the _material viewer_ role, the testers cannot access the admin mode and therefore the role is ideal for testing. You can send the users the link to the course front page.
+
+### Option 2: Make course available through link
+
+To avoid administrative work of option 1, you can also make the course material available as an unlisted course:
+* An unlisted course is not visible in courses.mooc.fi navigation.
+* Anyone with a link to the course can view the course material and complete exercises. Users still need to create a user account. 
+
+How to make a course 'unlisted'
+1. Go to __Overview__-tab in the admin view. 
+2. Click __Edit__ button.
+3. Uncheck __Draft__
+4. Check __Unlisted__
+5. Save changes
+
+![2024-09-11_unlisted_course](https://github.com/user-attachments/assets/1a3ba8b8-d979-489b-9050-9795e4f13774)
 
 ## Restrict access to individual chapter
 
