@@ -1,5 +1,8 @@
 This page explains how chapters and lesson pages are added.
 
+## Overview
+Chapters and pages create the structure of the MOOC course. Read more about MOOC structure on the wiki page [Create and publish a new course](https://github.com/rage/secret-project-331/wiki/Checklist-%E2%80%90-create-and-publish-a-new-course#structure)
+
 ## Steps
 1. Enter admin mode (cog icon).
 2. Select _Pages_ tab. 
