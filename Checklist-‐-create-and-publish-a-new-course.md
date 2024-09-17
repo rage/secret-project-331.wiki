@@ -74,18 +74,26 @@ Course front page is the page that potential students first see when they begin 
 ### 3. Make sure images have alt text
 Go through your images and make sure they have alt texts if they are not decorative. You can find more detailed instructions related to alt texts next to the alt text field of an image. 
 
-### 4. Configure completion requirements
+### 4. Check peer review settings
+If your course uses peer (or self review): Make sure peer review settings are configured consistently and that peer review questions have been added.
+* **Peer review questions**: Each peer review exercise should have peer review questions. The questions can be exercise specific (added separately under each exercise) or use the course `default peer review config`.
+* **Peer review processing strategy**: 
+   * If you want students either to automatically pass if they pass the accepting threshold or go to manual review if they fail, you should set strategy to `Automatically grade or manual review by average`. Remember to set the `peer review accepting threshold and include at least one likert-scale peer-review question. 
+   * If you want to manually review all submissions and give points to students yourself, set strategy to `Manual review everything`. You will see the peer reviews that students have submitted while grading the answer. 
+* More detailed instructions on the [Peer review - how to set up](https://github.com/rage/secret-project-331/wiki/Peer-review-%E2%80%90-how-to-set-up)  wiki page. 
+
+### 5. Configure completion requirements
 Once you have all course exercises in place you can set the threshold for
 * the number of exercises that students must attempt (out of the total number of exercises on the course)
 * the number of points that students need to receive (out of total points available for all exercises)
 See instructions for setting up completion requirements [on this wiki page](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions)
 If your course is graded on the scale 0-5 or you don't want to automatically give completions for some other reason see instructions for giving completions manually here: [Manual completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions)
 
-### 5. Get feedback from testers
+### 6. Get feedback from testers
 * Ask for your colleagues or a small group of students to test the course. This wiki page explains how you how course material can be tested: [Testing course material](https://github.com/rage/secret-project-331/wiki/Testing-course-material)
 * Based on the feedback received from testers, do improvements to the course material. 
 
-### 6. Make course public
+### 7. Make course public
 Remember to remove draft checkbox in the course material settings once you want the course to be visible to the public: _Overview_ tab -> _Edit_ button -> uncheck _draft_ -> update
 
 ![2024-01-11_make_course_visible](https://github.com/rage/secret-project-331/assets/46688963/e5758c41-b1ed-40c6-8985-b7c46699b5cc)
