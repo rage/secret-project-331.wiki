@@ -24,7 +24,8 @@ This page gives you a rough guide for creating images for the platform.
 ## Chapter card images
 * Chapter card images are displayed in the chapters grid on the course front page. 
 * You can, for example, use the chapter hero image on chapter cards as well, or a variation of the image. This way the identity of the chapter stays consistent. 
-* How to add chapter card images: Instructions [Chapter cards and chapter images](https://github.com/rage/secret-project-331/wiki/Image-guidelines)
+* Do not place visual elements on the very edge of the image. 
+* How to add chapter card images: Instructions on this wiki page[Chapter cards and chapter images](https://github.com/rage/secret-project-331/wiki/Image-guidelines)
 * **Format**: .svg (Scalable Vector Graphics) is recommended.
 * **Size**: width 528px and height 370px (ratio 1.43). Background color is applied and edited separately in the system.
 ![2024-08-15_chapter_card_images](https://github.com/user-attachments/assets/9e5712c8-2465-4d74-b8cf-96a41adf0ef7)
