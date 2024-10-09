@@ -49,6 +49,13 @@ This page explains the different exercise types available. More exercise types w
 * **When to use**: This exercise type works well for questions where students are meant to reflect or give opinions on a certain topic. 
 * **Tip**: You can make students evaluate each other's answers through the peer-review feature. For example, you can provide statements ('Was the answer well argumented') and make students select a value on a scale from 1 to 5 (Full disagree - fully agree). The feature is enabled and configured in the exercise settings when you create an exercise.
 
+#### Questions related to the essay exercise type
+* **Q**: Is it possible to set up the exercise so that the student receives points as soon as they submit a solution - without the solution being reviewed by self, peers or the teacher?
+* **A**: Yes. As long as self review or peer review is not enabled, the student receives points as soon as they have submitted a solution.
+
+* **Q**: Suggested / example solutions: Is it possible to show students a suggested solution after they submit their answer?
+* **A**: Yes. When editing a task, go to: `Advanced options` -> `submit message` -> enter text. This text is displayed to the student as soon they submit an answer. Please keep in mind that it is likely that the suggested solution might spread online, so you can for example simply create a short summary (or outline in bullet points) of what the answer should contain and how it should be formatted. 
+
 ***
 
 ### Typing
@@ -65,7 +72,22 @@ This page explains the different exercise types available. More exercise types w
 
 * **What**: Student writes an answer that is a specific, predefined string of characters. The format of the answer is validated with regex (regular expression). Student cannot submit answers that do not meet the correct format. For example, if the regex demands numeral, the student cannot submit an answer consisting of non-numeral characters.
 * **When to use**: When you want the student to submit a short written answer. For example a single word or number.
+* **How-to**: [Python's regex tutorial](https://docs.python.org/3/howto/regex.html)
 * **Tip**: Try out [regex101](https://regex101.com/) to formulate and test your regex rules.
+
+#### Questions related to close-ended question exercise type
+
+* **Q**: Does this exercise type work if the lenght of the solution is multiple words? 
+* **A**: Yes. It is possible, but you need to take care to format the regex rules correctly. It is possible to set up the exercise so that students are unable to submit answers that contain too few or too many words. 
+* Example regex for multiple word answer:
+   * Format regular expression: ^[a-zA-Z0-9_]+\s+[a-zA-Z0-9_]+$
+   * Validity regular expression: ^(first|First)\s+second$
+
+Q: 3. lyhytvastaus: miten toimii jos oikea vastaus on useamman sanan mittainen?
+A: On mahdollista, mutta täytyy pitää huolta että regex-sääntö, joka tarkistaa että hyväksytäänkö vastaus muotoillaan oikein. Voidaan esimerkiksi säätää tehtävä niin, että opiskelija ei pysty edes lähettäämään vastausta jos siinä on liian vähän tai paljon sanoja. 
+Format regular expression: ^[a-zA-Z0-9_]+\s+[a-zA-Z0-9_]+$
+Validity regular expression: ^(first|First)\s+second$
+  
 
 #### How to set up
 * Currently, always select _Regex_ as grading strategy (this instruction will change once the block is updated)
