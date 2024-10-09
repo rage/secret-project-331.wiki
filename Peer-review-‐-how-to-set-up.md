@@ -112,7 +112,7 @@ We recommend that you and other course staff submit sample answers to peer revie
 * **Question**: Do all received peer reviews affect the points the student receives for their exercise submission? 
 * **Answer**: No, only the peer reviews received until the required number of peer reviews to receive is met. For example, if peer reviews to receive is set to 3, the points the student receives for the exercise are based on the first three received peer reviews. Additional peer reviews do not matter.
 
-* **Q**: Is it possible to set a **mininum peer review lenght**?
-* **A**: No. Currently it is not possible to set a minimum lenght for peer reviews. You can instruct the students to write a peer review of a certain lenght but this cannot be programmatically checked by the platform. 
+* **Q**: Is it possible to set a **minimum peer review length**?
+* **A**: No. Currently it is not possible to set a minimum length for peer reviews. You can instruct the students to write a peer review of a certain length but this cannot be programmatically checked by the platform. 
 
 
