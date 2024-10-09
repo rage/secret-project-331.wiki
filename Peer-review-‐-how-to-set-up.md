@@ -104,15 +104,18 @@ We recommend that you and other course staff submit sample answers to peer revie
 
 ## Questions and answers:
 * **Question**: When does a submission start to receive peer reviews? 
-* **Answer**: As soon as the student has submitted their answer.
+   * **Answer**: As soon as the student has submitted their answer.
 
 * **Question**: When are the points for a submission calculated? 
-* **Answer**: The points are calculated after the student has submitted the number of peer reviews required by the exercise.
+   * **Answer**: The points are calculated after the student has submitted the number of peer reviews required by the exercise.
 
 * **Question**: Do all received peer reviews affect the points the student receives for their exercise submission? 
-* **Answer**: No, only the peer reviews received until the required number of peer reviews to receive is met. For example, if peer reviews to receive is set to 3, the points the student receives for the exercise are based on the first three received peer reviews. Additional peer reviews do not matter.
+   * **Answer**: No, only the peer reviews received until the required number of peer reviews to receive is met. For example, if peer reviews to receive 
+   is set to 3, the points the student receives for the exercise are based on the first three received peer reviews. Additional peer reviews do not 
+   matter.
 
 * **Q**: Is it possible to set a **minimum peer review length**?
-* **A**: No. Currently it is not possible to set a minimum length for peer reviews. You can instruct the students to write a peer review of a certain length but this cannot be programmatically checked by the platform. 
+   * **A**: No. Currently it is not possible to set a minimum length for peer reviews. You can instruct the students to write a peer review of a certain 
+   length but this cannot be programmatically checked by the platform. 
 
 
