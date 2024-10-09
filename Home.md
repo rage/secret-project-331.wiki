@@ -22,6 +22,7 @@
 * [Author block](https://github.com/rage/secret-project-331/wiki/Author-block) - What is an author block and how to use it.
 
 ## Exercises
+* [Exercise types](https://github.com/rage/secret-project-331/wiki/Exercise-types) - List of exercise types available and examples for their use.
 * [Add new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) - How to add new exercises. Hierarchy of exercise elements explained (Exercise, slide, task, quiz item). 
 * [Peer review - how to set up](https://github.com/rage/secret-project-331/wiki/Peer-review-%E2%80%90-how-to-set-up) - How to set up peer review for exercises. Students grade each other's submissions. 
 * [Multiple choice grading policies](https://github.com/rage/secret-project-331/wiki/Multiple-choice-grading-policies) - How to set up automatic grading for multiple choice questions. Some grading policies are more unforgiving than others. 
