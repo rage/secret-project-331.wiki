@@ -1,5 +1,12 @@
 This page gives you a rough guide for creating images for the platform.
 
+## Color palette
+* A reference for colors used in the MOOC platform UI elements: [colors page](https://courses.mooc.fi/colors). 
+* For example the greens in palette are used widely across the platform. 
+* Visual artists do not need to strictly use the palette colors. Feel free to experiment with colors that complement the palette colors. 
+
+* **NOTE**: Some colors are currently missing from the palette, for example the exercise block blue. These will be added later.  
+
 ## Hero images
 * Large images that stretch from one of the students screen to the other. 
 
