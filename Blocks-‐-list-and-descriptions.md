@@ -84,6 +84,14 @@ Block that helps parts of stand out.
 
 ![2024-02-21_infobox_block](https://github.com/rage/secret-project-331/assets/46688963/d821bb55-43e7-4abc-bc8e-c5a35912bb6d)
 
+## Ingress
+Add an element that catches attention to introduce the student to the topic of the page. 
+The block consists of two elements:
+1. Heading (optional, can be removed if you just want to use the ingress / intro text part)
+2. Ingress / intro text: bigger text that stands out. Can be used for short introductory paragraphs at the start of pages. 
+
+![2024-10-18_ingress_block](https://github.com/user-attachments/assets/0135755c-d368-4b8b-9a8f-d01df5c72807)
+
 ## Instruction Box
 Add instructions that stand out from the rest of the course material.
 
