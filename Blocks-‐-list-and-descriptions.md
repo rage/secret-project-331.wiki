@@ -57,6 +57,15 @@ A list of exercises included in the chapter. Automatically placed on chapter fro
 ## File
 Upload files for students to download. Creates a download button on the page.
 
+## Flip card
+Create flip card with different information on both sides (front, back) - you can add images and text. Students can click on the card to reveal the content on the other side of the card.
+
+- Front: What the student sees before they click the flip button
+![2024-10-18_flipcard-front](https://github.com/user-attachments/assets/ac18877d-34bb-41aa-aaef-336d9a18e335)
+
+- Back: What the student sees after they click the flip button
+![2024-10-18_flipcard-back](https://github.com/user-attachments/assets/1fa33edf-2120-4bf9-a458-7f437a553542)
+
 ## Glossary
 Items defined on the course glossary tab are shown as a table.
 
