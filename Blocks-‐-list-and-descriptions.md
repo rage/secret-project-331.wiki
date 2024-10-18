@@ -160,6 +160,16 @@ Table with a specific design.
 
 ![2024-02-21_tablebox_block](https://github.com/rage/secret-project-331/assets/46688963/618292be-e5a6-4dc6-8bc6-dfb00390f796)
 
+## Terminology
+A box that you can flexibly use to highlight various types of content. For example: Use to list terminology covered on the page, or display a note to students. 
+
+You can customize the following:
+1. Label text (in the example: _Key terminology_)
+2. Label & edge color (in the example: purple)
+3. Number of items
+
+![2024-10-18_terminology-block](https://github.com/user-attachments/assets/b56a8fc2-5e44-4010-9b99-1e03278a1ce8)
+
 ## Thinglink
 Embed Thinglink content.
 
