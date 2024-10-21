@@ -19,6 +19,7 @@
 * [Page hero sections](https://github.com/rage/secret-project-331/wiki/Page-hero-sections) - How to edit page hero sections to make them visually appealing.
 * [Embedding content](https://github.com/rage/secret-project-331/wiki/Embedding-content) - How to embed different content types. 
 * [Glossary](https://github.com/rage/secret-project-331/wiki/Glossary) - Create a list of key terms and display it in a smart way.
+* [Reference management](https://github.com/rage/secret-project-331/wiki/Adding-references-to-the-course-material) - Use the built-in reference management tool to display references in a neat and unobtrusive way. 
 * [Author block](https://github.com/rage/secret-project-331/wiki/Author-block) - What is an author block and how to use it.
 
 ## Exercises
