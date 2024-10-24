@@ -54,6 +54,11 @@ Add exercises to the course material. See other wiki pages for more information 
 ## Exercises in chapter
 A list of exercises included in the chapter. Automatically placed on chapter front pages. Do not add to other pages.
 
+## Expandable content
+Create content that can be expanded and collapsed. 
+
+![2024-10-24_expandable_content_block](https://github.com/user-attachments/assets/37b82f7f-0ee7-44c0-9865-74ecbff1c7b4)
+
 ## File
 Upload files for students to download. Creates a download button on the page.
 
