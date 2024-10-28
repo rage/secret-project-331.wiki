@@ -42,6 +42,7 @@
 
 ## Course administration
 * [Manually adding completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions) - How to add completions manually if students do not receive automatic completions for a course.
+* [Course visibility](https://github.com/rage/secret-project-331/wiki/Course-visibility) - Manage course visibility: Who can access the course material and how. 
 * [Course instances](https://github.com/rage/secret-project-331/wiki/Course-instances) - How to create points lists for different organizations or course versions.
 * [Creating a language version of a course](https://github.com/rage/secret-project-331/wiki/Creating-a-language-version-of-a-course) - How to create a language version of the MOOC material.
 * [Page version history](https://github.com/rage/secret-project-331/wiki/Page-version-history) - How page version history works and how to restore an older version of a page.
