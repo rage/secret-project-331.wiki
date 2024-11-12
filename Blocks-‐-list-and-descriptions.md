@@ -5,6 +5,9 @@ Block that helps parts of content stand out.
 
 ![2024-02-21_aside_block](https://github.com/rage/secret-project-331/assets/46688963/fe06fb90-f71c-4168-998f-05d7e9823bbf)
 
+## Aside with Image
+Display a small image or icon and text side by side.
+
 ## Audio
 Embed audio files.
 
