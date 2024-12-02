@@ -23,10 +23,10 @@ How to add blocks: See[Edit lesson pages](https://github.com/rage/secret-project
 * **Max points**: Total number of points. If your exercise has two tasks and you set max points to 2, each task is worth 1 point. It is recommended that you award even number of points and avoid half points or fractions. 
 * **Limit number of tries** and **Max tries per slide**: Set a limit to how many times a student can attempt a slide. If you do not set a limit, students can attempt the tasks as many times as they like.
 
-## 3. Add slide
+### 3. Add slide
 Use the __Add slide__ button to add a new slide.
 
-## 4. Add task
+### 4. Add task
 Use the __Add task__ button to add a new task. 
 
 ## 5. Edit task
@@ -46,3 +46,17 @@ Use the __Add task__ button to add a new task.
 
 ***
 * Remember to save the changes you have made after you have successfully set up the exercise!
+
+## Exercise FAQ
+
+### How can I move an exercise from one page to another
+1. Edit the page where the exercise you want to move is located. 
+2. Click next to the big title __Exercise__ to highlight the block
+3. In the block ribbon, click the three dots symbol.
+
+![2024-12-02_copy_exercise_01](https://github.com/user-attachments/assets/9069fd4b-cdb9-4ae2-a809-c8054e03c196)
+
+4. Edit the page where you want to have the exercise on. 
+5. Add a new `paragraph block` to part of the page where you want to have the exercise.
+6. Paste the block (Windows: Ctrl+V). 
+7. Save changes.
