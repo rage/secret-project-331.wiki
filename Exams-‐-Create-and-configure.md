@@ -38,7 +38,7 @@ This page helps you create exams and configure their settings.
 * **Export submissions as CSV**: Download every student's exercise answer submissions as CSV file. 
 * **Edit exam**: Edit exam details such as start time, end time, duration.
 
-* **Connect your exam to course**: 
+### Connect your exam to course: 
 * **What and why?**: This step creates a connection between the exam and your course. If exam is not connected to course, it is not possible to prevent students from taking the exam before they have completed enough exercises on the course. It is also impossible for students to receive completions for the MOOC automatically based on the exam.
 
 * Copy the last part of the url in editor view of your course (see image below)
