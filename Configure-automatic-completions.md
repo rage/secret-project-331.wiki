@@ -49,6 +49,14 @@ Finally, save all changes you have made to modules in the separate dialog.
 
 Otherwise students will not know whether they have passed the course or not.
 
+## FAQ - automatic completions
+### Q: What settings allow completions to be automatically granted based on an exam on the MOOC platfrom?
+All of these settings must be turned on:
+A) In course modules settings (Edit course material -> Modules tab -> Edit module): `requires completing an exam`
+B) In course modules settings: `Enable automatic completion`
+C) In exam settings: Exam must be linked to the course ([How to link an exam to a course](https://github.com/rage/secret-project-331/wiki/Exams-%E2%80%90-Create-and-configure#add-a-link-to-the-exam-in-your-course-material))
 
+Currently, this setting **does not** affect automatic completions:
+D) In exam settings: `related courses can be completed automatically`
 
 
