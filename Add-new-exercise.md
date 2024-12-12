@@ -62,11 +62,13 @@ You can configure these feedback messages under the advanced options in the quiz
 * **Failure message**: Displayed after submission if student gets less than full points from the quiz item.
 * **Message on model solution**: Displayed after submission if student gets full points from quiz item or runs out of tries.
 
+![2024-12-12_quiz-item_feedback-messages](https://github.com/user-attachments/assets/42dc09c0-13be-4655-b951-160ad2feb74a)
+
 #### Formatting feedback messages
 You can add formatting to feedback messages. You need to add a markdown tag at the beginning and end of the feedback message. For example: `[markdown]`Your **markdown** formatted message here!`[/markdown]`
 * [Guide to basic markdown syntax](https://www.markdownguide.org/)
 
-![2024-12-12_quiz-item_feedback-messages](https://github.com/user-attachments/assets/42dc09c0-13be-4655-b951-160ad2feb74a)
+![2024-12-12_markdown-feedback](https://github.com/user-attachments/assets/4fa776db-4d3b-455e-94ee-ada068ce926f)
 
 ## Exercise FAQ
 
