@@ -47,20 +47,24 @@ Use the __Add task__ button to add a new task.
 ***
 * Remember to save the changes you have made after you have successfully set up the exercise!
 
-#### Add feedback messages [optional]
+### Add feedback messages [optional]
 You can add feedback messages that are connected to individual answer options or the whole quiz item. 
 
-##### Messages connected to individual answer options
+#### Messages connected to individual answer options
 * **Message after submission when this option selected**: Displayed to students who select the answer option as soon as they submit their answer.
 * **Message on model solution when this option selected**: Displayed to students who select the answer option once they get the exercise correct or run out of tries.
 
 ![2024-12-12_answer-option-feedback-messages](https://github.com/user-attachments/assets/c1ec801f-9e5c-4ab4-8aad-f7c17e8741a7)
 
-##### Messages connected to the whole quiz item
+#### Messages connected to the whole quiz item
 You can configure these feedback messages under the advanced options in the quiz item settings.
 * **Success message**: Displayed after submission if student gets full points from the quiz item. 
 * **Failure message**: Displayed after submission if student gets less than full points from the quiz item.
 * **Message on model solution**: Displayed after submission if student gets full points from quiz item or runs out of tries.
+
+#### Formatting feedback messages
+You can add formatting to feedback messages. You need to add a markdown tag at the beginning and end of the feedback message. For example: `[markdown]`Your **markdown** formatted message here!`[/markdown]`
+* [Guide to basic markdown syntax](https://www.markdownguide.org/)
 
 ![2024-12-12_quiz-item_feedback-messages](https://github.com/user-attachments/assets/42dc09c0-13be-4655-b951-160ad2feb74a)
 
