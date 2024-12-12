@@ -2,7 +2,7 @@ This page helps you create exams and configure their settings.
 
 ## Create an exam
 
-* **Log in**: Log in with a user account with admin level permissions
+* **Log in**: Log in with a user account with `CourseOrExamCreator` level permissions on some organization
 * **Go to organization front page**: Go to the organization page your course is on. All organizations are [listed on this page](https://courses.mooc.fi/organizations).
 * **Create exam**: Scroll to the bottom of the page to see the list of exams. Under the heading _Exams_, click the _create_ button (see image below). If you do not see the __Create__ button, it means that you do not have the required permission to create exams in the organization. In such a case, please contact MOOC Center staff.
 
