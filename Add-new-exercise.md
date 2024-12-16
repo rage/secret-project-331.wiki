@@ -65,10 +65,25 @@ You can configure these feedback messages under the advanced options in the quiz
 ![2024-12-12_quiz-item_feedback-messages](https://github.com/user-attachments/assets/42dc09c0-13be-4655-b951-160ad2feb74a)
 
 #### Formatting feedback messages
+##### Markdown
 You can add formatting to feedback messages. You need to add a markdown tag at the beginning and end of the feedback message. For example: `[markdown]`Your **markdown** formatted message here!`[/markdown]`
 * [Guide to basic markdown syntax](https://www.markdownguide.org/)
 
 ![2024-12-12_markdown-feedback](https://github.com/user-attachments/assets/4fa776db-4d3b-455e-94ee-ada068ce926f)
+
+##### LaTeX
+You can also use LaTeX tags to display, for example, mathematical formula. For example:
+* [latex]y = ax^2 + bx + c[/latex]
+
+![2024-12-16_latex-01](https://github.com/user-attachments/assets/1df4f641-8acf-446e-9403-3f2afa12a938)
+
+* [latex]\frac{-b \pm \sqrt{b^2 - 4ac}}{2a}[/latex]
+
+![2024-12-16_latex-02](https://github.com/user-attachments/assets/2aad64da-d656-47e4-a2c7-748c23f0d4bd)
+
+* [latex]L = -\frac{1}{N} \sum_{i=1}^N \left[ y_i \log(\hat{y}_i) + (1 - y_i) \log(1 - \hat{y}_i) \right][/latex]
+
+![2024-12-16_latex-03](https://github.com/user-attachments/assets/205b819f-d39f-46db-8ce6-ddf3d7ecbf02)
 
 ## Exercise FAQ
 
