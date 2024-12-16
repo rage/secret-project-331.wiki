@@ -79,11 +79,11 @@ You can also use LaTeX tags to display, for example, mathematical formula. For e
 
 * [latex]\frac{-b \pm \sqrt{b^2 - 4ac}}{2a}[/latex]
 
-![2024-12-16_latex-02](https://github.com/user-attachments/assets/2aad64da-d656-47e4-a2c7-748c23f0d4bd)
+![2024-12-16_latex-03](https://github.com/user-attachments/assets/205b819f-d39f-46db-8ce6-ddf3d7ecbf02)
 
 * [latex]L = -\frac{1}{N} \sum_{i=1}^N \left[ y_i \log(\hat{y}_i) + (1 - y_i) \log(1 - \hat{y}_i) \right][/latex]
 
-![2024-12-16_latex-03](https://github.com/user-attachments/assets/205b819f-d39f-46db-8ce6-ddf3d7ecbf02)
+![2024-12-16_latex-02](https://github.com/user-attachments/assets/2aad64da-d656-47e4-a2c7-748c23f0d4bd)
 
 ## Exercise FAQ
 
