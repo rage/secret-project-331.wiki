@@ -49,7 +49,7 @@ After the credits have been registered to you in the University of Helsinki stud
 You can order a transcript using the student services [e-form](https://elomake.helsinki.fi/lomakkeet/132797/lomake.html?rinnakkaislomake=Rinnakkaislomake1_en%5Bk%5D). An electronic transcript of studies will be delivered to you by email. Present this document at your institution to have the credits included in your degree. The decision to include the credits will be made by your home institution.
 
 ### I have passed an Core 5G and Beyond course, where is my certificate?
-Currently, course certitificate is not available. We will update this information once a certificate is available. 
+Currently, course certificate is not available. We will update this information once a certificate is available. 
 
 ## About
 ### What is the licence of the material?
