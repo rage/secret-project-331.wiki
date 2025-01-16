@@ -9,7 +9,7 @@ Block that helps parts of content stand out.
 Display a small image or icon and text side by side.
 
 ## Audio
-Embed audio files.
+Embed audio files. File size limit 10 MB.
 
 ## Authors
 Display brief bio and photo of author(s) of a specific page. Images and text can be used within the block.
