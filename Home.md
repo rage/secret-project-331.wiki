@@ -18,7 +18,7 @@
 * [Add new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise) - How to add new exercises. Hierarchy of exercise elements explained (Exercise, slide, task, quiz item). 
 * [Page hero sections](https://github.com/rage/secret-project-331/wiki/Page-hero-sections) - How to edit page hero sections to make them visually appealing.
 * [Embedding content](https://github.com/rage/secret-project-331/wiki/Embedding-content) - How to embed different content types. 
-* [File size limits](https://github.com/rage/secret-project-331/wiki/File-size-limits)
+* [File size limits](https://github.com/rage/secret-project-331/wiki/File-size-limits) - How big can the files uploaded to the platform be.
 * [Glossary](https://github.com/rage/secret-project-331/wiki/Glossary) - Create a list of key terms and display it in a smart way.
 * [Reference management](https://github.com/rage/secret-project-331/wiki/Adding-references-to-the-course-material) - Use the built-in reference management tool to display references in a neat and unobtrusive way. 
 * [Author block](https://github.com/rage/secret-project-331/wiki/Author-block) - What is an author block and how to use it.
