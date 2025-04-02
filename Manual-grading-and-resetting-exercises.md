@@ -27,5 +27,8 @@ Under each submission, you have have different options for giving points (Zero p
 ![2025-04-02_manual_grading_points](https://github.com/user-attachments/assets/2f5b6187-f0a4-4e14-b073-998207821aa4)
 
 ## Adjust exercise points awarded earlier
+It is possible to adjust the points a student has received for a submission. 
+
+In the admin view, select the 'Course instances' tab -> view points -> click student id link -> find the correct exercise -> expand -> give custom points.
 
 ## Reset exercises 
