@@ -14,10 +14,17 @@ Once a student has submitted an answer and given and received enough peer review
 
 ![2025-04-02_exercises-manual-review](https://github.com/user-attachments/assets/ef5ef0e5-a193-4cc5-8b97-046d87f58280)
 
+***
+
+Go to Exercises tab and scroll until you see an exercise with the tag 'View answers requiring attention'. Click on the tag to view answers and start grading. 
+
 <img width="452" alt="2025-04-02_answers_requiring_attention" src="https://github.com/user-attachments/assets/83c2a898-74c7-4a5d-8031-180f6b6ad3ea" />
 
+***
 
+Under each submission, you have have different options for giving points (Zero points, Full points, Custom points). With custom points you can give any number of points between the minimum (0) and maximum. You can also view the reviews the student has received and given, and any reports given if the answer has been flagged by other students. 
 
+![2025-04-02_manual_grading_points](https://github.com/user-attachments/assets/2f5b6187-f0a4-4e14-b073-998207821aa4)
 
 ## Adjust exercise points awarded earlier
 
