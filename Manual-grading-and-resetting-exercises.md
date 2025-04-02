@@ -32,3 +32,4 @@ It is possible to adjust the points a student has received for a submission.
 In the admin view, select the 'Course instances' tab -> view points -> click student id link -> find the correct exercise -> expand -> give custom points.
 
 ## Reset exercises 
+This feature is upcoming (2025-04-02) and instructions will be added once the feature is live.
