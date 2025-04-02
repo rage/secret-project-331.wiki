@@ -1,0 +1,24 @@
+This page covers various topics related to grading exercises manually, and explains how to reset exercises for students. 
+
+## Grade exercises manually
+As a teacher, you can manually give points to students for their exercise submissions. 
+
+### How to set up manual grading
+1. Create a new exercise (instructions [Create new exercise](https://github.com/rage/secret-project-331/wiki/Add-new-exercise)). 
+2. Enable peer review and/or self review. (Instructions: [Peer review ‐ how to set up](https://github.com/rage/secret-project-331/wiki/Peer-review-%E2%80%90-how-to-set-up)). Please note that currently it is not possible to set up manual grading without setting up either peer or self review. 
+3. In creating the exercise: Peer and self review configuration -> Peer review processing strategy -> Manual review everything
+4. Remember to save the changes. 
+
+### Process of reviewing answers manually
+Once a student has submitted an answer and given and received enough peer reviews (and/or submitted a self review), you will see a number on a red background in the exercises tab. This means that there are answers waiting to be manually reviewed. 
+
+![2025-04-02_exercises-manual-review](https://github.com/user-attachments/assets/ef5ef0e5-a193-4cc5-8b97-046d87f58280)
+
+<img width="452" alt="2025-04-02_answers_requiring_attention" src="https://github.com/user-attachments/assets/83c2a898-74c7-4a5d-8031-180f6b6ad3ea" />
+
+
+
+
+## Adjust exercise points awarded earlier
+
+## Reset exercises 
