@@ -7,6 +7,9 @@ This page gives you a rough guide for creating images for the platform.
 
 * **NOTE**: Some colors are currently missing from the palette, for example the exercise block blue. These will be added later.  
 
+## How to make sure images work on the platform
+Images need to scale to screens of different screen sizes. On narrower screens parts of a wide image get cut off. During your design process, add images to the course platform yourself while drafting and adjust the browser width (or zoom levels) to make sure the image looks good. You can also notify the MOOC team, so they can check that the images meet the requirements of the platform. Alternatively, send images to the MOOC Center team to see that they work within the course platform. 
+
 ## Hero images
 * Large images that stretch from one of the students screen to the other. 
 
@@ -42,6 +45,3 @@ This page gives you a rough guide for creating images for the platform.
 * **Format**: Both vector (.svg) and raster (.jpeg, .png, etc.) images are ok. 
 * **Size**: Maximum width 768px; the height is not defined - any height is fine as far it doesn’t break the aspect ratio of the image.
 ![2024-08-15_body_text_image](https://github.com/user-attachments/assets/406d7aec-3f3c-4260-9ab7-d1e8105c551f)
-
-## How to make sure images work on the platfrom
-Send images to the MOOC Center team to see that they work within the course platform. Alternatively add the images to the course platform yourself and notify the MOOC team, so they can check that the images meet the requirements of the platform. 
