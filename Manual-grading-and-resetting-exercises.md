@@ -32,4 +32,19 @@ It is possible to adjust the points a student has received for a submission.
 In the admin view, select the 'Course instances' tab -> view points -> click student id link -> find the correct exercise -> expand -> give custom points.
 
 ## Reset exercises 
-This feature is upcoming (2025-04-02) and instructions will be added once the feature is live.
+The exercise reset tool allows to you reset exercise progress for a specific
+* set of exercises (for example, all exercises without peer review) and 
+* set of students (for example an individual student who submitted an answer to a wrong exercise). 
+
+**NOTE!** If the exercise you want to reset has peer reviews enabled, resetting exercise progress does not remove the peer reviews the student has given to other students not affect other students' progress on the course. 
+
+### How to reset
+In the admin view, select the 'Other' tab -> Exercise reset tool
+
+Steps:
+1. Add students 
+2. Set criteria
+3. Select exercises
+4. Submit and reset (and confirm)
+
+![2025-04-08 reset-exercises-overview](https://github.com/user-attachments/assets/f7b2d9dd-67f0-4bc8-b3f7-f50f993a99fb)
