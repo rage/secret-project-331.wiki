@@ -67,7 +67,7 @@ This page explains the different exercise types available. More exercise types w
 
 ***
 
-### Close-ended question
+### Closed-ended question
 ![2023-01-11_close-ended_exercise](https://user-images.githubusercontent.com/46688963/211778751-0fcc046e-a014-477c-b8d9-f8cf7fa767dc.png)
 
 * **What**: Student writes an answer that is a specific, predefined string of characters. The format of the answer is validated with regex (regular expression). Student cannot submit answers that do not meet the correct format. For example, if the regex demands numeral, the student cannot submit an answer consisting of non-numeral characters.
