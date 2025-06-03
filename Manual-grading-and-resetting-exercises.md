@@ -29,13 +29,13 @@ Under each submission, you have have different options for giving points (Zero p
 ## Adjust exercise points awarded earlier
 It is possible to adjust the points a student has received for a submission. 
 
-1. In the admin view, select the 'Course instances' tab
+1. In the admin view, select the _Course instances_ tab
 2. Click _View points_ button
-3. Find student in the list and click the student id link in leftmost column.
-4. Find the correct exercise and click 'view details': 
-- Under 'Submissions' heading, you can see the student answer.
+3. Find student in the list and click the _student id link_ in leftmost column.
+4. Find the correct exercise and click _view details_: 
+- Under _Submissions_ heading, you can see the student answer.
 - You can also view the peer reviews that the student has received and given. 
-5. Click the 'GIVE CUSTOM POINTS' button and give the student the appropriate number of points. 
+5. Click the _GIVE CUSTOM POINTS_ button and give the student the appropriate number of points. 
 
 ## Reset exercises 
 The exercise reset tool allows to you reset exercise progress for a specific
