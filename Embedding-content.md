@@ -17,6 +17,10 @@ Examples:
    * https://unitube.it.helsinki.fi/unitube/embed.html?id=6f9ab146-bd85-4268-802f-098003466829. 
 * Copy the last part from the Unitube address bar URL, example: https://www.helsinki.fi/fi/unitube/video/6f9ab146-bd85-4268-802f-098003466829 -> **6f9ab146-bd85-4268-802f-098003466829**
 
+## SoundCloud
+* In Soundcloud: Share -> Embed tab -> Copy the contents of the 'Code' field
+* While editing page on MOOC platform: Add iFrame block -> paste code from Soundcloud -> Parse -> Save
+
 ## Alternative 1: The embed block
 
 To use the embed block, create a blank line in the editor, type `/embed` and select the embed block from the list. Next, paste a link to the content you want to embed.
