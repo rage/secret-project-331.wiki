@@ -45,6 +45,9 @@ A special block that is shown to students once they have completed a course (mod
 * Register completion button: Congratulations block has a link to Open University enrollment system if the course code has been configured in the Modules tab. The course code must also be whitelisted in the Open University enrollment system. 
 * Generate certificate button: If certificate has been configured, students can generate their certificate through a button on the congratulations block.
 
+## Course objective section
+Block that can only be used on the course front page to list course objectives. Automatically added to the front page of the course once a course is created. 
+
 ## Course progress
 Visualizes the student course progress (exercises attempted + points received). Placed automatically on the course front page. Do not use on other pages.
 
@@ -141,6 +144,9 @@ Lists pages within a chapter. Automatically placed on chapter front pages. Do no
 ## Paragraph
 Enter and format text.
 
+## Partner section
+A block that can only be used on the course front page. Can be used to display logos on the front page. Logos should be vector images (SVG file type). 
+
 ## Preformatted
 Add text that is displayed exactly as you type it.
 
@@ -155,6 +161,9 @@ Add quotes that include the quote text and the name of the person or entity bein
 Add quotes that include the quote text and the name of the person or entity being quoted.
 
 ![2024-02-21_quote_block](https://github.com/rage/secret-project-331/assets/46688963/ea7d08b8-f63e-4c2e-9a2f-c70847567b12)
+
+## Revealable content
+Add content that is only displayed to students after they click on a button in the material. This block is currently broken. 
 
 ## Separator
 Create clear visual separation between elements.
@@ -189,6 +198,9 @@ You can customize the following:
 
 ## Thinglink
 Embed Thinglink content.
+
+## Top level pages
+Shows a list of all information pages of the course. 
 
 ## Twitter
 Embed Twitter / X content.
