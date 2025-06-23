@@ -22,6 +22,7 @@
 * [Glossary](https://github.com/rage/secret-project-331/wiki/Glossary) - Create a list of key terms and display it in a smart way.
 * [Reference management](https://github.com/rage/secret-project-331/wiki/Adding-references-to-the-course-material) - Use the built-in reference management tool to display references in a neat and unobtrusive way. 
 * [Author block](https://github.com/rage/secret-project-331/wiki/Author-block) - What is an author block and how to use it.
+* [Code giveaway](https://github.com/rage/secret-project-331/wiki/Code-giveaway) - How to create, manage and distribute unique codes to students. 
 
 ## Exercises
 * [Exercise types](https://github.com/rage/secret-project-331/wiki/Exercise-types) - List of exercise types available and examples for their use.
