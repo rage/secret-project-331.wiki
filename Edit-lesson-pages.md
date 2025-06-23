@@ -55,3 +55,14 @@ There a few different ways to add blocks:
 * To discard changes you have made after the previous save: Click the _Reset_ button in the bottom right corner.
 
 ![2023-02-07_save_or_discard_changes](https://user-images.githubusercontent.com/46688963/217239134-403d1344-211e-4d0d-81c8-7136f7db9bf6.png)
+
+***
+
+## Advanced
+
+### Add a link to specific block within the course material
+The HTML anchor tag is currently not supported. However, there is a way to add a link to any specific block in the course material. 
+1. Edit the page that contains the block you want to link to. 
+2. Scroll to the bottom of the page and click on the _debug view_ button (looks like a bug). 
+3. In the debug window, find the block you want to link to. Copy the the `ClientId`of the block. 
+4. Create the link: [page address in student view]#[ClientId of the block]. For example: `https://courses.mooc.fi/org/uh-cs/courses/computational-affective-modelling/chapter-15/an-equation-to-compute-frustration#7824cd05-af79-448d-a73e-4735d4def0f8`
