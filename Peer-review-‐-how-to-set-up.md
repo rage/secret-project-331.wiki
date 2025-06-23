@@ -102,20 +102,22 @@ We recommend that you and other course staff submit sample answers to peer revie
 * **Not enough peer reviews received**: If the student does not receive enough peer reviews for their answer: The answer will be automatically moved answers requiring attention category (in other words, to be graded by the teacher) after **21 days (3 weeks)**.
 * **Teacher does not grade in time**: If the teacher does not grade an answer in the answers requiring attention category within **90 days (3 months)**, student will automatically receive full points for the answer.
 
+## Reporting answers
+Students can report an answer they have been assigned to peer review as spam, harmful or AI-generated. In the view where they assess the answer submitted by another student, there is a _Report_ button. Clicking this button the answer can select a category and write an explanation (optional). If the submission is reported enough times, the submission will be removed from the peer review queue and moved to be manually reviewed by the teacher. The threshold of number of reports required can be configured in course settings (Course admin view -> Overview tab -> Edit button -> `Threshold to move flagged answer to manual review`). 
+
+
 ## Questions and answers:
-* **Question**: When does a submission start to receive peer reviews? 
-   * **Answer**: As soon as the student has submitted their answer.
+* **Q**: When does a submission start to receive peer reviews? 
+   * **A**: As soon as the student has submitted their answer.
 
-* **Question**: When are the points for a submission calculated? 
-   * **Answer**: The points are calculated after the student has submitted the number of peer reviews required by the exercise.
+* **Q**: When are the points for a submission calculated? 
+   * **A**: The points are calculated after the student has submitted the number of peer reviews required by the exercise.
 
-* **Question**: Do all received peer reviews affect the points the student receives for their exercise submission? 
-   * **Answer**: No, only the peer reviews received until the required number of peer reviews to receive is met. For example, if peer reviews to receive 
+* **Q**: Do all received peer reviews affect the points the student receives for their exercise submission? 
+   * **A**: No, only the peer reviews received until the required number of peer reviews to receive is met. For example, if peer reviews to receive 
    is set to 3, the points the student receives for the exercise are based on the first three received peer reviews. Additional peer reviews do not 
    matter.
 
 * **Q**: Is it possible to set a **minimum peer review length**?
    * **A**: No. Currently it is not possible to set a minimum length for peer reviews. You can instruct the students to write a peer review of a certain 
    length but this cannot be programmatically checked by the platform. 
-
-
