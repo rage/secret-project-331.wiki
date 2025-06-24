@@ -44,6 +44,7 @@
 * [Page hero sections](https://github.com/rage/secret-project-331/wiki/Page-hero-sections) - How to edit page hero sections to make them visually appealing.
 
 ## Course administration
+* [Statistics](https://github.com/rage/secret-project-331/wiki/Statistics) - What are course statistics and how to view them.
 * [Manually adding completions](https://github.com/rage/secret-project-331/wiki/Manually-adding-completions) - How to add completions manually if students do not receive automatic completions for a course.
 * [Manual grading and resetting exercises](https://github.com/rage/secret-project-331/wiki/Manual-grading-and-resetting-exercises) - How to set up manual grading for exercises; how to grade exercises manually; how to reset exercises for students. 
 * [Course visibility](https://github.com/rage/secret-project-331/wiki/Course-visibility) - Manage course visibility: Who can access the course material and how. 
