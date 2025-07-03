@@ -17,10 +17,11 @@ You set completion requirements for each module separately. Each module consist 
 
 #### 1. Open default module for editing 
 Scroll down on the page to find the __default module__. If your course only has one module (and one course code in Sisu), do not create a new module. 
-![2024-04-26_edit_default_module](https://github.com/rage/secret-project-331/assets/46688963/c3b835c8-ee74-4829-8dca-d940fa0ee9c3)
+
+![2025-07-03 edit-default-module](https://github.com/user-attachments/assets/7ff744f8-930c-4a40-b08a-016d0c0ad105)
 
 #### 2. Edit module information 
-![2024-04-26_automatic_completion_edit_module_info](https://github.com/rage/secret-project-331/assets/46688963/a5554139-507d-40c7-8925-cda1c85076d4)
+![2025-07-03 default-module-settings](https://github.com/user-attachments/assets/d3d8a285-7a1a-4f9e-ad43-76d0bc90d20d)
 
 * **Starts**: First chapter of the module. Make sure default settings are correct.
 * **Ends**: Last chapter of the module. Make sure default settings are correct.
@@ -37,7 +38,7 @@ Scroll down on the page to find the __default module__. If your course only has 
 
 Remember to confirm the changes you have made with check mark in the bottom right corner of the module settings (see image below)
 
-![2024-04-26_automatic_completion_save_changes](https://github.com/rage/secret-project-331/assets/46688963/698f3a70-b51f-43c6-afe0-a6ed1b1698be)
+![2025-07-03 default-module-settings_save_highlight](https://github.com/user-attachments/assets/7254403f-88c9-480e-96d3-f92f316ff684)
 
 #### 4. Save changes to modules
 
