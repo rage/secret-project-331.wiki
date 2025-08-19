@@ -3,7 +3,7 @@
 ## Enabling chatbots
 If you want to use chatbots on your course, contact the MOOC Center staff who can enable them for you. If chatbots are enabled on the course, the chatbot settings can be found by clicking the 'Other' tab.
 
-<img width="1270" height="420" alt="Chatbot settings in the course settings" src="https://github.com/user-attachments/assets/3ac68a82-9f57-4448-9a31-32fe301b2a46" />
+<img width="847" height="280" alt="Chatbot settings in the course settings" src="https://github.com/user-attachments/assets/3ac68a82-9f57-4448-9a31-32fe301b2a46" />
 
 Here you can manage the chatbots that exist for the course.
 
