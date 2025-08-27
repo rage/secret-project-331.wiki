@@ -54,3 +54,16 @@ Steps:
 4. Submit and reset (and confirm)
 
 ![2025-04-08 reset-exercises-overview](https://github.com/user-attachments/assets/f7b2d9dd-67f0-4bc8-b3f7-f50f993a99fb)
+
+## Reject and reset - step-by-step instructions
+These steps can be followed for example if a student has submitted an answer that did not pass peer review and has been moved to manual review. The teacher then wants to allow the student resubmit an answer. 
+1. In admin view, go to _Exercises_ tab.
+2. Click on the name of the exercise. The exercise has a red icon with a number next its name if the exercise has answers to manually review.
+3. Find student's submission. Reject the answer: Click the _ZERO POINTS_ button. 
+4. (Optional) If you want the student to be able to use their old submission as a basis for a new answer (instead of starting from scratch), send the student a message and ask them to copy their answer from the MOOC material to an external editor (Word, Notepad, etc.). Proceed with the steps after the student confirms that they have stored their answer.
+5. Go to _Other_ tab. 
+6. Select _Exercise reset tool_. 
+7. Add the student (through _Add students_ button). 
+8. Tick the exercise that you want to reset. 
+9. Reset the answer using the _Submit and reset_ button. 
+10. Message the student and tell them to submit a new answer. 
