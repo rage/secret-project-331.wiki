@@ -55,6 +55,14 @@ How to make a course 'unlisted'
 
 ![2024-04-26_set-opens-at](https://github.com/rage/secret-project-331/assets/46688963/ff7e7208-374d-49f3-8472-f9fa9881d2ab)
 
+## How to preview pages in a chapter that is not open to students yet?
+You might be working on a course where some chapters (for example chapters 1-3) are open to students already, but you are still editing a chapter (for example, chapter 4) and have set the chapter to open in the future (through the chapter `Opens at` setting). This is how you can preview the pages in student view even if direct navigation to the chapter is locked: 
+1. In admin view, go to _Pages_ tab
+2. Scroll down until you reach the chapter that is set to open in the future. 
+3. Edit chapter front page. 
+4. In the view where you edit the page, select _Open saved page in a new tab_ (bottom right corner)
+5. Now you are previewing the chapter front page. From the _Pages in this chapter_ list you can click on any page that you would like to view. You can for example open each page into a new tab. 
+
 ### Troubleshoot
 ![2024-04-16_error_has-not-logged-in](https://github.com/rage/secret-project-331/assets/46688963/4bc98764-8c65-4fea-8c1d-6c0863bef2dd)
 
