@@ -6,15 +6,15 @@ You have a course instance that has ended and you want to create a new course ar
 2. Select the organization  where your ended course is.
 3. Scroll down until you see a green CREATE button (**NOTE!** BEFORE Exams heading). If you cannot see the button, contact MOOC Center staff and request permissions to add courses in your organization. 
 4. In the dialog, enter course information
-* Name: Name of the new course instance
-* Slug: created automatically when you enter the name.
-* Teacher in charge name: Teacher name
-* Teacher in charge email: Teacher email
-* Description: Short description for the course. 
-* Copy content from another course: This option allows you to use another course as a template. 
-* Course where to copy the content: Yes. Select the course whose content you want to clone as a template. 
-* Copied course is a language version: No. Do not select this option. 
-* Grant access to this course to everyone who had access to the original one: Select this  option if you want the permission given in the original course to be carried over to this cloned course area. 
+* **Name**: Name of the new course instance
+* **Slug**: created automatically when you enter the name.
+* **Teacher in charge name**: Teacher name
+* **Teacher in charge email**: Teacher email
+* **Description**: Short description for the course. 
+* **Copy content from another course**: This option allows you to use another course as a template. 
+* **Course where to copy the content**: Yes. Select the course whose content you want to clone as a template. 
+* **Copied course is a language version**: No. Do not select this option. 
+* **Grant access to this course to everyone who had access to the original one**: Select this  option if you want the permission given in the original course to be carried over to this cloned course area. 
 * Course language: Select the language of the course instance. 
 5. Click Create to clone the course. 
 
