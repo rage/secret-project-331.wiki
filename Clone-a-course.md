@@ -37,6 +37,8 @@ You have an active course that you want create a parallel language version for.
 * **The resulting course should be a language version of a different course than the one the material was copied from**: Select this option if you do NOT want to connect the new course area to the original. For example, 
    * you want **course B** (Tekoäly ja yhteiskunta **2026**) to be connected to **course A** (Language and Society 2026) a language version, 
    * but you already have an older language version, **course C** (Tekoäly ja yhteiskunta **2025**) that you want to use as the basis for cloning. 
+<img width="1266" height="799" alt="2026-02-09 language-version-use-different-course" src="https://github.com/user-attachments/assets/99a5a199-e215-4f01-b969-bb2ef611bb0a" />
+
 * **Grant access to this course to everyone who had access to the original one**: Select this  option if you want the permission given in the original course to be carried over to this cloned course area. 
 * **Course language**: Select the language of the course instance / language version. 
 5. Click Create to clone the course. 
