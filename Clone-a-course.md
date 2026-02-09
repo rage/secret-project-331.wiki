@@ -18,7 +18,6 @@ You have a course instance that has ended and you want to create a new course ar
 * Course language: Select the language of the course instance. 
 5. Click Create to clone the course. 
 
-<img width="1881" height="987" alt="2026-02-09 clone-course-marked" src="https://github.com/user-attachments/assets/1a754f47-e8fd-4498-bc37-795aedd2dd4e" />
 <img width="970" height="987" alt="2026-02-09 clone-course-marked-narrow" src="https://github.com/user-attachments/assets/e1f9a13a-e9df-467b-b891-d15b09bbe411" />
 
 ## B. Create a new language version
