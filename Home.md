@@ -6,6 +6,7 @@
 * [Get started](https://github.com/rage/secret-project-331/wiki/Get-started) - How to create a user account and access course area.
 * [Feature list](https://github.com/rage/secret-project-331/wiki/Feature-list) - Overview of available features.
 * [Create and publish a new course](https://github.com/rage/secret-project-331/wiki/Checklist-%E2%80%90-create-and-publish-a-new-course) - Brief description of steps required to create and launch a new MOOC course. 
+* [Clone a course](https://github.com/rage/secret-project-331/wiki/Clone-a-course) - How to create a new course instance or language version from an existing course area.
 * [Tips for copy editing](https://github.com/rage/secret-project-331/wiki/Tips-for-copy-editing) - How to write for a MOOC course.
 
 ## Course structure
