@@ -33,6 +33,9 @@
 * [Multiple choice grading policies](https://github.com/rage/secret-project-331/wiki/Multiple-choice-grading-policies) - How to set up automatic grading for multiple choice questions. Some grading policies are more unforgiving than others. 
 * [Points calculation logic](https://github.com/rage/secret-project-331/wiki/Points-calculation-logic) - How points are divided within an exercise.
 
+## Other features
+* [Chatbots](https://github.com/rage/secret-project-331/wiki/Chatbots) - Set up an integrated chatbot for your course.
+
 ## Finishing up
 * [Configure automatic completions](https://github.com/rage/secret-project-331/wiki/Configure-automatic-completions) - Set thresholds for the number of exercises attempted and points required to completed the course.
 * [Exams - create and configure](https://github.com/rage/secret-project-331/wiki/Exams-%E2%80%90-Create-and-configure) - Optional: You can create an exam that students take on the MOOC platform. 
