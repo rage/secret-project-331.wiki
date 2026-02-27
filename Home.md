@@ -58,6 +58,9 @@
 * [Page version history](https://github.com/rage/secret-project-331/wiki/Page-version-history) - How page version history works and how to restore an older version of a page.
 * [Export CSV files to Excel](https://github.com/rage/secret-project-331/wiki/Export-CSV-files-to-Excel) - Tips for making data downloaded from the MOOC platform easily editable in Excel.
 
+## Research
+* [Research](https://github.com/rage/secret-project-331/wiki/Research) - How to use data collected on the MOOC platform in research. 
+
 ***
 
 ## Platform admin
