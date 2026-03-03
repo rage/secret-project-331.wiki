@@ -17,6 +17,7 @@ This page explains what chapter locking is and how to enable it.
 
 <img width="960" height="587" alt="2026-03-03 lock chapter" src="https://github.com/user-attachments/assets/1da0426b-6bce-4c5b-9c14-e8a18ca20e6a" />
 
+### Exercises - how turn on manual grading
 For each exercise that you want to manually review, remember to mark the checkbox `Teacher reviews answer after locking`. 
 
 <img width="952" height="633" alt="2026-03-03 teacher reviews answer after locking" src="https://github.com/user-attachments/assets/d04a3648-d159-409c-9cd7-ef77901388a7" />
