@@ -22,5 +22,9 @@ For each exercise that you want to manually review, remember to mark the checkbo
 
 <img width="952" height="633" alt="2026-03-03 teacher reviews answer after locking" src="https://github.com/user-attachments/assets/d04a3648-d159-409c-9cd7-ef77901388a7" />
 
-
-
+## Troubleshoot
+**Issue: Just turned on chapter locking and now I cannot answer the exercises as a teacher**
+Solution: 
+1. Open hamburger menu in the top right corner.
+2. Select 'course settings'
+3. Save the dialog.
