@@ -24,7 +24,7 @@ For each exercise that you want to manually review, remember to mark the checkbo
 
 ## Troubleshoot
 **Issue: Just turned on chapter locking and now I cannot answer the exercises as a teacher**
-Solution: 
+* Solution: 
 1. Open hamburger menu in the top right corner.
 2. Select 'course settings'
 3. Save the dialog.
