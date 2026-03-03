@@ -32,6 +32,14 @@ Add and display code snippets with syntax highlighting.
 
 ![2024-02-21_code_block](https://github.com/rage/secret-project-331/assets/46688963/7dfc1538-8b35-441a-b770-9bdb911f3ae3)
 
+### Highlighting code
+You can highlight sections or individual rows inside of a code block with these tags
+* `// BEGIN HIGHLIGHT` (enter before the section you want to highlight)
+* `// END HIGHLIGHT` (enter after the section you want to highlight)
+* `// HIGHLIGHT LINE` (enter after the individual line you want to highlight)
+
+<img width="1208" height="511" alt="2026-03-03 code highlight" src="https://github.com/user-attachments/assets/ffbb6a5f-7643-48bc-b88c-7984f85bf518" />
+
 ## Columns
 Arrange content in columns to have show contents side by side.
 
