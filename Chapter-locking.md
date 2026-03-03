@@ -1,4 +1,4 @@
-This page explains what chapter locking is and how to enable it. 
+This page explains what chapter locking is and how to enable it. If you are looking for a way to set chapter deadlines that apply to all students, see [Editing chapter and chapter cards](https://github.com/rage/secret-project-331/wiki/Editing-chapters-and-chapter-cards)
 
 ## What is chapter locking
 * Requires students to lock the current chapter, before they can submit exercise answers to the following chapters. 
