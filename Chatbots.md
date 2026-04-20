@@ -36,7 +36,6 @@ You can create a chatbot by clicking the "Create a chatbot" button. After fillin
 - **Azure search**: This setting allows the chatbot to process or "read" the course material pages and reference it when forming a reply. If citations are enabled, the chatbot can also cite the course material.
 - **Semantic reranking**: This setting can improve the relevance of the material pages that the chatbot processes and references when generating a reply.
 
-
 ### Default chatbots
 The course can have one default chatbot. When a chatbot is set as the 'default', it will appear in the lower right corner of course material pages as a button, which opens a chat box.
 
@@ -52,3 +51,9 @@ In the page editor, you can add a block called Chatbot like any other block (if 
 You can select the chatbot that you wish to let the students use here. The selected chatbot can't be the default chatbot or a chatbot that is not enabled to students. Then, the chatbot will appear in this location on the page.
 
 <img width="774" height="575" alt="Chatbot within the course material" src="https://github.com/user-attachments/assets/2b1d349e-799b-4eca-affe-3b991f9aa83a" />
+
+## Troubleshooting
+
+### My chatbot doesn't answer and only sends an empty bubble
+
+This can be because of a token limit that is too low. Try increasing it and think what is a reasonable length you want. Note that if you use a thinking model, the thinking tokens also fall under this limit, so you may need a much higher token limit than expected. 
