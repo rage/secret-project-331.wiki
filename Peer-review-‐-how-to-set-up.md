@@ -121,3 +121,6 @@ Students can report an answer they have been assigned to peer review as spam, ha
 * **Q**: Is it possible to set a **minimum peer review length**?
    * **A**: No. Currently it is not possible to set a minimum length for peer reviews. You can instruct the students to write a peer review of a certain 
    length but this cannot be programmatically checked by the platform. 
+
+* **Q**: If an answer is moved to the 'answers requiring attention' category, can they still be reviewed by other students or does the teacher necessarily need to review the answer. 
+No, the answer is removed from the peer review answer pool and has to be reviewed by the teacher. 
