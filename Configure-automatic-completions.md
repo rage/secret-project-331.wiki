@@ -60,4 +60,7 @@ All of these settings must be turned on:
 Currently, this setting **does not** affect automatic completions:
 * D) In exam settings: `related courses can be completed automatically`
 
+Q: If a student has enough points to pass the course but one or multiple exercise submissions have been moved to manual review, can they still get an automatic completion? 
+A: No, the default setting for all courses prevents students from receiving an automatic completion from the course until the teacher reviews the answer(s) if an answer has been A) flagged enough times or B) been moved to manual review because of low peer review ratings. This applies even if the student would otherwise meet the criteria for passing the course.
+
 
