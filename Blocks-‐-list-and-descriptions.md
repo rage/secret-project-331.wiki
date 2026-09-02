@@ -32,6 +32,10 @@ Add and display code snippets with syntax highlighting.
 
 ![2024-02-21_code_block](https://github.com/rage/secret-project-331/assets/46688963/7dfc1538-8b35-441a-b770-9bdb911f3ae3)
 
+You can change from the default programming language option (`auto-detect`) to a specific programming language. You can find these options in both the code block tool ribbon and the block properties view in the right hand side of the screen.
+
+<img width="1665" height="396" alt="2026-09-02 code block language" src="https://github.com/user-attachments/assets/2e2a5041-073f-4684-8aed-84e4b5f9245b" />
+
 ### Highlighting code
 You can highlight sections or individual rows inside of a code block with these tags
 * `// BEGIN HIGHLIGHT` (enter before the section you want to highlight)
