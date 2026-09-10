@@ -63,4 +63,6 @@ Currently, this setting **does not** affect automatic completions:
 Q: If a student has enough points to pass the course but one or multiple exercise submissions have been moved to manual review, can they still get an automatic completion? 
 A: No, the default setting for all courses prevents students from receiving an automatic completion from the course until the teacher reviews the answer(s) if an answer has been A) flagged enough times or B) been moved to manual review because of low peer review ratings. This applies even if the student would otherwise meet the criteria for passing the course.
 
+Q: Where can I easily check the total number of exercises and points available on the course to help me set the points threshold and exercises attempted threshold?  
+A: The easiest way to check is to view the course front page in student view. In the course progress visualization you will see how many points are available for the course in total and how many exercises there are. 
 
