@@ -101,6 +101,18 @@ Example
 * **format regular expression* = `^[a-z]{1}` This rule should prevent the student from entering anything longer than 1 character and that the character should be from the Latin alphabet, not a numeral or symbol.  The character should also be lower case. 
 * **validity regular expression* = `^[w]{1}` This rule should check if the student's submission is the character we are looking for, in this example case 'w'
 
+## File
+
+### Files
+
+* **What**: Students submit a file or multiple files. The teacher can specify the file type (text, audio, etc.) categories accepted.
+* **When to use**: This is the only exercise type that will allow students to submit files, which allows 
+* **How to use**: Find the exercise type under it's own heading `Files` (**not** under `Quizzes`). In the next view, specify which kinds of files you want students to be able to submit.
+
+<img width="1092" height="630" alt="2026-09-11 add files exercise" src="https://github.com/user-attachments/assets/552bc8fa-d112-4abc-99e4-8fdfc5226852" />
+
+<img width="1373" height="787" alt="2026-09-11 file exercise specify file types" src="https://github.com/user-attachments/assets/6864bc26-948a-43d6-be9d-e12df0022048" />
+
 ## Specialized
 
 ### Highlighting
