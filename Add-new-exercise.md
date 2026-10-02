@@ -54,6 +54,8 @@ You can add feedback messages that are connected to
 * **the whole task** that can contain multiple questions. 
 It is possible to connect multiple feedback messages to each of the above to deal with different conditions.
 
+<img width="1047" height="990" alt="2026-10-02 feedback-messages-02" src="https://github.com/user-attachments/assets/97d1e3d9-1849-4283-9537-4ab30b214587" />
+
 #### Messages connected to individual answer options
 * **When selecting, after answering**: Displayed to students who select the answer option as soon as they submit their answer.
 * **On model solution**: Displayed to students who select the answer option once they get the exercise correct or run out of tries.
