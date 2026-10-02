@@ -48,7 +48,12 @@ Use the __Add task__ button to add a new task.
 * Remember to save the changes you have made after you have successfully set up the exercise!
 
 ### Add feedback messages [optional]
-You can add feedback messages that are connected to individual answer options or the whole quiz item. 
+You can add feedback messages that are connected to 
+* **individual answer options**, such as option A or 
+* **individual quiz items** which means individual questions or 
+* **the whole task** that can contain multiple questions. 
+
+
 
 #### Messages connected to individual answer options
 * **Message after submission when this option selected**: Displayed to students who select the answer option as soon as they submit their answer.
