@@ -52,20 +52,29 @@ You can add feedback messages that are connected to
 * **individual answer options**, such as option A or 
 * **individual quiz items** which means individual questions or 
 * **the whole task** that can contain multiple questions. 
-
-
+It is possible to connect multiple feedback messages to each of the above to deal with different conditions.
 
 #### Messages connected to individual answer options
-* **Message after submission when this option selected**: Displayed to students who select the answer option as soon as they submit their answer.
-* **Message on model solution when this option selected**: Displayed to students who select the answer option once they get the exercise correct or run out of tries.
+* **When selecting, after answering**: Displayed to students who select the answer option as soon as they submit their answer.
+* **On model solution**: Displayed to students who select the answer option once they get the exercise correct or run out of tries.
 
 ![2024-12-12_answer-option-feedback-messages](https://github.com/user-attachments/assets/c1ec801f-9e5c-4ab4-8aad-f7c17e8741a7)
 
-#### Messages connected to the whole quiz item
+#### Messages connected to a quiz item / question
 You can configure these feedback messages under the advanced options in the quiz item settings.
-* **Success message**: Displayed after submission if student gets full points from the quiz item. 
-* **Failure message**: Displayed after submission if student gets less than full points from the quiz item.
-* **Message on model solution**: Displayed after submission if student gets full points from quiz item or runs out of tries.
+* **After any answer**: Displayed after any answer regardless of whether the submission is correct or incorrect.
+* **After a correct answer**: Displayed after submission if student gets full points from the quiz item. 
+* **After a partially correct answer**: Displayed after submission if student gets some, but not full points from the quiz item.
+* **After an incorrect answer**: Displayed after submission if student gets no points from the quiz item.
+* **On the model solution**: Displayed to students who get full points or run out of tries.
+
+#### Messages connected to a task (one or multiple questions)
+You can configure these feedback messages under the advanced options in the task settings.
+* **After any answer**: Displayed after any answer regardless of whether the submission is correct or incorrect.
+* **After a correct answer**: Displayed after submission if student gets full points from the task. 
+* **After a partially correct answer**: Displayed after submission if student gets some, but not full points from the task.
+* **After an incorrect answer**: Displayed after submission if student gets no points from the task.
+* **On the model solution**: Displayed to students who get full points or run out of tries.
 
 ![2024-12-12_quiz-item_feedback-messages](https://github.com/user-attachments/assets/42dc09c0-13be-4655-b951-160ad2feb74a)
 
