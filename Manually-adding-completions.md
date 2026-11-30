@@ -7,12 +7,21 @@ In MOOC platform, a teacher manually marks the course as completed and gives a g
 
 1. Go to the manage course interface.
 2. Select the __course instances__ tab.
-3. Select __view completions__ on the course instance you want to add the completion to.
-4. Select __Manually add completions__
-5. Fill the form
-6. Press preview
-7. Review the completions the system is going to add
-8. Press submit
+3. Select __Completions__ tab. 
+4. In the __Course instance__ dropdown menu, select __default instance__. 
+5. Click the button __Manually add completions__
+
+<img width="1346" height="917" alt="2026-11-30 manually-add-completions" src="https://github.com/user-attachments/assets/e823d857-fb84-48d1-b200-c4a6948a087f" />
+
+6. Select the course module (usually __default module__)
+7. Fill the form. Be sure to include the header row as instructed on the page. 
+7. Press the __check__ button
+8. Review the completions the system is going to add
+9. Press the __submit__ button
+
+<img width="1733" height="966" alt="2026-11-30 add-completions-manually 02" src="https://github.com/user-attachments/assets/bab22f25-2e24-4795-bbc0-f3f32a3eacab" />
+
+* Where to find the `user id`? Click on the student's name in the list below. In the popup that opens, you can find the `user id`. 
 
 Also, make sure that the course page has the **congratulations** block. 
 
