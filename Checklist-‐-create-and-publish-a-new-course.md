@@ -8,16 +8,15 @@ Your MOOC course needs to have a course code (for example TKT10002) in Sisu for 
 2. Make sure that both the heads of the degree programme and the faculty council approve the course as a part of the degree programme.
 3. Add course descriptions (prerequisites, learning objectives, course structure) to Sisu for the course code. 
 
-### Contact (University of Helsinki) Open University
-Once you have the course code in Sisu approved and know the start date for the course, get in touch with your degree programme's contact person in the Open University. If you do not know who the right person is, send a message to avoin-yleinen@helsinki.fi. In your email include the name of the MOOC course and the degree programme the course is a part of. 
+### Contact (University of Helsinki) degree programme education specialist
+Once you have the course code in Sisu approved and know the start date for the course, get in touch with your degree programme's contact person.
 
-The Open University contact person will create 
+The degree programme contact person will create 
 * a Sisu course instance for your MOOC course
-* an Open University course page (with a link to the course material)
-* Open University enrollment link. 
+* an open university product package targeted enrollment link
 
 ### Contact MOOC Center to set up the pipeline for automatic credit registration
-Send an email to MOOC Center (mooc@cs.helsinki.fi). In your email, include 
+Send an email to MOOC Center (mooc@helsinki.fi). In your email, include 
 * a link to the course material, 
 * the Sisu course code 
 * name and email address of the responsible teacher
