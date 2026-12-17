@@ -21,18 +21,18 @@ Scroll down on the page to find the __default module__. If your course only has 
 ![2025-07-03 edit-default-module](https://github.com/user-attachments/assets/7ff744f8-930c-4a40-b08a-016d0c0ad105)
 
 #### 2. Edit module information 
-![2025-07-03 default-module-settings](https://github.com/user-attachments/assets/d3d8a285-7a1a-4f9e-ad43-76d0bc90d20d)
+<img width="1522" height="827" alt="2026-12-17 automatic-completions-01" src="https://github.com/user-attachments/assets/ae382e4c-f490-44e2-83cc-e66b966aabcf" />
+<img width="1642" height="971" alt="2026-12-17 automatic-completions-02" src="https://github.com/user-attachments/assets/d8968a84-d53b-4f5e-8655-d45bc40d09df" />
 
-* **Starts**: First chapter of the module. Make sure default settings are correct.
-* **Ends**: Last chapter of the module. Make sure default settings are correct.
-* **Course code**: Official course code in the syllabus. 
-* **ECTS credits**: Number of credits awarded for the course.
-* **Enable automatic completion**: Check this selection if you want to use the automatic completion feature.
-* **Points threshold**: Set the number of points that a student has to receive to pass the course. 
-* **Exercises attempted threshold**: Set the number of exercises student has to attempt to pass the course. As long as a student submits any answer, the exercise is consider attempted by the system. 
-* **Requires completing an exam**: If you check this box, the student does not receive a completion based on the _points threshold_ and _exercises attempted threshold_ set above. Instead, the student is able to access the course exam if they meet the completion requirements. See separate instruction page for configuring an exam. 
-* **Override completion registration link**: Check this selection if you want to manually configure where student is directed from the registration link on the congratulations block that they see when they pass the course. For example, you can direct students to a subpage with further enrollment instructions. If your course is a University of Helsinki course where students enroll through the Open University, you can leave this unchecked.
-* **Completion registration link**: This is only used when override completion registration link is active and students do not register credits though the University of Helsinki Open University. Paste the link (where students who have passed the course should be directed to if they want to register their completion) here. 
+* **Chapters**: The module consists of a number of chapters. Usually all chapters in a MOOC area form a single course with its individual course code in Sisu. 
+* **How do students pass?**: Set completions requirements. 
+   * Usually `By requirements`, `In the whole module`
+   * `Points at least`: Minimum number of points required to pass. For example, points corresponding to 80% of the total points. 
+   * `Exercises attempted at least`: Number of exercises students need to attempt. Usually, set close to total number of exercises. 
+* **How will the credits be registered in Sisu?**: Use `This platform registers them in Sisu` to use the automatic registration pipeline. 
+   * `Course code`: Course code in Sisu
+   * `Credits`: Number of credits for the course.
+   * `Registration link`: Request a targeted ('kohdennettu') enrollment link for the open university product package from the study coordinator of your degree programme. 
 
 #### 3. Confirm changes
 
